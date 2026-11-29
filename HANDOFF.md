@@ -21,6 +21,8 @@
   *not* Claude in Chrome and not the desktop app's browser; the session's cookies exist only there.
   ✅ **Recipe (verified):**
   1. `curl -s 127.0.0.1:9222/json/list` — if a KoL `game.php` tab is listed you are already logged in; skip to 4.
+     ✅ If nothing answers on 9222 (ECONNREFUSED), the login Chrome isn't running: start it with
+     `~/github/pass-connector/scripts/launch-chrome.sh` (it waits until DevTools answers).
   2. `node tools/kol-login-target.mjs` opens (or reuses) `login.php`, waits out KoL's `?loginid=` URL rewrite, and
      prints `{target, document, fields:{username,password}}` (CDP targetId + backendNodeIds).
      Call `fill_credentials` with `url: https://www.kingdomofloathing.com/login.php` and those ids → `filled`.
@@ -35,6 +37,8 @@
   (`pass-connector-broker fill`) keeps running and fills the form once the user approves. ✅ Measured: two timeouts,
   the user approved, the broker exited, and `kol-login-target.mjs submit` logged straight in. **Don't re-call the
   tool in a loop** (each call queues another prompt); ask the user to approve, wait for the broker to exit, then submit.
+  ✅ If the broker has exited but `submit` still lands on login.php, that request never filled — re-read the field
+  ids and call the tool once more.
   ⚠️ **If the connector's own code changes, the running extension keeps serving the OLD build** until the desktop app is
   fully quit (⌘Q) and reopened — toggling it is not enough. ✅ Tell: `ps -axo pid,lstart,command | grep pass-connector`
   shows a start time older than the build, and the tool list / error codes don't match the connector's README
@@ -659,7 +663,10 @@ Sauceror went **Muscle 51 → 307, max HP 57 → 313**; the Bonerdagon (which ha
 price. For a long grind, refresh only the cheap ones plus Ferrigno's.
 ⚠️ **The 100-meat tomato juice / Gr8ness listings sit in one store with a per-day limit** — after the first buys
 `mallBuy` returns 0 at a 150 cap while the listing still shows 100. The next listings were ~322 (tomato) and
-~1,170 (Gr8ness). ✅ A melee character at ML 130+ burned ~25 Ferrigno's + tomato juice in two days.
+~1,170 (Gr8ness). ✅ The store page itself says **`Limit 1 / day`** — buy those one at a time (`want=1`).
+✅ A melee character at ML 130+ burned ~25 Ferrigno's + tomato juice in two days.
+🐛 **`burst`'s stopFn runs BEFORE its heal step**, so a stop rule that reads max HP sees a lapsed potion and stops
+the loop before the heal can re-use one. Call `await heal()` inside the stopFn, then test max HP.
 ⇒ **Before a stat-gated boss or contest, buy the set and fight inside its duration**, ideally at once, because
 fights cost no turns but recovery and walking around do. Try this before grinding levels or retrying a lost fight.
 

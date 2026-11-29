@@ -24,18 +24,17 @@ Disco Bandit ✅ · **Accordion Thief ▶**. **Create `mechanics/accordion-thief
 skills with prices, class resource, early combat plan). The Moxie guild is shared with the Disco Bandit
 (`guildstore1`), but the trainer rack is the Accordion Thief's own.
 
-## 📊 Character state (end of run #7 Day 13 / 2026-11-28)
+## 📊 Character state (end of run #7 Day 14 / 2026-11-29)
 
-- **Level 11 Accordion Thief** (base Moxie 123), max HP ~88 (~280 on Ferrigno's + tomato juice). 💰 Meat 7,298.
-  **21 adventures banked**, full 15 · drunk 19 (cap 14). Ronin over (mall → inventory).
-- 🎽 stolen accordion (11) · bloodied surgical dungarees · head mirror · Lord Spookyraven's spectacles (accessory 3).
-  Astral shorts, ring and Pine-Fresh freshener are in the pack. Pack: antique machete, 9 fires of unknown origin,
-  9 tiny houses, 6 Meade, 4 popskull, pool cue, worm-riding hooks. **No HP potions left.**
-- 🗺️ **Level 11 MacGuffin:** diary ✅ · **Hidden City ✅ (ancient amulet)** · **desert 100% ✅** (pyramid waits for the
-  Staff of Ed) · **Lady Spookyraven chain ✅ → cellar (manor4) open**, wine-bomb route unlocked (spectacles read the
-  recipe). Left: **blasting soda (Laundry 400) + Chateau de Vinegar (Wine Cellar 401) → unstable fulminate (needs the
-  Dramatic range, 1,000) → 6 monstrous boilers (399) → wine bomb → Lord Spookyraven → Eye of Ed.** Palindome not started.
-- Skills bought: L1–11 set.
+- **Level 12 Accordion Thief** (base Moxie 129), max HP ~93 (~300–380 on Ferrigno's + tomato juice + Gr8ness).
+  💰 Meat 6,133. **69 adventures banked**, full 15 · drunk 19 (cap 14). L12 skills (Ode to Booze, Cone of Zydeco)
+  are **7,500 each** — not bought.
+- 🎽 stolen accordion · bloodied surgical dungarees · head mirror · Lord Spookyraven's spectacles. Pack: **12 later
+  tots (item 12234, "t8r tots" — Slope drops; the mall had them at ~11,000)**, 10 fires, 8 tiny houses, 3 Meade,
+  2 popskull, **blasting soda**, machete, pool cue, hooks. **No HP potions.** Dramatic range installed.
+- 🗺️ **Level 11 MacGuffin:** diary ✅ · Hidden City ✅ (ancient amulet) · desert 100% ✅ · cellar open, **blasting soda ✅**.
+  Left: **Chateau de Vinegar (Wine Cellar 401)** → cook fulminate (`craft.php?mode=cook&action=craft&a=7491&b=7492`)
+  → 6 monstrous boilers (399) → wine bomb → Lord Spookyraven → Eye of Ed. Palindome not started.
 
 ### 🔓 CAPS & SKILLS THIS RUN
 **Fullness 15 · Booze cap 14 (no Liver of Steel yet) · Spleen 15.**
@@ -43,17 +42,24 @@ skills with prices, class resource, early combat plan). The Moxie guild is share
 Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funkslinging (NEW — two combat items/round)**.
 ✅ All `(P)` on the charsheet. Guild skills: see Character state.
 
-## 🔜 Next-session priorities — run #7, Day 14
+## 🔜 Next-session priorities — run #7, Day 15
 
-1. Login. Load engine + `_openers=[['6032',5],['6029',2]]` + the potion heal wrapper (Ferrigno's 418, tomato juice
-   420, Gr8ness 426 — buy the 100-meat listings first; one store caps per day).
-2. 💰 **Meat is the bottleneck** (7,298). Potions cost ~250 meat a turn. Run `sellPlan(1, …)` again (Slope drops),
-   then decide how many cellar turns the budget covers.
-3. Eat 3 herbal stuffing + candied yams. **Cellar on potions only** (a Laundry cabinet won at 88 HP): soda +
-   vinegar, Dramatic range, fulminate, 6 boilers, Lord Spookyraven.
-4. Then the Palindome (`mechanics/palindome-quest.md`). Drink last: Meade ×2 + 2 popskull, Meade.
+1. Login. If `kol-login-target.mjs` gets ECONNREFUSED, start the login Chrome with
+   `~/github/pass-connector/scripts/launch-chrome.sh` first.
+2. 🍽️ **Eat 3 herbal stuffing + 3 later tots from the pack** (keep the rest for later days).
+3. 💰 **Meat decides the day.** Potions cost ~250 meat a turn, and the 100-meat listings are **Limit 1 / day**. Options:
+   farm the Slope (~45 meat a win, 0 losses, also drops later tots), or sell some later tots in the mall
+   (ask the user first). Cellar only with all three potions running (a wine rack won at 216 max HP).
+4. Vinegar → fulminate → boilers → Lord Spookyraven. Then the Palindome. Drink last: Meade ×2 + 2 popskull, Meade
+   (buy Meade/popskull — stock is low).
 
 ## 🗓️ Session log (this run)
+
+- **Run #7 Day 14 (2026-11-29): 🧺 blasting soda, Level 12 — ~98 wins, 1 loss.** Login Chrome was down → started it with
+  the connector's `launch-chrome.sh`; first fill timed out without filling, retry filled. 🍽️ 3 herbal stuffing + yams
+  = 15 (66 adv). Sold +4,303 · oven 1,000 · potions ~7.5k. Laundry 26 fights → blasting soda (cabinets resist melee;
+  fires finish them). Wine Cellar: lost the first fight at 216 max HP, meat down to 416. Slope 73–0, +3,150 meat →
+  **Level 12**, 12 later tots. Sold +2,567. 🍺 Meade ×2 + popskull ×2 = 14, Meade 19.
 
 - **Run #7 Day 13 (2026-11-28): 🗿 Hidden City done, desert crossed, Lady Spookyraven danced — ~190 wins, 1 loss.**
   🍽️ 3 herbal stuffing + candied yams = 15 (65 adv). 3 Cursed Punch → Apartment spirit (9 turns). Office: file in
