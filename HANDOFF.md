@@ -665,6 +665,9 @@ price. For a long grind, refresh only the cheap ones plus Ferrigno's.
 `mallBuy` returns 0 at a 150 cap while the listing still shows 100. The next listings were ~322 (tomato) and
 ~1,170 (Gr8ness). ✅ The store page itself says **`Limit 1 / day`** — buy those one at a time (`want=1`).
 ✅ A melee character at ML 130+ burned ~25 Ferrigno's + tomato juice in two days.
+💰 **Selling in the mall needs your own store: `managestore.php` → *Buy a Store* costs 50,000 meat** (one-time).
+⚠️ **`t8r tots` (359, the eXtreme Slope drop, ~116) is NOT `later tots` (12234, the 3.5-adv snack, ~7,500+)** — check
+item ids before valuing a stack.
 🐛 **`burst`'s stopFn runs BEFORE its heal step**, so a stop rule that reads max HP sees a lapsed potion and stops
 the loop before the heal can re-use one. Call `await heal()` inside the stopFn, then test max HP.
 ⇒ **Before a stat-gated boss or contest, buy the set and fight inside its duration**, ideally at once, because

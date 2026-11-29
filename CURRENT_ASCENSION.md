@@ -30,7 +30,8 @@ skills with prices, class resource, early combat plan). The Moxie guild is share
   💰 Meat 6,133. **69 adventures banked**, full 15 · drunk 19 (cap 14). L12 skills (Ode to Booze, Cone of Zydeco)
   are **7,500 each** — not bought.
 - 🎽 stolen accordion · bloodied surgical dungarees · head mirror · Lord Spookyraven's spectacles. Pack: **12 later
-  tots (item 12234, "t8r tots" — Slope drops; the mall had them at ~11,000)**, 10 fires, 8 tiny houses, 3 Meade,
+  tots (item 12234, mall ~7,500–11,000; most likely from the estate pull)** · 37 t8r tots (item 359, the Slope drop —
+  a different item, mall ~116), 10 fires, 8 tiny houses, 3 Meade,
   2 popskull, **blasting soda**, machete, pool cue, hooks. **No HP potions.** Dramatic range installed.
 - 🗺️ **Level 11 MacGuffin:** diary ✅ · Hidden City ✅ (ancient amulet) · desert 100% ✅ · cellar open, **blasting soda ✅**.
   Left: **Chateau de Vinegar (Wine Cellar 401)** → cook fulminate (`craft.php?mode=cook&action=craft&a=7491&b=7492`)
@@ -48,9 +49,10 @@ Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funksl
    `~/github/pass-connector/scripts/launch-chrome.sh` first.
 2. 🍽️ **Eat 3 herbal stuffing + 3 later tots from the pack** (keep the rest for later days).
 3. 💰 **Meat decides the day.** Potions cost ~250 meat a turn, and the 100-meat listings are **Limit 1 / day**. Options:
-   ✅ **The user approved (2026-11-29) selling some later tots in the mall:** put **6 of the 12** in the mall store,
-   priced just under the cheapest current listing (check `mallPrices('later tots')` first). Keep 6: 3 to eat on
-   Day 15, 3 spare. Then farm the Slope (~45 meat a win, 0 losses, also drops later tots) while they sell.
+   ✅ **The user approved (2026-11-29) selling some later tots in the mall** — but ⚠️ **opening a mall store costs
+   50,000 meat** (`managestore.php` → *Buy a Store*), so nothing is listed. Revisit once meat allows; the cheapest
+   later tots listing was 7,500 on 2026-11-29. Meanwhile eat them (3 a day) and farm the Slope (~45 meat a win,
+   0 losses).
    Cellar only with all three potions running (a wine rack won at 216 max HP).
 4. Vinegar → fulminate → boilers → Lord Spookyraven. Then the Palindome. Drink last: Meade ×2 + 2 popskull, Meade
    (buy Meade/popskull — stock is low).
@@ -61,7 +63,7 @@ Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funksl
   the connector's `launch-chrome.sh`; first fill timed out without filling, retry filled. 🍽️ 3 herbal stuffing + yams
   = 15 (66 adv). Sold +4,303 · oven 1,000 · potions ~7.5k. Laundry 26 fights → blasting soda (cabinets resist melee;
   fires finish them). Wine Cellar: lost the first fight at 216 max HP, meat down to 416. Slope 73–0, +3,150 meat →
-  **Level 12**, 12 later tots. Sold +2,567. 🍺 Meade ×2 + popskull ×2 = 14, Meade 19.
+  **Level 12**. Sold +2,567. 🍺 Meade ×2 + popskull ×2 = 14, Meade 19.
 
 - **Run #7 Day 13 (2026-11-28): 🗿 Hidden City done, desert crossed, Lady Spookyraven danced — ~190 wins, 1 loss.**
   🍽️ 3 herbal stuffing + candied yams = 15 (65 adv). 3 Cursed Punch → Apartment spirit (9 turns). Office: file in
