@@ -48,8 +48,10 @@ Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funksl
    `~/github/pass-connector/scripts/launch-chrome.sh` first.
 2. 🍽️ **Eat 3 herbal stuffing + 3 later tots from the pack** (keep the rest for later days).
 3. 💰 **Meat decides the day.** Potions cost ~250 meat a turn, and the 100-meat listings are **Limit 1 / day**. Options:
-   farm the Slope (~45 meat a win, 0 losses, also drops later tots), or sell some later tots in the mall
-   (ask the user first). Cellar only with all three potions running (a wine rack won at 216 max HP).
+   ✅ **The user approved (2026-11-29) selling some later tots in the mall:** put **6 of the 12** in the mall store,
+   priced just under the cheapest current listing (check `mallPrices('later tots')` first). Keep 6: 3 to eat on
+   Day 15, 3 spare. Then farm the Slope (~45 meat a win, 0 losses, also drops later tots) while they sell.
+   Cellar only with all three potions running (a wine rack won at 216 max HP).
 4. Vinegar → fulminate → boilers → Lord Spookyraven. Then the Palindome. Drink last: Meade ×2 + 2 popskull, Meade
    (buy Meade/popskull — stock is low).
 
