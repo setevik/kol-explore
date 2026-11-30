@@ -312,6 +312,10 @@ Check manor3 for `snarfblat=` links before planning around the six-ingredient re
    ✅ **Same character on Ferrigno's + tomato juice + Gr8ness (max HP ~300): blasting soda on the 26th Laundry fight,
    1 cabinet fight stuck at the round cap** (melee barely scratches the cabinets — set fires as the finisher). The
    **first Wine Cellar fight then lost at 216 max HP** (a possessed wine rack). Budget ~250 meat a turn for potions here.
+   🐛 **The bottle of Chateau de Vinegar lands in the CONSUMABLES tab** (`inventory.php?which=1`), not misc — a stop
+   rule that searched only `which=3` ran 45 Wine Cellar fights past it. Search all three tabs.
+   ⚠️ **The unstable fulminate is an off-hand** — a two-handed weapon (stolen accordion, pool cue) must come off first;
+   wield a 1-handed weapon (e.g. the antique machete) for the boiler fights.
    **Library Lights Out = 894** → `Get out of the Library` (free).
 4. ✅ **Cook them:** `craft.php?mode=cook&action=craft&a=7491&b=7492&qty=1` → *unstable fulminate* (7493, off-hand).
    🚨 **It needs an oven:** without one the craft answers *"You need a more advanced cooking appliance…"*. Buy the

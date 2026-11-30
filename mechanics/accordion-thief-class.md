@@ -74,4 +74,6 @@ openers with `window._openers = [['6029',2]]` (see `tools/engine/fight.js`).
 - **Funkslinging + torpedoes beats Defense gates:** item damage ignores the monster's Defense, so Groar (Def 108)
   died in 5 rounds to two photoprotoneutron torpedoes per round while plain swings would have missed.
 - **eXtreme Slope noncombats** (the AT chooser used): **15** → `Let irony take its course` · **16** → `Flee in terror` ·
-  **17** → `Give him some boarding tips` · **575** → `Open the bag`. 56 wins / 0 losses there at Level 10 in normal gear; Level 10 → 11 took **62 more wins, 0 losses** (717 Moxie substats).
+  **17** → `Give him some boarding tips` · **575** → `Open the bag`. 56 wins / 0 losses there at Level 10 in normal gear; Level 10 → 11 took **62 more wins, 0 losses** (717 Moxie substats). ✅ Meat farming there with **Polka of Plenty**
+  (6006; 4 casts = 20 turns, recast between chunks): **102 wins, 0 losses, +5,617 meat** at Level 12.
+- **L12 trainer:** Ode to Booze (skillid 14) and Cone of Zydeco (40), **7,500 meat each**.
