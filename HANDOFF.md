@@ -33,6 +33,14 @@
   4. Drive the game with `node tools/kol-cdp.mjs <file.js|"code">` (finds the KoL tab, runs the code with `await`
      in page context, prints JSON with `pwd`/hex masked). Helpers persist on `window` between calls. Load the
      engine from `tools/engine/` (see its README).
+     🐛 **`kol-cdp.mjs` takes ONE file per call** (extra arguments are read as the timeout), and each engine file
+     ends in a `return`, so concatenating them runs only the first. Load them one call at a time.
+     🐛 **Reloading `fight.js` replaces `window.heal`** — any wrapper (e.g. the potion heal) must be re-installed
+     after it, with `_baseHeal` re-captured from the new `heal`.
+     🐛 **Never pair a combat item with itself when only one is left** — `whichitem=X&whichitem2=X` with one X in
+     stock does nothing ("You twiddle your thumbs") and still costs the round. `fight.js` now throws a lone item
+     alone; hand-written throw loops must check the count too (a 15-round fire loop on the Batsnake ended with the last fire
+     still in the pack and the snake alive).
   ⚠️ **`fill_credentials` can answer `Request timed out` while the Touch ID prompt is still pending** — the broker
   (`pass-connector-broker fill`) keeps running and fills the form once the user approves. ✅ Measured: two timeouts,
   the user approved, the broker exited, and `kol-login-target.mjs submit` logged straight in. **Don't re-call the

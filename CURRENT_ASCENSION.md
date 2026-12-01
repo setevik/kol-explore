@@ -24,15 +24,17 @@ Disco Bandit ✅ · **Accordion Thief ▶**. **Create `mechanics/accordion-thief
 skills with prices, class resource, early combat plan). The Moxie guild is shared with the Disco Bandit
 (`guildstore1`), but the trainer rack is the Accordion Thief's own.
 
-## 📊 Character state (end of run #7 Day 15 / 2026-11-30)
+## 📊 Character state (end of run #7 Day 16 / 2026-12-01)
 
-- **Level 12 Accordion Thief** (base Moxie 142), max HP ~98 (~410 on Ferrigno's + tomato juice + Gr8ness).
-  💰 Meat 9,536. **53 adventures banked**, full 15 · drunk 19 (cap 14). L12 skills (7,500 each) not bought.
-- 🎽 stolen accordion · surgical dungarees · head mirror · Lord Spookyraven's spectacles. Pack: **unstable fulminate
-  (7493, off-hand)**, antique machete (1-handed), 9 later tots, 9 fires, tiny houses. **No HP potions, no Meade/popskull.**
-- 🗺️ **Level 11 MacGuffin:** diary ✅ · Hidden City ✅ (ancient amulet) · desert 100% ✅ · cellar: soda ✅ vinegar ✅
-  **fulminate cooked ✅**. Left: **6 monstrous boilers (399) with the fulminate worn → wine bomb** → masonry →
-  Lord Spookyraven → Eye of Ed. Palindome not started.
+- **Level 13 Accordion Thief** (base Moxie 154), max HP ~104 (~335 on Ferrigno's + tomato juice; +Gr8ness ~430).
+  💰 Meat 7,704. **57 adventures banked**, full 15 · drunk 19 (cap 14). L12/L13 skills not bought.
+- 🎽 stolen accordion · surgical dungarees · head mirror · Lord Spookyraven's spectacles. Pack: antique machete,
+  6 later tots, 8 Flamin' Whatshisname (protester booze — not needed any more), filthy poultices.
+  **No fires, no frigid ninja stars, no tiny houses, no HP potions.**
+- 🗺️ **Level 11 MacGuffin:** diary ✅ · Hidden City ✅ (ancient amulet) · desert 100% ✅ · **Eye of Ed ✅** (Lord
+  Spookyraven dead) · **Of Mice and Shen ✅ → Copperhead Charm #1**. **Merry-Go-Ron:** protesters cleared, Red
+  Zeppelin (385) open, ~12 crew fights done with no ticket and Ron not yet seen. Then the Palindome → Staff of Fats →
+  Staff of Ed → pyramid.
 
 ### 🔓 CAPS & SKILLS THIS RUN
 **Fullness 15 · Booze cap 14 (no Liver of Steel yet) · Spleen 15.**
@@ -40,17 +42,27 @@ skills with prices, class resource, early combat plan). The Moxie guild is share
 Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funkslinging (NEW — two combat items/round)**.
 ✅ All `(P)` on the charsheet. Guild skills: see Character state.
 
-## 🔜 Next-session priorities — run #7, Day 16
+## 🔜 Next-session priorities — run #7, Day 17
 
-1. Login (`launch-chrome.sh` first if 9222 refuses). Load engine + `_openers=[['6032',5],['6029',2]]`.
+1. Login (`launch-chrome.sh` first if 9222 refuses). Load each engine file **separately** (helpers.js ends in a
+   `return`), then `_openers=[['6032',5],['6029',2]]` and the potion heal wrapper (after `fight.js`).
 2. Eat 3 herbal stuffing + 3 later tots. Sell drops (`sellPlan(1, …)`).
-3. **Boilers:** the accordion is 2-handed, so **equip the antique machete (6679) and then the fulminate (7493)**.
-   Buy the potion set (100-meat tomato juice + Gr8ness are *Limit 1/day*; then Ferrigno's 950 + tomato 322), fires
-   as `_finishers`. Count the "10 degrees hotter" lines — 6 boilers. Then masonry → Lord Spookyraven.
-4. If meat runs short, the Slope with Polka of Plenty (6006, 4 casts = 20 turns) paid ~55 a win, 0 losses.
-5. Drink last: **buy Meade ×3 + popskull ×2** (stock is empty) → Meade ×2 + popskull ×2 = 14, then Meade.
+3. **Ron:** buy the **Red Zeppelin ticket** (Black Market row 289, 5,000) if the meat allows, a potion set
+   (Ferrigno's 950 + tomato 322, 5 turns each; 100-meat tomato/Gr8ness Limit 1/day), restock fires (100) and
+   frigid ninja stars (134). Fight 385 with `_bombIf=/Ron|Weasel/`. Ron: Def 170 → bomb him.
+4. Palindome with both charms → Staff of Fats → Staff of Ed → pyramid.
+5. Slope with Polka of Plenty (6006) for meat whenever short (~80 meat a win today).
+6. Drink last: Meade ×3 + popskull ×2 (stock empty) → Meade ×2 + popskull ×2 = 14, then Meade.
 
 ## 🗓️ Session log (this run)
+
+- **Run #7 Day 16 (2026-12-01): 💣 wine bomb, Lord Spookyraven, Shen done, Zeppelin open, Level 13 — ~120 wins,
+  4 losses.** 🍽️ 3 herbal stuffing + 3 later tots = 15 (66 adv). Sold +3,954. Boiler Room 22–0 on potions (Lights
+  Out 902) → 6 boilers → wine bomb → wall → Lord Spookyraven in 6 rounds (blessing, 335 HP) → **Eye of Ed**. Shen drew
+  **Eye of the Stars** (rocketship via Top Floor in 9 fights; Hole in the Sky 5 fights) → **Stankara Stone** (Batsnake
+  took 1–2 per hit; fires + hacky-sack) → **Black Flag** (lost once to the Burning Snake, then ninja stars) → charm #1.
+  One ninja-waiter loss. Protesters ~42 turns 33–0 (Flamin' + musk). Zeppelin 12–1 without a ticket, no Ron. Slope
+  30–0 → **Level 13**. 🍺 Meade ×2 + popskull ×2 = 14, Meade 19.
 
 - **Run #7 Day 15 (2026-11-30): 🍷 vinegar, fulminate cooked — ~155 wins, 0 losses.** 🍽️ 3 herbal stuffing + 3 later
   tots = 15 (66 adv). Sold 34 t8r tots + drops. Slope 102–0 with Polka of Plenty, +5,617. Wine Cellar 45–0 on

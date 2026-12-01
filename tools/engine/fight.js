@@ -9,14 +9,14 @@ window.runFight = async (page, o={}) => {
     const bombNow = window._bombIf && window._bombIf.test(page) && used.size >= (window._bombAfter ?? 1); // opt-in: bomb a named boss after N openers
     if (bombNow || /Naughty Sorority Nurse/.test(page) || (/War Frat Streaker/.test(page) && used.size >= 1)) { // heals 75-100/round: needs >100 per round -> two bombs (Ambidextrous Funkslinging)
       const inv = await INV(); const b = (window._bombs || [2350, 2348, 2040, 630]).filter(x => +(inv[x]||0) > 0);
-      if (b.length) { url = '/fight.php?action=useitem&whichitem='+b[0]+'&whichitem2='+(b[1]||b[0])+'&pwd='+_pwd; log.push('B'); }
+      if (b.length) { const b2 = +(inv[b[0]]) > 1 ? b[0] : b[1]; url = '/fight.php?action=useitem&whichitem='+b[0]+(b2 ? '&whichitem2='+b2 : '')+'&pwd='+_pwd; log.push('B'); } // pairing an item with itself when only 1 is left fails silently
     }
     for (const [id,mp] of (window._openers || [['5005',3],['5008',4],['5012',8]])) {
       if (!o.noSkill && !used.has(id) && have.has(id) && +s.mp >= mp+2) { url='/fight.php?action=skill&whichskill='+id+'&pwd='+_pwd; used.add(id); log.push(id); break; }
     }
     if (!url && rounds >= 7) { // attacks not landing: throw the first two finishers on hand (Funkslinging takes a pair)
       const inv = await INV(); const f = (window._finishers || [630, 2350, 2067, 2397, 2348, 747]).filter(x => +(inv[x]||0) > 0);
-      if (f.length) { const b = +(inv[f[0]]) > 1 ? f[0] : (f[1] || f[0]); url = '/fight.php?action=useitem&whichitem='+f[0]+'&whichitem2='+b+'&pwd='+_pwd; log.push('T'); } }
+      if (f.length) { const b = +(inv[f[0]]) > 1 ? f[0] : f[1]; url = '/fight.php?action=useitem&whichitem='+f[0]+(b ? '&whichitem2='+b : '')+'&pwd='+_pwd; log.push('T'); } }
     if (!url) { url = '/fight.php?action=attack&pwd='+_pwd; log.push('a'); }
     p = await G(url);
   }

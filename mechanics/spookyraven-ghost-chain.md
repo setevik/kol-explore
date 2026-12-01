@@ -331,6 +331,9 @@ Check manor3 for `snarfblat=` links before planning around the six-ingredient re
    fights, since coaltergeists and steam elementals share the zone). **+82 ML** does it in one fight, per the wiki.
    ✅ **The heat persists** — across other fights and across rollover (three boilers one day, three the next).
    ✅ **One-round kills count** — how you kill the boiler doesn't matter, only that you win with the bottle worn.
+   ✅ **Accordion Thief, Level 12, machete + fulminate on potions (max HP ~430 → ~335): 6 boilers in 22 Boiler Room
+   fights, 0 losses** (3 + 2 + 1 across three potion sets). The Lights Out here is **902** → `Get the heck out`.
+   Lord Spookyraven then died in **6 rounds** to the normal fight loop, from 335 HP with the blessing, ending at 94.
    ⚠️ The item's description never shows the temperature; count the "10 degrees hotter" lines yourself.
 6. Wine bomb → click the masonry → the Summoning Chamber (Part 2 below).
 - Lights Out exits (from the wiki): **Wine Cellar 901** `Get out of here right now go go go` · **Laundry Room

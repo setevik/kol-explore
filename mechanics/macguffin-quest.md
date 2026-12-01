@@ -412,6 +412,13 @@ by his brother **Ron**, on the **Red Zeppelin** — both charms are what open th
 Burrow fights) → Eye of the Stars (5 Hole-in-the-Sky fights; the rocketship came from the Top Floor in 2 turns via
 Goth 675 `Gimme Steam` → 677 `Investigate the Whirligigs`) → Murphy's Rancid Black Flag (6 Top Floor fights)**.
 Then protesters ~35 turns (Flamin' ×8 and lynyrd musk from the mall, 100 each) and Ron in 12 Zeppelin fights.
+✅ **Accordion Thief, Level 12 (0 MP-heavy skills, weak melee): Eye of the Stars → Stankara Stone → Black Flag in
+~35 adventures.** Rocketship after 9 Top Floor fights; the Snake With Like Ten Heads on the 5th Hole-in-the-Sky
+fight (potions up). 🚨 **The Batsnake and the Burning Snake of Fire take only 1–2 damage per melee hit** — the
+Batsnake hit the fight loop's round cap, and the Burning Snake beat a 95-HP character. **Bring combat items:**
+fire of unknown origin + exploding hacky-sack finished the Batsnake, and **frigid ninja stars thrown in pairs**
+(`_bombIf=/snake/i`, `_bombAfter=0`) killed the Burning Snake of Fire. Shen's ninja waiters also beat a 95-HP
+character once; ~330 max HP won every club fight.
 🐛 **Keep MP topped up ABOVE a real threshold, not by one item per turn** — a Saucestorm loop drained to 1 MP and a
 fight ran to the 30-round cap; MMJ can be used *inside* the fight to recover.
 
@@ -434,6 +441,8 @@ observed in order: **A Massive Mob of… → A Huge Mob of… → A Mob of… �
 point the Red Zeppelin (385) link goes live** (each step took ~5–10 fights; the last two changed between two checks
 five fights apart, so poll the map for the `snarfblat=385` link rather than waiting to read "Scattered"). The noncombats came far more often than the wiki's "every 7th turn"
 floor — 8 of them in 46 turns.
+✅ **Accordion Thief, Level 12, Flamin' ×6 + lynyrd musk: ~42 turns (33 fights + 9 noncombats), 0 losses**, at
+~100 max HP. The Flamin' stock barely went down (6 → 8 with drops), so two or three are enough.
 - ⭐ **Carry `Flamin' Whatshisname`** (booze, ~100 meat in the mall): with one **in inventory**, *Fire Up Above*
   → `Join in` scares **10** protesters instead of 3. It is consumed per use — carry several.
   ⚠️ It is booze; don't let the day's drink step swallow them.
@@ -453,6 +462,9 @@ floor — 8 of them in 46 turns.
   thrown overboard after a fight with no progress. ✅ With one: **0 throw-offs in 10 fights**, and **the ticket was
   still in inventory afterwards** — boarding and the boss fight did not consume it. (No control run, so this
   shows the ticket works, not how often you'd be thrown off without it.)
+- ⚠️ **No ticket, 12 fights (red skeletons, butlers, the man with the red buttons, Red Snappers, Red Herrings):
+  Ron never appeared**, and one red skeleton beat a 97-HP character. No throw-off message was read, so this does
+  not show whether the crew count reset; buy the ticket before a long Zeppelin session.
 - **Ron "The Weasel" Copperhead: HP 180, Attack 165, Defense 170, Initiative 100, no element.**
   ⚠️ **Defense 170 is an accuracy gate for anything under ~170 Muscle.** ✅ Won in **2 rounds**: **Club Foot
   (lower his Defense) round 1, Lunging Thrust-Smack round 2**, from base Muscle 136 / buffed 180 dual-wielding.
