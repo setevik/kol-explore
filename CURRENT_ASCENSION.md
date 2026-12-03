@@ -24,17 +24,16 @@ Disco Bandit ✅ · **Accordion Thief ▶**. **Create `mechanics/accordion-thief
 skills with prices, class resource, early combat plan). The Moxie guild is shared with the Disco Bandit
 (`guildstore1`), but the trainer rack is the Accordion Thief's own.
 
-## 📊 Character state (end of run #7 Day 16 / 2026-12-01)
+## 📊 Character state (end of run #7 Day 17 / 2026-12-03)
 
-- **Level 13 Accordion Thief** (base Moxie 154), max HP ~104 (~335 on Ferrigno's + tomato juice; +Gr8ness ~430).
-  💰 Meat 7,704. **57 adventures banked**, full 15 · drunk 19 (cap 14). L12/L13 skills not bought.
-- 🎽 stolen accordion · surgical dungarees · head mirror · Lord Spookyraven's spectacles. Pack: antique machete,
-  6 later tots, 8 Flamin' Whatshisname (protester booze — not needed any more), filthy poultices.
-  **No fires, no frigid ninja stars, no tiny houses, no HP potions.**
-- 🗺️ **Level 11 MacGuffin:** diary ✅ · Hidden City ✅ (ancient amulet) · desert 100% ✅ · **Eye of Ed ✅** (Lord
-  Spookyraven dead) · **Of Mice and Shen ✅ → Copperhead Charm #1**. **Merry-Go-Ron:** protesters cleared, Red
-  Zeppelin (385) open, ~12 crew fights done with no ticket and Ron not yet seen. Then the Palindome → Staff of Fats →
-  Staff of Ed → pyramid.
+- **Level 13 Accordion Thief** (base Moxie 162), max HP ~109 (~360 on Ferrigno's + tomato juice).
+  💰 Meat 12,858. **69 adventures banked**, full 15 · drunk 19 (cap 14). L12/L13 skills not bought.
+- 🎽 stolen accordion · surgical dungarees · head mirror · Talisman o' Namsilat · Mega Gem (acc3). Pack: Lord
+  Spookyraven's spectacles, antique machete, 3 later tots, 2 crumbling wooden wheels (7511), 175 ten-leaf clovers
+  (not autosellable). **No fires, ninja stars, tiny houses or HP potions.**
+- 🗺️ **Level 11 MacGuffin:** Staff of Ed built and placed ✅ → **Ancient Buried Pyramid open, Upper Chamber (406)**:
+  3 turns in (2 wheels), Middle Chamber not yet open. Then Middle 407 → Lower Chambers + Control Room → token →
+  bomb → rubble → Ed the Undying (7 forms) → Holy MacGuffin → Council.
 
 ### 🔓 CAPS & SKILLS THIS RUN
 **Fullness 15 · Booze cap 14 (no Liver of Steel yet) · Spleen 15.**
@@ -42,19 +41,26 @@ skills with prices, class resource, early combat plan). The Moxie guild is share
 Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funkslinging (NEW — two combat items/round)**.
 ✅ All `(P)` on the charsheet. Guild skills: see Character state.
 
-## 🔜 Next-session priorities — run #7, Day 17
+## 🔜 Next-session priorities — run #7, Day 18
 
-1. Login (`launch-chrome.sh` first if 9222 refuses). Load each engine file **separately** (helpers.js ends in a
-   `return`), then `_openers=[['6032',5],['6029',2]]` and the potion heal wrapper (after `fight.js`).
-2. Eat 3 herbal stuffing + 3 later tots. Sell drops (`sellPlan(1, …)`).
-3. **Ron:** buy the **Red Zeppelin ticket** (Black Market row 289, 5,000) if the meat allows, a potion set
-   (Ferrigno's 950 + tomato 322, 5 turns each; 100-meat tomato/Gr8ness Limit 1/day), restock fires (100) and
-   frigid ninja stars (134). Fight 385 with `_bombIf=/Ron|Weasel/`. Ron: Def 170 → bomb him.
-4. Palindome with both charms → Staff of Fats → Staff of Ed → pyramid.
-5. Slope with Polka of Plenty (6006) for meat whenever short (~80 meat a win today).
-6. Drink last: Meade ×3 + popskull ×2 (stock empty) → Meade ×2 + popskull ×2 = 14, then Meade.
+1. Login (`launch-chrome.sh` first if 9222 refuses). Load each engine file separately, then `potions.js` and
+   `_openers=[['6032',5],['6029',2]]`.
+2. Eat 3 herbal stuffing + 3 later tots (only 3 tots left — buy or use candied yams). Sell drops.
+3. **Pyramid:** an Iiti Kitty beat the character at 101 HP — **always on potions** here (`pots(1)` per 5 turns).
+   Upper 406 → Middle opens on the 6th Upper turn; Middle 407 → Lower on its 6th, Control Room on its 10th (cure
+   asp poison). **Buy tomb ratchets (~666)** so wheels + ratchets reach 10 turns (2 wheels in hand). Restock tiny
+   houses, fires, frigid ninja stars.
+4. **Ed the Undying:** 7 forms, needs ≥7 adventures, full HP between forms, high MP. Then Council.
+5. Drink last: Meade ×3 + popskull ×2 → Meade ×2 + popskull ×2 = 14, then Meade.
 
 ## 🗓️ Session log (this run)
+
+- **Run #7 Day 17 (2026-12-03): 🐍 Ron, the Palindome, Staff of Ed placed, pyramid open — ~190 wins, 1 loss.** (12-02
+  went unplayed; 143 adventures at login.) 🍽️ 3 herbal stuffing + 3 later tots = 15 (62 adv). Slope 38–0 → ticket
+  (5,000) → **Ron on the 3rd Zeppelin fight** → charm #2 → Talisman. Palindome 23–0 **without potions**: 4 photos +
+  Vol. I → Vol. 2 → Mr. Alarm → Whitey's Grove ~11 turns (rib + oil) → stew → Mega Gem → **Dr. Awkward in 7 rounds** →
+  Staff of Fats → **Staff of Ed** placed. Upper Chamber: 2 wheels, then lost to an Iiti Kitty unbuffed. Slope 81–0,
+  meat 13,670. 🍺 Meade ×2 + popskull ×2 = 14, Meade 19.
 
 - **Run #7 Day 16 (2026-12-01): 💣 wine bomb, Lord Spookyraven, Shen done, Zeppelin open, Level 13 — ~120 wins,
   4 losses.** 🍽️ 3 herbal stuffing + 3 later tots = 15 (66 adv). Sold +3,954. Boiler Room 22–0 on potions (Lights

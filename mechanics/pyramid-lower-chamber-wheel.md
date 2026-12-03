@@ -120,6 +120,8 @@ unnamed positions in between.
 | **Middle Chamber (407)** | **6th** (one-time) | *Further Down Dooby-Doo Down Down* | **the Lower Chambers** |
 | Middle Chamber (407) | **10th** (one-time) | *Under Control* | **the Control Room** |
 
+⚠️ **Upper Chamber monsters hit hard:** an **Iiti Kitty beat a Level 13 Accordion Thief at 101 max HP** on the 3rd
+turn (after two tomb bat wins). Come in on HP potions. Crumbling wooden wheel = item **7511**.
 ⇒ **~16 turns open everything**, and the Upper Chamber has already handed you a wheel on the way. The Staff of
 Ed going into the Desert Beach socket is what opens the Upper Chamber.
 **Lower Chambers without a token** show the basket room and give the **ancient bronze token**; **with the ancient

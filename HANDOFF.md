@@ -35,8 +35,8 @@
      engine from `tools/engine/` (see its README).
      🐛 **`kol-cdp.mjs` takes ONE file per call** (extra arguments are read as the timeout), and each engine file
      ends in a `return`, so concatenating them runs only the first. Load them one call at a time.
-     🐛 **Reloading `fight.js` replaces `window.heal`** — any wrapper (e.g. the potion heal) must be re-installed
-     after it, with `_baseHeal` re-captured from the new `heal`.
+     🐛 **Reloading `fight.js` replaces `window.heal`** — re-run `tools/engine/potions.js` (the HP-potion heal
+     wrapper + `pots(n)`) after it. Keep reusable helpers in `tools/engine/`, not the scratchpad, which gets cleared.
      🐛 **Never pair a combat item with itself when only one is left** — `whichitem=X&whichitem2=X` with one X in
      stock does nothing ("You twiddle your thumbs") and still costs the round. `fight.js` now throws a lone item
      alone; hand-written throw loops must check the count too (a 15-round fire loop on the Batsnake ended with the last fire

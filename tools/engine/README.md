@@ -9,6 +9,7 @@ node tools/kol-cdp.mjs tools/engine/fight.js     # runFight(page,{noSkill}), hea
 node tools/kol-cdp.mjs tools/engine/burst.js     # burst(snarf, n, stopFn, chooser), pyrLinks()
 node tools/kol-cdp.mjs tools/engine/estate.js    # post-Ronin: pullAll(), sellPlan(keep, protectRe), sellPlanRun(plan)
 node tools/kol-cdp.mjs tools/engine/cyrpt.js     # optional: evil(), _cy, useEvilEyes(), balladHeal (Accordion Thief)
+node tools/kol-cdp.mjs tools/engine/potions.js   # optional, after fight.js: heal() keeps the HP-potion set up; pots(n)
 ```
 
 `fight.js`'s combat line is the **Disco Bandit dance combo** (5005 → 5008 → 5012, then weapon attacks) — swap

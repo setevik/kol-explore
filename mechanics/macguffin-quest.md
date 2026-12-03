@@ -465,6 +465,8 @@ floor — 8 of them in 46 turns.
 - ⚠️ **No ticket, 12 fights (red skeletons, butlers, the man with the red buttons, Red Snappers, Red Herrings):
   Ron never appeared**, and one red skeleton beat a 97-HP character. No throw-off message was read, so this does
   not show whether the crew count reset; buy the ticket before a long Zeppelin session.
+- ✅ **With the ticket, the same character met Ron on the 3rd Zeppelin fight** of the next session (crew kills from
+  the ticketless day evidently counted). Paired frigid ninja stars + fires (`_bombIf=/Weasel/`) killed him.
 - **Ron "The Weasel" Copperhead: HP 180, Attack 165, Defense 170, Initiative 100, no element.**
   ⚠️ **Defense 170 is an accuracy gate for anything under ~170 Muscle.** ✅ Won in **2 rounds**: **Club Foot
   (lower his Defense) round 1, Lunging Thrust-Smack round 2**, from base Muscle 136 / buffed 180 dual-wielding.

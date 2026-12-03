@@ -141,6 +141,12 @@ Dr. Awkward's "ineptitude field" means you cannot fight him yet; he clubs you do
 label); Ron in 13 Zeppelin fights; photos + Vol. I in 34 Palindome turns; **bird rib ~2,500 + lion oil ~1,500 from
 the mall**; Awkward in 4 rounds. 🐛 Meat paste is made with a POST to `craft.php` (`action=makepaste`,
 `whichitem=25`, `qty`) — the GET form answers *Invalid input*.
+✅ **Accordion Thief, Level 13, max HP ~105 (no potions in the Palindome): photos + Vol. I in 23 fights, 0 losses**
+(the egg photo came on the 2nd turn). Bird rib (2262) ~2,494 and lion oil (2263) ~2,400 in the mall, so **Whitey's
+Grove (100) is the cheap route:** both dropped in ~11 turns (white lions, whitesnakes). Its noncombats are
+**73** (fence), **74** (dancing white guy) and **75** (rapids) — none blocks progress, so let the loop take any
+option. Ids: wet stew 2265 · stunt nuts 2264 · *2 Love Me, Vol. 2* 7270 · Mega Gem 2267. Dr. Awkward died in **7
+rounds** on potions (~360 HP) with frigid ninja stars + fires as `_bombs`.
 7. ✅ **Measured (Level 12 Seal Clubber, Muscle ~189, dual-wield):** Club Foot → Lunging Thrust-Smack, **dead in
    2 rounds, 0 damage taken**. Drops **Staff of Fats** (+ Drowsy Sword). Meat-paste **headpiece of the Staff of Ed +
    Staff of Fats → Staff of Ed (2325)**, then `place.php?whichplace=desertbeach&action=db_pyramid1` plugs it in
