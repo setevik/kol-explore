@@ -206,6 +206,7 @@ high-HP boss that hits harder over time, see the boss note in `HANDOFF.md`.
    turns** to appear (2 of the others first). No scrip in storage? Three Shore trips (9 adventures) buy the plans.
    ✅ Re-verified on a Level 13 Muscle class: 146 arrived on the **7th** Frat House turn (6 War Pledge / drill
    sergeant fights, all one round), labels `Wander this way` · `Wander that way` · `Screw this, head to the roof`.
+   ✅ On an Accordion Thief, 146 came on the **1st** Frat House turn — the wait is luck, not a fixed count.
    The island page then shows **`The Battlefield [Image #0]`** and the quest log flips to *"You've managed to get
    the war… started"*.
    ⚠️ **The battlefield zone is tied to the outfit:** snarf **140** is *"The Battlefield (War Hippy Fatigues)"*
@@ -298,6 +299,7 @@ high-HP boss that hits harder over time, see the boss note in `HANDOFF.md`.
 | 4x (Lighthouse + Farm), same character, Level 13 → 14 | ~153 | 13 (#19 -> #32), 0 losses |
 | 1x → 2x, **Level 12–13 Sauceror** (Saucestorm, potion trio) | ~66 | 14 (#0 -> #14), 1 loss |
 | 4x (Lighthouse + Farm), same Sauceror, Level 13 | 147 | 13 (#14 -> #27), 0 losses |
+| 1x, **Level 13 Accordion Thief** (Moxie ~170, Accordion Bash + Dissonant Riff, **no potions**, max HP ~106–150) | 8 | 1 (#0 -> #1), **1 loss** (Sorority Operator) — come in on potions |
 | 1x, **Level 12 Disco Bandit** (Moxie ~140, dance combo + broken beer bottle, no potions) | 60 | 7 (#0 -> #7), 1 loss (attack-only test) |
 | 2x (Lighthouse), same character, Level 12 → 13 | 51 | 5 (#7 -> #12), 0 losses |
 | 4x (Lighthouse + Farm), same Disco Bandit, Level 13 | ~135 | 12 (#13 -> #25), 2 losses (both the nurse above) |

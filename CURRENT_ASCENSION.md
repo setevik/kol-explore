@@ -24,16 +24,17 @@ Disco Bandit ✅ · **Accordion Thief ▶**. **Create `mechanics/accordion-thief
 skills with prices, class resource, early combat plan). The Moxie guild is shared with the Disco Bandit
 (`guildstore1`), but the trainer rack is the Accordion Thief's own.
 
-## 📊 Character state (end of run #7 Day 17 / 2026-12-03)
+## 📊 Character state (end of run #7 Day 18 / 2026-12-04)
 
-- **Level 13 Accordion Thief** (base Moxie 162), max HP ~109 (~360 on Ferrigno's + tomato juice).
-  💰 Meat 12,858. **69 adventures banked**, full 15 · drunk 19 (cap 14). L12/L13 skills not bought.
-- 🎽 stolen accordion · surgical dungarees · head mirror · Talisman o' Namsilat · Mega Gem (acc3). Pack: Lord
-  Spookyraven's spectacles, antique machete, 3 later tots, 2 crumbling wooden wheels (7511), 175 ten-leaf clovers
-  (not autosellable). **No fires, ninja stars, tiny houses or HP potions.**
-- 🗺️ **Level 11 MacGuffin:** Staff of Ed built and placed ✅ → **Ancient Buried Pyramid open, Upper Chamber (406)**:
-  3 turns in (2 wheels), Middle Chamber not yet open. Then Middle 407 → Lower Chambers + Control Room → token →
-  bomb → rubble → Ed the Undying (7 forms) → Holy MacGuffin → Council.
+- **Level 13 Accordion Thief** (base Moxie ~170), max HP ~150 in the War Hippy Fatigues (~480 on Ferrigno's +
+  tomato juice + Gr8ness). 💰 Meat **21,214**. **50 adventures banked**, full 15 · drunk 19 (cap 14). L12/L13 skills
+  not bought (Ode to Booze / Cone of Zydeco 7,500 each).
+- 🎽 stolen accordion · **War Hippy Fatigues** (headband, corduroys, sunglasses) worn. Pack: Frat Boy Ensemble,
+  Talisman, Mega Gem, spectacles, machete, 6 frigid ninja stars, 5 tiny houses, 175 ten-leaf clovers. **No later
+  tots, no HP potions.**
+- ✅ **Level 11 MacGuffin DONE** (Ed in 7 forms, 0 damage; Council turned in).
+- ⚔️ **Level 12 Island War STARTED (hippy side):** dinghy built, war begun, **Battlefield (140) Image #1**, 8 wins,
+  1 loss unbuffed (Sorority Operator at 106 max HP). No side quests yet.
 
 ### 🔓 CAPS & SKILLS THIS RUN
 **Fullness 15 · Booze cap 14 (no Liver of Steel yet) · Spleen 15.**
@@ -41,19 +42,24 @@ skills with prices, class resource, early combat plan). The Moxie guild is share
 Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funkslinging (NEW — two combat items/round)**.
 ✅ All `(P)` on the charsheet. Guild skills: see Character state.
 
-## 🔜 Next-session priorities — run #7, Day 18
+## 🔜 Next-session priorities — run #7, Day 19
 
-1. Login (`launch-chrome.sh` first if 9222 refuses). Load each engine file separately, then `potions.js` and
-   `_openers=[['6032',5],['6029',2]]`.
-2. Eat 3 herbal stuffing + 3 later tots (only 3 tots left — buy or use candied yams). Sell drops.
-3. **Pyramid:** an Iiti Kitty beat the character at 101 HP — **always on potions** here (`pots(1)` per 5 turns).
-   Upper 406 → Middle opens on the 6th Upper turn; Middle 407 → Lower on its 6th, Control Room on its 10th (cure
-   asp poison). **Buy tomb ratchets (~666)** so wheels + ratchets reach 10 turns (2 wheels in hand). Restock tiny
-   houses, fires, frigid ninja stars.
-4. **Ed the Undying:** 7 forms, needs ≥7 adventures, full HP between forms, high MP. Then Council.
-5. Drink last: Meade ×3 + popskull ×2 → Meade ×2 + popskull ×2 = 14, then Meade.
+1. Login. Load each engine file separately, then `potions.js`; `_openers=[['6032',5],['6029',2]]`.
+2. Eat: 3 herbal stuffing + 3 later tots (buy tots or another adv-dense food — none in hand). Sell drops.
+3. **Battlefield 140 on potions** (`pots(1)` + Gr8ness, recast every 5 turns): unbuffed loses. Meat is there
+   (21k). Push to **Image #7** → Lighthouse → Sonofa Beach (136) 5 barrels → turn in with `&pwd` → Farm at #13.
+   Keep the War Hippy Fatigues on. Restock tiny houses / MP (MP restore memory note).
+4. Consider buying Ode to Booze (7,500) once potions are funded.
+5. Drink last: Meade ×2 + popskull ×2 = 14, then Meade (Meade now ~345).
 
 ## 🗓️ Session log (this run)
+
+- **Run #7 Day 18 (2026-12-04): ⚱️ Ed the Undying, MacGuffin turned in, Island War started — ~140 wins, 1 loss.**
+  🍽️ 3 herbal stuffing + 3 later tots = 15. Upper Chamber 3 turns → Middle open + 3rd wheel; Middle 11 turns → Control
+  Room. 3 wheels + 1 dropped + 6 bought ratchets = 10 turns → token, bomb, rubble. Slope 39–0 (+2,343). **Ed: all 7
+  forms, 3–4 rounds each, 0 damage** (Ferrigno's + tomato + Gr8ness + Connery's + Madrigal, 479 HP). Council → war.
+  2 Shore trips + 1 scrip → dinghy; Frat House roof NC on the **1st** turn. Battlefield 8–1 unbuffed (#1). Slope 77–0;
+  sold drops **+15,412** → 21,214 meat. 🍺 Meade, popskull ×2, Meade = 14, Meade 19.
 
 - **Run #7 Day 17 (2026-12-03): 🐍 Ron, the Palindome, Staff of Ed placed, pyramid open — ~190 wins, 1 loss.** (12-02
   went unplayed; 143 adventures at login.) 🍽️ 3 herbal stuffing + 3 later tots = 15 (62 adv). Slope 38–0 → ticket

@@ -122,6 +122,9 @@ unnamed positions in between.
 
 ⚠️ **Upper Chamber monsters hit hard:** an **Iiti Kitty beat a Level 13 Accordion Thief at 101 max HP** on the 3rd
 turn (after two tomb bat wins). Come in on HP potions. Crumbling wooden wheel = item **7511**.
+✅ **Measured (Accordion Thief on potions):** Upper turns 4–8 gave the Middle Chamber (6th) and a wheel (8th), 0
+losses; the Middle Chamber's *Under Control* came on its **11th** turn here (one turn after the 10th the table
+says), so stop on the Control Room appearing, not on a count. Middle turns dropped 1 tomb ratchet on the way.
 ⇒ **~16 turns open everything**, and the Upper Chamber has already handed you a wheel on the way. The Staff of
 Ed going into the Desert Beach socket is what opens the Upper Chamber.
 **Lower Chambers without a token** show the basket room and give the **ancient bronze token**; **with the ancient
@@ -177,6 +180,9 @@ each ratchet the same way, one at a time, re-reading the label between them.
    Ghostly + Astral Shell, max HP 332, MP 101:** all seven forms, **0 losses, no damage taken**, rounds
    4 · 4 · 3 · 3 · 3 · 2 · 2 with the dance combo (Dance of Doom → Dance II → Face Stab) then one weapon attack.
    MP 101 → 35. A buffed Moxie far above Ed's Attack 180 means he simply never connects.
+   ✅ **Accordion Thief, Level 13, potion set + Connery's + Moxious Madrigal, max HP 479, MP 87:** all seven forms,
+   **0 losses, no damage taken**, 3 rounds each (4 on form 6) with Accordion Bash → Dissonant Riff → one attack.
+   One potion set covers it: forms 6–7 (16 and 8 HP) need no buffs.
    🐛 **Detect the win by the item (Holy MacGuffin, 2334), not by text** — Ed's own dialogue says "Holy MacGuffin",
    and a text check stopped the series after form 1 (harmless only because the fight stays open).
 6. **HOLY MACGUFFIN** → Council turn-in → spine quest COMPLETE.
