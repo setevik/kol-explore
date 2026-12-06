@@ -24,17 +24,15 @@ Disco Bandit ✅ · **Accordion Thief ▶**. **Create `mechanics/accordion-thief
 skills with prices, class resource, early combat plan). The Moxie guild is shared with the Disco Bandit
 (`guildstore1`), but the trainer rack is the Accordion Thief's own.
 
-## 📊 Character state (end of run #7 Day 18 / 2026-12-04)
+## 📊 Character state (end of run #7 Day 19 / 2026-12-06)
 
-- **Level 13 Accordion Thief** (base Moxie ~170), max HP ~150 in the War Hippy Fatigues (~480 on Ferrigno's +
-  tomato juice + Gr8ness). 💰 Meat **21,214**. **50 adventures banked**, full 15 · drunk 19 (cap 14). L12/L13 skills
-  not bought (Ode to Booze / Cone of Zydeco 7,500 each).
-- 🎽 stolen accordion · **War Hippy Fatigues** (headband, corduroys, sunglasses) worn. Pack: Frat Boy Ensemble,
-  Talisman, Mega Gem, spectacles, machete, 6 frigid ninja stars, 5 tiny houses, 175 ten-leaf clovers. **No later
-  tots, no HP potions.**
-- ✅ **Level 11 MacGuffin DONE** (Ed in 7 forms, 0 damage; Council turned in).
-- ⚔️ **Level 12 Island War STARTED (hippy side):** dinghy built, war begun, **Battlefield (140) Image #1**, 8 wins,
-  1 loss unbuffed (Sorority Operator at 106 max HP). No side quests yet.
+- **Level 13 Accordion Thief** (base Moxie ~175), max HP ~158 in the War Hippy Fatigues (~430 on Ferrigno's +
+  tomato juice + Gr8ness). 💰 Meat **11,049**. **51 adventures banked**, full 15 · drunk 19 (cap 14).
+- 🎽 stolen accordion · **War Hippy Fatigues** worn. Pack: ~14 tiny houses, 6 frigid ninja stars, 2 patchouli oil
+  bombs + 2 exploding hackensacks (Lighthouse leftovers), 2 sake bombs, 2 beer bombs, 175 ten-leaf clovers.
+  No HP potions left.
+- ⚔️ **Island War (hippy side): Battlefield (140) Image #13**, multiplier **4x** — **Lighthouse ✅ Farm ✅**.
+  Junkyard / Orchard / Concert / Nunnery links are on the island map.
 
 ### 🔓 CAPS & SKILLS THIS RUN
 **Fullness 15 · Booze cap 14 (no Liver of Steel yet) · Spleen 15.**
@@ -42,17 +40,22 @@ skills with prices, class resource, early combat plan). The Moxie guild is share
 Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funkslinging (NEW — two combat items/round)**.
 ✅ All `(P)` on the charsheet. Guild skills: see Character state.
 
-## 🔜 Next-session priorities — run #7, Day 19
+## 🔜 Next-session priorities — run #7, Day 20
 
 1. Login. Load each engine file separately, then `potions.js`; `_openers=[['6032',5],['6029',2]]`.
-2. Eat: 3 herbal stuffing + 3 later tots (buy tots or another adv-dense food — none in hand). Sell drops.
-3. **Battlefield 140 on potions** (`pots(1)` + Gr8ness, recast every 5 turns): unbuffed loses. Meat is there
-   (21k). Push to **Image #7** → Lighthouse → Sonofa Beach (136) 5 barrels → turn in with `&pwd` → Farm at #13.
-   Keep the War Hippy Fatigues on. Restock tiny houses / MP (MP restore memory note).
-4. Consider buying Ode to Booze (7,500) once potions are funded.
-5. Drink last: Meade ×2 + popskull ×2 = 14, then Meade (Meade now ~345).
+2. Eat: 3 herbal stuffing + candied yams (later tots are ~6,800 now). Buy only ONE Gr8ness (100; the rest 1,170).
+3. **Battlefield 140 on potions** (unbuffed loses to Sorority Operators): #13 → #32, ~10 wins per image ⇒ ~190
+   wins. Each potion set ~1,270 / 5 turns; sell battle drops between chunks; Slope + sell when meat runs low.
+4. At #32: the hippy boss **The Man** — DPS race, see `mechanics/island-war.md`. Then Council → Level 13 tower.
+5. Drink last: Meade ×2 + popskull ×2 = 14, then Meade (Meade ~383 now).
 
 ## 🗓️ Session log (this run)
+
+- **Run #7 Day 19 (2026-12-06): 💥 Lighthouse and Farm done, war at Image #13 — ~130 wins, 5 losses.** (12-05
+  unplayed; 146 adventures at login.) 🍽️ 3 herbal stuffing + candied yams = 15. 4 Gr8ness bought at 1,170 each
+  (mistake). Battlefield on potions 20–0 (#1 → #4), unbuffed 24–5 (#4 → #6, Sorority Operators), potions to #7.
+  Sonofa Beach **49 turns** → 5 barrels → Lighthouse. Farm accepted at #7: 36–0. Battlefield 4x on potions 30–0
+  (#7 → #13). Slope 26–0. Drops sold +5,820 in all. 🍺 Meade ×2 + popskull ×2 = 14, Meade 19.
 
 - **Run #7 Day 18 (2026-12-04): ⚱️ Ed the Undying, MacGuffin turned in, Island War started — ~140 wins, 1 loss.**
   🍽️ 3 herbal stuffing + 3 later tots = 15. Upper Chamber 3 turns → Middle open + 3rd wheel; Middle 11 turns → Control

@@ -229,6 +229,9 @@ high-HP boss that hits harder over time, see the boss note in `HANDOFF.md`.
   ✅ **Measured: 26 turns → 5 lobsterfrogmen → 5 barrels, 0 losses** (21 of the 26 were noncombats; the zone is
   **10% combat**, and every lobsterfrogman drops a barrel, so the turns go on finding them, not on drops).
   ML 171, Defense 152, 190 HP — one round each for a Level 13 Muscle class.
+  ⚠️ **Re-measured (Level 13 Accordion Thief): 49 turns → 5 lobsterfrogmen → 5 barrels**, one noncombat Beaten
+  Up. The 25-turn figure is a good day, not the norm — budget up to ~50, and don't burn HP potions on this zone
+  (swap `heal` back to `_baseHeal` so the potion wrapper doesn't fire on noncombat turns).
   ✅ Re-measured (Level 12 Disco Bandit): **25 turns → 5 lobsterfrogmen → 5 barrels**. ⚠️ **One of the zone's
   noncombats can take you to 0 HP** (Beaten Up after a run of plain noncombats, no fight lost) — a loop must check
   Beaten Up after noncombats too, not just after fights. Tiny house → continue.
@@ -252,6 +255,8 @@ high-HP boss that hits harder over time, see the boss note in `HANDOFF.md`.
 
 ## The Farm side quest (verified in-game) - the cheapest second doubling
 
+- ✅ **The farmer accepted at Image #7**, right after the Lighthouse turn-in (Accordion Thief) — try him as soon as
+  the Lighthouse is done instead of waiting for #13. That run: Barn 7 turns, zones 10 + 9 + 10, **36 wins, 0 losses**.
 - Opens once the front is ~**Image #13** (Farm / Nunnery / Orchard were all reachable then; the
   **Junkyard was still gated**).
 - **Accept it at `bigisland.php?place=farm&action=farmer&pwd=<hash>`** ("Ach! Me farm, it's overrun! Dooks all
@@ -300,6 +305,9 @@ high-HP boss that hits harder over time, see the boss note in `HANDOFF.md`.
 | 1x → 2x, **Level 12–13 Sauceror** (Saucestorm, potion trio) | ~66 | 14 (#0 -> #14), 1 loss |
 | 4x (Lighthouse + Farm), same Sauceror, Level 13 | 147 | 13 (#14 -> #27), 0 losses |
 | 1x, **Level 13 Accordion Thief** (Moxie ~170, Accordion Bash + Dissonant Riff, **no potions**, max HP ~106–150) | 8 | 1 (#0 -> #1), **1 loss** (Sorority Operator) — come in on potions |
+| 1x, same Accordion Thief **on Ferrigno's + tomato juice + Gr8ness** (max HP ~430) | 20 | 3 (#1 -> #4), 0 losses |
+| 1x, same character **unbuffed** (max HP ~153) | 28 | 2 (#4 -> #6), **5 losses** — 4 of them Sorority Operators, worse the deeper the front |
+| 2x → 4x (Lighthouse, then Farm), same character on potions | 42 | 7 (#6 -> #13), 0 losses |
 | 1x, **Level 12 Disco Bandit** (Moxie ~140, dance combo + broken beer bottle, no potions) | 60 | 7 (#0 -> #7), 1 loss (attack-only test) |
 | 2x (Lighthouse), same character, Level 12 → 13 | 51 | 5 (#7 -> #12), 0 losses |
 | 4x (Lighthouse + Farm), same Disco Bandit, Level 13 | ~135 | 12 (#13 -> #25), 2 losses (both the nurse above) |
