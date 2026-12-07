@@ -6,6 +6,7 @@ window.runFight = async (page, o={}) => {
     const s = await ST(); rounds++;
     const have = new Set(skillsIn(p).map(x=>x.id));
     let url = null;
+    if (window._fleeIf && window._fleeIf.test(page)) { p = await G('/fight.php?action=runaway&pwd='+_pwd); log.push('R'); if (!inFight(p)) return {res:'fled', rounds, log:log.join(''), monster:(page.match(/id=["']?monname["']?>([^<]+)/)||[])[1], items:[], page:p}; continue; } // opt-in: run from a named monster you cannot out-damage (e.g. /Naughty Sorority Nurse/)
     const bombNow = window._bombIf && window._bombIf.test(page) && used.size >= (window._bombAfter ?? 1); // opt-in: bomb a named boss after N openers
     if (bombNow || /Naughty Sorority Nurse/.test(page) || (/War Frat Streaker/.test(page) && used.size >= 1)) { // heals 75-100/round: needs >100 per round -> two bombs (Ambidextrous Funkslinging)
       const inv = await INV(); const b = (window._bombs || [2350, 2348, 2040, 630]).filter(x => +(inv[x]||0) > 0);

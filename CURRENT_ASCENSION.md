@@ -24,15 +24,15 @@ Disco Bandit ✅ · **Accordion Thief ▶**. **Create `mechanics/accordion-thief
 skills with prices, class resource, early combat plan). The Moxie guild is shared with the Disco Bandit
 (`guildstore1`), but the trainer rack is the Accordion Thief's own.
 
-## 📊 Character state (end of run #7 Day 19 / 2026-12-06)
+## 📊 Character state (end of run #7 Day 20 / 2026-12-07)
 
-- **Level 13 Accordion Thief** (base Moxie ~175), max HP ~158 in the War Hippy Fatigues (~430 on Ferrigno's +
-  tomato juice + Gr8ness). 💰 Meat **11,049**. **51 adventures banked**, full 15 · drunk 19 (cap 14).
-- 🎽 stolen accordion · **War Hippy Fatigues** worn. Pack: ~14 tiny houses, 6 frigid ninja stars, 2 patchouli oil
-  bombs + 2 exploding hackensacks (Lighthouse leftovers), 2 sake bombs, 2 beer bombs, 175 ten-leaf clovers.
-  No HP potions left.
-- ⚔️ **Island War (hippy side): Battlefield (140) Image #13**, multiplier **4x** — **Lighthouse ✅ Farm ✅**.
-  Junkyard / Orchard / Concert / Nunnery links are on the island map.
+- **Level 14 Accordion Thief** (base Moxie ~182), max HP ~165 in the War Hippy Fatigues (~470 on Ferrigno's +
+  tomato juice + Gr8ness). 💰 Meat **5,033**. **57 adventures banked**, full 15 · drunk 19 (cap 14). Beaten Up (4)
+  at bedtime — clear it first. **No tiny houses, no HP potions, no MP restoratives.**
+- 🎽 stolen accordion · **War Hippy Fatigues** worn. Pack: sake bombs / beer bombs (drinks), exploding hacky-sack,
+  175 ten-leaf clovers.
+- ⚔️ **Island War (hippy side): Battlefield (140) Image #27**, multiplier **4x** (Lighthouse ✅ Farm ✅). ~5 images
+  to the boss.
 
 ### 🔓 CAPS & SKILLS THIS RUN
 **Fullness 15 · Booze cap 14 (no Liver of Steel yet) · Spleen 15.**
@@ -40,16 +40,22 @@ skills with prices, class resource, early combat plan). The Moxie guild is share
 Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funkslinging (NEW — two combat items/round)**.
 ✅ All `(P)` on the charsheet. Guild skills: see Character state.
 
-## 🔜 Next-session priorities — run #7, Day 20
+## 🔜 Next-session priorities — run #7, Day 21
 
-1. Login. Load each engine file separately, then `potions.js`; `_openers=[['6032',5],['6029',2]]`.
-2. Eat: 3 herbal stuffing + candied yams (later tots are ~6,800 now). Buy only ONE Gr8ness (100; the rest 1,170).
-3. **Battlefield 140 on potions** (unbuffed loses to Sorority Operators): #13 → #32, ~10 wins per image ⇒ ~190
-   wins. Each potion set ~1,270 / 5 turns; sell battle drops between chunks; Slope + sell when meat runs low.
-4. At #32: the hippy boss **The Man** — DPS race, see `mechanics/island-war.md`. Then Council → Level 13 tower.
-5. Drink last: Meade ×2 + popskull ×2 = 14, then Meade (Meade ~383 now).
+1. Login. Load each engine file separately (fight.js now has `_fleeIf`), then `potions.js`;
+   `_openers=[['6032',5],['6029',2]]`, `_fleeIf=/Naughty Sorority Nurse/`.
+2. Clear Beaten Up (tiny house). Eat: 3 herbal stuffing + candied yams. Only ONE Gr8ness.
+3. Meat is short (5k): sell drops, buy tiny houses + an MP restorative, a few potion sets; Slope + sell if needed.
+4. **Battlefield 140 on potions** #27 → #32 (~50 wins), then **The Man** — DPS race, see `mechanics/island-war.md`.
+   Then Council → Level 13 tower.
+5. Drink last: Meade ×2 + popskull ×2 = 14, then Meade (Meade ~383).
 
 ## 🗓️ Session log (this run)
+
+- **Run #7 Day 20 (2026-12-07): ⚔️ war #13 → #27, Level 14 — ~146 wins, 7 losses, 1 fled.** 🍽️ 3 herbal stuffing
+  + candied yams = 15. Potions 25–0 (#13 → #16); unbuffed 73 fights, 5 losses (#16 → #23); potions again to #27
+  with MP running out twice (tiny houses eaten by the MP top-up). Naughty Sorority Nurse: no bombs (beer/sake bombs are
+  drinks) → ran; added `_fleeIf` to fight.js. Drops sold ~+7,500. 🍺 Meade ×2 + popskull ×2 = 14, Meade 19.
 
 - **Run #7 Day 19 (2026-12-06): 💥 Lighthouse and Farm done, war at Image #13 — ~130 wins, 5 losses.** (12-05
   unplayed; 146 adventures at login.) 🍽️ 3 herbal stuffing + candied yams = 15. 4 Gr8ness bought at 1,170 each

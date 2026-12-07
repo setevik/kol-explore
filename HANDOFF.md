@@ -1197,3 +1197,8 @@ consumed through their **own endpoint** and count against their own daily cap (*
    → **fill to exactly it with a look-ahead guard, then ONE overdrink — and STOP adventuring** (HARD RULE 1).
    Bottle counts follow the cap; see `mechanics/drinking-strategy.md`.
 7. Write the lore diary → close the KoL tab → commit & push.
+
+- ⚠️ **`burst`'s `topMP(40)` eats tiny houses for MP.** On a long potion-buffed grind (max HP ~470, heals by
+  Cannelloni Cocoon), the stack of tiny houses goes to MP and then Beaten Up can't be cleared: measured, 5 houses
+  gone in ~10 battlefield turns, then `cannot heal` / `beaten up` stops. Stock a dedicated MP restorative (see the
+  MP-restore note) alongside the houses before a long grind.

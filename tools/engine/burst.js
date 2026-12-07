@@ -13,7 +13,7 @@ window.burst = async (snarf, n, stopFn, chooser) => {
     const before = +s.adventures;
     let p = await G('/adventure.php?snarfblat='+snarf);
     if (inFight(p)) { const r = await runFight(p); out.mons[r.monster]=(out.mons[r.monster]||0)+1; r.items.forEach(x=>out.items[x]=(out.items[x]||0)+1);
-      if (r.res==='win') out.w++; else { out.l++; out.stop='fight '+r.res+' vs '+r.monster; break; } free=0; continue; }
+      if (r.res==='win') out.w++; else if (r.res==='fled') out.fled=(out.fled||0)+1; else { out.l++; out.stop='fight '+r.res+' vs '+r.monster; break; } free=0; continue; }
     const ch = getChoice(p);
     if (ch) { const o = opts(p); const pick = chooser && chooser(ch, o); if (!pick) { out.stop='unknown choice '+ch+': '+o.map(x=>x.label).join(' / '); break; }
       p = await P('/choice.php',{whichchoice:ch, option:pick, pwd:_pwd}); out.nc.push(ch+':'+(o.find(x=>x.opt==pick)||{}).label);

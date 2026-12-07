@@ -16,7 +16,7 @@ node tools/kol-cdp.mjs tools/engine/potions.js   # optional, after fight.js: hea
 the skill list for another class (see `mechanics/<class>-class.md`). Afterwards drive the game with inline code:
 `node tools/kol-cdp.mjs "return await burst(140, 25)" 600000`.
 
-**Knobs on `window`:** `_openers=[[skillId,mp],…]` (cast once each, in order) · `_bombIf=/>Monster Name</` +
+**Knobs on `window`:** `_openers=[[skillId,mp],…]` (cast once each, in order) · `_fleeIf=/Monster Name/` (run away from it; burst counts `fled` and goes on) · `_bombIf=/>Monster Name</` +
 `_bombAfter=N` + `_bombs=[itemIds]` — after N openers, throw two items per round (Ambidextrous Funkslinging) at a
 named boss. ⚠️ Match the **`>Name<` of the monname span**, not "fighting Name" — the page markup sits between
 those words, so `/fighting The Boss Bat/` silently never fired and the fight was lost on plain attacks.
