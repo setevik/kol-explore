@@ -60,8 +60,10 @@ It cost one loss and a Beaten Up before the cause was found.
 `fight.php?action=useitem&whichitem=<a>&whichitem2=<b>`) a **beer bomb + water pipe bomb** (55–75 each — both drop on
 this battlefield) killed her in 2 rounds. Without it: a stun (macrame net / superamplified boom box, per the wiki).
 ⇒ **Give the fight loop a monster-name rule for her**, not a round cap — a cap only decides *when* you lose.
-⚠️ **Beer bombs and sake bombs are DRINKS, not combat items** — they drop on this battlefield but never show in the
-fight's item list, so they can't be the pair. ✅ **No >100-per-round pair on hand? Run:** `window._fleeIf =
+⚠️ **Battlefield beer bombs (2350) vanish into the fight loop's finisher rule.** `runFight`'s default
+`_finishers` includes 2350 and 2348, so any ordinary fight past round 7 throws them, and the stack is gone by the
+time you need it. Measured: 5 beer bombs dropped across two days, 0 in inventory both evenings. ⇒ Set
+`window._finishers=[353,7208]` (or anything else) while grinding to keep them for the Nurse and the boss. ✅ **No >100-per-round pair on hand? Run:** `window._fleeIf =
 /Naughty Sorority Nurse/` makes `runFight` use `action=runaway` until it sticks (took a few tries), and `burst` counts
 it as `fled` and carries on. One turn lost instead of a 30-round loss.
 
@@ -315,6 +317,7 @@ high-HP boss that hits harder over time, see the boss note in `HANDOFF.md`.
 | 4x, same Accordion Thief, **Level 14**, potions | 25 | 3 (#13 -> #16), 0 losses |
 | 4x, same character, Level 14 **unbuffed** (max HP ~162) | 73 | 7 (#16 -> #23), 5 losses (Panty Raiders, a Bongadier) — fine to #21, losses climb after |
 | 4x, same character, potions again | 48 | 4 (#23 -> #27), 2 losses + 1 Nurse fled; **MP ran out twice** at ~470 max HP |
+| 4x, same Accordion Thief, Level 14, potions then unbuffed + Mountain Stream soda | 58 | 5 (#27 -> #32), 1 loss (the Streaker) — the first 27 wins moved only one image |
 | 1x, **Level 12 Disco Bandit** (Moxie ~140, dance combo + broken beer bottle, no potions) | 60 | 7 (#0 -> #7), 1 loss (attack-only test) |
 | 2x (Lighthouse), same character, Level 12 → 13 | 51 | 5 (#7 -> #12), 0 losses |
 | 4x (Lighthouse + Farm), same Disco Bandit, Level 13 | ~135 | 12 (#13 -> #25), 2 losses (both the nurse above) |
