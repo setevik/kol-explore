@@ -1202,3 +1202,6 @@ consumed through their **own endpoint** and count against their own daily cap (*
   Cannelloni Cocoon), the stack of tiny houses goes to MP and then Beaten Up can't be cleared: measured, 5 houses
   gone in ~10 battlefield turns, then `cannot heal` / `beaten up` stops. Stock a dedicated MP restorative (see the
   MP-restore note) alongside the houses before a long grind.
+- ⚠️ **`burst` refuses to adventure below 50% HP** (`cannot heal hp`) and then returns with `w:0 l:0` every call —
+  a caller looping `burst(z,1)` sees silent no-ops, not an error. In a weak-monster zone (8-Bit Realm) with no
+  restoratives left, adventure + `runFight` directly instead, with your own HP floor.

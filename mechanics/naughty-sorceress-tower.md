@@ -160,6 +160,14 @@ spell-damage check — buy Mysticality, not only HP.
   manhole*), **1012** = `Follow the left wall`. The coronation's 1022 keeps re-serving after it's answered — harmless
   (no adventure); drive the maze from `ns_03_hedgemaze`, not from `choice.php`.
 
+### Accordion Thief at the desk (Level 15) — Strongest / Stinkiest / Fastest
+- Registered straight after The Man with his potion set still up: **Strongest at Muscle 585 → rank #3** (two
+  opponents, *Mr. Loathing* last, each 1 round). Fastest and Stinkiest with no gear → #11.
+- ⚠️ **The Fastest warm-ups are not trivial unbuffed:** once the potions wore off (max HP 130), a **Kung-Fu Hustler**
+  won. Rebuying Connery's + Ferrigno's + tomato (HP 498) → the next four fights, **Tasmanian Dervish included, fell in
+  1–2 rounds** to Lunging Thrust-Smack. ⇒ Each potion set covers ~5 crowd fights; plan one set per crowd.
+- 🧙 The Crackpot Mystic's choice 664 asks **twice** — answer option 1 both times to get the transfunctioner.
+
 ## Step 2 — The SIX tower-door keys  (each consumed at the door)
 
 ⭐ **RAID HAGNK'S BEFORE SPENDING A SINGLE TURN ON KEYS.** Key materials and the Daily Dungeon tools all persist

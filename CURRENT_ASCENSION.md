@@ -24,13 +24,16 @@ Disco Bandit ✅ · **Accordion Thief ▶**. **Create `mechanics/accordion-thief
 skills with prices, class resource, early combat plan). The Moxie guild is shared with the Disco Bandit
 (`guildstore1`), but the trainer rack is the Accordion Thief's own.
 
-## 📊 Character state (end of run #7 Day 21 / 2026-12-08)
+## 📊 Character state (end of run #7 Day 22 / 2026-12-09)
 
-- **Level 14 Accordion Thief** (base Moxie ~195), max HP ~170 in the War Hippy Fatigues. 💰 Meat **4,457**.
-  **50 adventures banked**, full 15 · drunk 19 (cap 14).
-- 🎽 stolen accordion · **War Hippy Fatigues** worn. Pack: ~5 tiny houses, ~10 Mountain Stream sodas, 1 sake bomb,
-  beer bongs / energy drinks / Frat Army FGFs (unchecked), 175 ten-leaf clovers. No HP potions, no beer bombs.
-- ⚔️ **Island War (hippy side): battlefield CLEARED (#32)**, 4x (Lighthouse ✅ Farm ✅). **The Man not fought yet.**
+- **Level 15 Accordion Thief** (base Moxie ~200), max HP ~175. 💰 Meat **2,121**. **53 adventures banked**,
+  full 15 · drunk 19 (cap 14).
+- 🎽 stolen accordion · War Hippy Fatigues · **continuum transfunctioner equipped** (replaced the Mega Gem). Pack:
+  0 tiny houses, 0 sodas, 1 sake bomb, 0 beer/water pipe bombs, 175 ten-leaf clovers.
+- ⚔️ **Island War WON** (The Man dead, Council → Blue Diamond of Honesty). Final quest open.
+- 🗼 **Tower:** contests registered — Strongest #3 ✅ won · Fastest #11 ✅ won (Dervish) · **Stinkiest #11 not fought
+  (crowd 3, 10 opponents)**. Keys: Boris ✅ Jarlsberg ✅ Sneaky Pete ✅ skeleton ✅ **Richard's star ✅** ·
+  **digital key: 8-Bit score 3,800 / 10,000**. Wand: ruby W ✅ metallic A ✅ heavy D ✅ · **lowercase N missing (~2,442)**.
 
 ### 🔓 CAPS & SKILLS THIS RUN
 **Fullness 15 · Booze cap 14 (no Liver of Steel yet) · Spleen 15.**
@@ -38,18 +41,26 @@ skills with prices, class resource, early combat plan). The Moxie guild is share
 Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funkslinging (NEW — two combat items/round)**.
 ✅ All `(P)` on the charsheet. Guild skills: see Character state.
 
-## 🔜 Next-session priorities — run #7, Day 22
+## 🔜 Next-session priorities — run #7, Day 23
 
-1. Login, load the engine files one by one, `potions.js`. **Do NOT drink before The Man** (can't enter drunk).
-2. Eat 3 herbal stuffing + candied yams. Slope + sell until meat covers the boss kit (~6–8k).
-3. **The Man (HP 2,000, Attack 250, Defense 225, ramps):** Frat House building on `bigisland.php` →
-   "Commence the Sense-Knocking". Enter at full HP/MP on Ferrigno's + tomato + Gr8ness + **Connery's** + Madrigal;
-   check buffed Moxie vs his Attack 250 first. Damage: Bash + Riff, then **beer/water pipe bomb pairs** (300 each in
-   the mall) — set `_finishers` so the loop doesn't waste them first. See `mechanics/island-war.md`.
-4. Council → war reward; sell the really dense meat stack (~5,000). Then the Level 13 tower.
-5. Drink last: Meade ×2 + popskull ×2 = 14, then Meade (Meade ~383).
+1. Login, load the engine. Eat 3 herbal stuffing + candied yams. Restock MP/HP (tiny houses ~214) — **0 on hand**.
+2. Slope + sell for meat. Buy **lowercase N** (539, ~2,442) → paste W+A, N+D, WA+ND → Wand of Nagamar.
+3. **Stinkiest crowd** (`ns_01_crowd3`, 10 fights): enter on Connery's + Ferrigno's + tomato (unbuffed, a Kung-Fu
+   Hustler beat a 130-HP character). Fight with Lunging Thrust-Smack (1005) every round — it did 517 on The Man.
+   Then desk → **Claim your prize** → coronation → hedge maze.
+4. **8-Bit Realm** to 10,000 (~60 more fights, rotate zones by Score colour); works while drunk → spend booze turns there.
+   Treasure House → "first chest" = digital key.
+5. Drink last: Meade ×2 + popskull ×2 = 14, then Meade.
 
 ## 🗓️ Session log (this run)
+
+- **Run #7 Day 22 (2026-12-09): 🏆 The Man dead, war won, tower started — ~150 wins, 1 loss.** 🍽️ 3 herbal stuffing +
+  candied yams = 15. Slope 38–0 + 37–0, drops +2,779 → 11,220. Boss kit: Connery's + Ferrigno's + tomato + Gr8ness
+  (Moxie 914, HP 624) + 12 beer/water pipe bomb pairs (7,200). **The Man: 12 bomb rounds, then one Thrust-Smack for
+  517** — almost no damage taken. Council → Blue Diamond; meat stack +5,000. Desk: Strongest #3, Fastest #11, Stinkiest
+  #11. Strongest 2–0; Fastest 6–1 (Kung-Fu Hustler once the potions wore off), rebuffed → 4–0 incl. the Dervish. Hole in
+  the Sky 18–0 → Richard's star key. Transfunctioner → 8-Bit 3,800. 🍺 Meade ×2 + popskull ×2 = 14, Meade 19. Bought
+  W, A, D.
 
 - **Run #7 Day 21 (2026-12-08): 🏁 battlefield cleared — ~103 wins, 1 loss.** 🍽️ 3 herbal stuffing + candied yams =
   15. Slope 37–0 + 35–0, drops sold +4,433. Battlefield on potions 27–0 (#27 → #28 only), then 31–1 (Streaker) to

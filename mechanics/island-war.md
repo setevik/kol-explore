@@ -170,6 +170,12 @@ The doctrine above is confirmed, and can be tightened:
 rounds of bombs, ~25 bombs. At Moxie ~2.5× his Attack he connected **once**. ⇒ For a Moxie class the Moxie potion
 *is* the defence; bombs are the damage.
 
+### ✅ Accordion Thief kill — 13 rounds, ~28 HP lost
+**Entry:** Level 15, Connery's + Ferrigno's + tomato juice + Gr8ness (**Moxie 914, Muscle 585, max HP 624**), full HP,
+~100 MP. **Line:** Accordion Bash, then **12 rounds of beer bomb + water pipe bomb** (~60–75 per pair), then **one
+Lunging Thrust-Smack (1005) for 517** finished him. ⇒ With the Muscle potion up, **Thrust-Smack every round is the
+cheap line** — the 24 bombs cost 7,200 meat and did less than two Thrust-Smacks. Buy the potions, skip the bombs.
+
 ### Reward
 Visiting `council.php` after the kill auto-completes the war → war-hero medal (the specific reward varies by
 number of side quests completed). The war quest leaves the log.
