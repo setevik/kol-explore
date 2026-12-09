@@ -50,8 +50,17 @@
   ⚠️ **If the connector's own code changes, the running extension keeps serving the OLD build** until the desktop app is
   fully quit (⌘Q) and reopened — toggling it is not enough. ✅ Tell: `ps -axo pid,lstart,command | grep pass-connector`
   shows a start time older than the build, and the tool list / error codes don't match the connector's README
-  (e.g. an old tool name answering `fill_failed / invalid_url`). Close the KoL tab at wrap-up with
-  `Target.closeTarget` (or `curl 127.0.0.1:9222/json/close/<id>`).
+  (e.g. an old tool name answering `fill_failed / invalid_url`).
+  🧹 **Wrap-up: `tools/close-login-chrome.sh`** closes the KoL tab, then quits the login Chrome **and all its helper
+  processes**, and verifies nothing of that profile survives and 9222 is free (exit 0 = clean).
+  - It matches processes by the login Chrome's own `--user-data-dir` (pass-connector's `chrome-profile`), so the
+    user's everyday Chrome is never touched. **Don't `pkill Chrome` / `killall "Google Chrome"`.**
+  - It sends SIGTERM to the browser process (the one without `--type=`), a normal shutdown, and the helpers exit
+    with it. Only leftovers of that profile get SIGKILL after 10 s.
+  - Closing only the tab leaves a windowless debug Chrome and about 8 helpers running in the background until
+    the next login. After the script, every login starts on step 1's ECONNREFUSED branch (`launch-chrome.sh`).
+  - ⚠️ The login Chrome restores its last session on relaunch, so a stale KoL tab can come back with it. The
+    script closes every KoL tab it finds before quitting.
 - `game.php` uses a **4-frame layout**: `charpane`, `menupane`, `mainpane`, `chatpane`. Frame nav goes through
   `window.frames['mainpane'].location.href = 'path'`. Most actions are done by `fetch()` in the top-window context.
 - **If the login form shows** (`input[name="loginname"]`): set `forms['Login'].loginname/password`, call `.submit()`.
@@ -1113,7 +1122,8 @@ consumed through their **own endpoint** and count against their own daily cap (*
      and the blessing is once/day, so there was no second attempt that day.
    - ✅ **Test to apply:** *does it expire?* If yes, ask *what is it for?* and take it at that moment.
 4. **Wrap order:** EAT + advs spent + DRINK all done → write the lore diary (`my-adventures/YYYY-MM-DD.md`) →
-   **close the KoL browser tab FIRST** → **commit & push LAST** (tab closes before the commit).
+   **`tools/close-login-chrome.sh` FIRST** (closes the KoL tab, quits the login Chrome and its helpers) →
+   **commit & push LAST**.
 5. **Diaries are lore-friendly stories**; **this manual + CURRENT_ASCENSION.md hold the operational data.**
    🚨 **The banned set is FIVE CATEGORIES, not a list of examples** — the old wording ("item IDs, snarfblats,
    choice numbers, URLs") named only symptoms, passed eleven days of out-of-character diaries, and had to be
@@ -1196,7 +1206,7 @@ consumed through their **own endpoint** and count against their own daily cap (*
 6. When advs ≈ 0: verify not mid-fight → **detect the cap** (`charsheet.php` → "Liver of Steel" ⇒ 19, else **14**)
    → **fill to exactly it with a look-ahead guard, then ONE overdrink — and STOP adventuring** (HARD RULE 1).
    Bottle counts follow the cap; see `mechanics/drinking-strategy.md`.
-7. Write the lore diary → close the KoL tab → commit & push.
+7. Write the lore diary → `tools/close-login-chrome.sh` → commit & push.
 
 - ⚠️ **`burst`'s `topMP(40)` eats tiny houses for MP.** On a long potion-buffed grind (max HP ~470, heals by
   Cannelloni Cocoon), the stack of tiny houses goes to MP and then Beaten Up can't be cleared: measured, 5 houses

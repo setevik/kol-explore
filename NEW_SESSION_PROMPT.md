@@ -27,7 +27,8 @@ in the top window and `window.frames['mainpane'].location.href` for navigation (
    Entangling Noodles → Cannelloni, or less. Guild skills are re-bought every ascension unless permed.)
 4. Do daily-limited things EARLY (Daily Dungeon, once/day casts). Progress the current priorities from `CURRENT_ASCENSION.md`.
 5. Write a **lore-friendly, in-character diary** to `my-adventures/YYYY-MM-DD.md` (use the real date).
-6. When wrapped (EAT + advs spent + DRINK + diary): **close the KoL browser tab FIRST**, then **commit & push LAST**.
+6. When wrapped (EAT + advs spent + DRINK + diary): run **`tools/close-login-chrome.sh` FIRST** (closes the KoL tab, then
+   quits the login Chrome and all its helper processes; it must print `OK`), then **commit & push LAST**.
    The pre-commit hook runs `tools/lore-check.sh` on the diary; fix what it reports via **Diary voice** below.
    (Fresh clone: `git config core.hooksPath .githooks`.)
 7. **Update `CURRENT_ASCENSION.md`** with the new state (progress, next priorities, a session-log line). Log any newly
