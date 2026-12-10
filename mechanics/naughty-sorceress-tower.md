@@ -166,6 +166,10 @@ spell-damage check — buy Mysticality, not only HP.
 - ⚠️ **The Fastest warm-ups are not trivial unbuffed:** once the potions wore off (max HP 130), a **Kung-Fu Hustler**
   won. Rebuying Connery's + Ferrigno's + tomato (HP 498) → the next four fights, **Tasmanian Dervish included, fell in
   1–2 rounds** to Lunging Thrust-Smack. ⇒ Each potion set covers ~5 crowd fights; plan one set per crowd.
+- **Stinkiest at rank #11 (10 opponents: Granola Barbarians, Cheese Wizards, Assassins, champion *Odorous
+  Humongous*)** took **two potion sets**. The first set won 5. The 6th fight, an Assassin, ran 16 rounds as the
+  potions expired and was lost. The second set won the last 5 in 1 round each. ⇒ **Stop a crowd loop the moment the
+  Moxie/Muscle potion effect is gone** (check `effects` before each fight) rather than starting a fight on fumes.
 - 🧙 The Crackpot Mystic's choice 664 asks **twice** — answer option 1 both times to get the transfunctioner.
 
 ## Step 2 — The SIX tower-door keys  (each consumed at the door)

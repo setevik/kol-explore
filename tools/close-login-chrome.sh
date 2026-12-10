@@ -26,13 +26,14 @@ else
 fi
 
 pids() { pgrep -f -- "$MATCH" 2>/dev/null; }
-# The browser process is the one WITHOUT --type= (helpers are renderer/gpu/utility).
-main_pid() { for p in $(pids); do ps -p "$p" -o command= | grep -q -- '--type=' || echo "$p"; done; }
+# The browser process is the Chrome binary itself, without --type= (renderer/gpu/utility helpers carry one;
+# the crashpad handler is a different binary). Matching only "no --type=" also caught the crashpad handler.
+main_pid() { for p in $(pids); do ps -p "$p" -o command= | grep -v -- '--type=' | grep -qE '/(MacOS/Google Chrome|chrome|chromium[^/ ]*|google-chrome[^/ ]*) ' && echo "$p"; done; }
 
 # 2. Ask the browser process to quit (SIGTERM = a normal Chrome shutdown; helpers exit with it).
 MAIN=$(main_pid)
 if [ -n "$MAIN" ]; then
-  echo "quitting login Chrome (pid $MAIN)"
+  echo "quitting login Chrome (pid $(echo $MAIN))"
   kill -TERM $MAIN 2>/dev/null
 fi
 

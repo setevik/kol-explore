@@ -24,16 +24,14 @@ Disco Bandit ✅ · **Accordion Thief ▶**. **Create `mechanics/accordion-thief
 skills with prices, class resource, early combat plan). The Moxie guild is shared with the Disco Bandit
 (`guildstore1`), but the trainer rack is the Accordion Thief's own.
 
-## 📊 Character state (end of run #7 Day 22 / 2026-12-09)
+## 📊 Character state (end of run #7 Day 23 / 2026-12-11)
 
-- **Level 15 Accordion Thief** (base Moxie ~200), max HP ~175. 💰 Meat **2,121**. **53 adventures banked**,
+- **Level 15 Accordion Thief** (base Moxie ~207), max HP ~178. 💰 Meat **2,212**. **53 adventures banked**,
   full 15 · drunk 19 (cap 14).
-- 🎽 stolen accordion · War Hippy Fatigues · **continuum transfunctioner equipped** (replaced the Mega Gem). Pack:
-  0 tiny houses, 0 sodas, 1 sake bomb, 0 beer/water pipe bombs, 175 ten-leaf clovers.
-- ⚔️ **Island War WON** (The Man dead, Council → Blue Diamond of Honesty). Final quest open.
-- 🗼 **Tower:** contests registered — Strongest #3 ✅ won · Fastest #11 ✅ won (Dervish) · **Stinkiest #11 not fought
-  (crowd 3, 10 opponents)**. Keys: Boris ✅ Jarlsberg ✅ Sneaky Pete ✅ skeleton ✅ **Richard's star ✅** ·
-  **digital key: 8-Bit score 3,800 / 10,000**. Wand: ruby W ✅ metallic A ✅ heavy D ✅ · **lowercase N missing (~2,442)**.
+- 🎽 stolen accordion · War Hippy Fatigues · **continuum transfunctioner equipped**. Pack: ~1 tiny house, ~20 Mountain
+  Stream sodas, 1 sake bomb, 175 ten-leaf clovers, **Wand of Nagamar ✅**.
+- 🗼 **Tower:** contests ✅ all three · sash ✅ · coronation ✅ · hedge maze ✅ · **door 5/6 — only the Digital Lock left**.
+  **8-Bit score 5,800 / 10,000** (~40 more fights).
 
 ### 🔓 CAPS & SKILLS THIS RUN
 **Fullness 15 · Booze cap 14 (no Liver of Steel yet) · Spleen 15.**
@@ -41,18 +39,22 @@ skills with prices, class resource, early combat plan). The Moxie guild is share
 Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funkslinging (NEW — two combat items/round)**.
 ✅ All `(P)` on the charsheet. Guild skills: see Character state.
 
-## 🔜 Next-session priorities — run #7, Day 23
+## 🔜 Next-session priorities — run #7, Day 24
 
-1. Login, load the engine. Eat 3 herbal stuffing + candied yams. Restock MP/HP (tiny houses ~214) — **0 on hand**.
-2. Slope + sell for meat. Buy **lowercase N** (539, ~2,442) → paste W+A, N+D, WA+ND → Wand of Nagamar.
-3. **Stinkiest crowd** (`ns_01_crowd3`, 10 fights): enter on Connery's + Ferrigno's + tomato (unbuffed, a Kung-Fu
-   Hustler beat a 130-HP character). Fight with Lunging Thrust-Smack (1005) every round — it did 517 on The Man.
-   Then desk → **Claim your prize** → coronation → hedge maze.
-4. **8-Bit Realm** to 10,000 (~60 more fights, rotate zones by Score colour); works while drunk → spend booze turns there.
-   Treasure House → "first chest" = digital key.
-5. Drink last: Meade ×2 + popskull ×2 = 14, then Meade.
+1. Login, load the engine. Eat 3 herbal stuffing + candied yams. Buy a few tiny houses (MP/Beaten Up).
+2. **8-Bit Realm to 10,000** (rotate zones by Score colour) → Treasure House "first chest" = digital key →
+   `nstower_door` `ns_lock5` → `ns_doorknob`.
+3. **Tower levels** (see `mechanics/naughty-sorceress-tower.md` Step 4–5): walls, then the Naughty Sorceress with
+   the Wand of Nagamar in inventory, then free King Ralph. Farm Slope meat first if potions are needed.
+4. Drink last: Meade ×2 + popskull ×2 = 14, then Meade.
 
 ## 🗓️ Session log (this run)
+
+- **Run #7 Day 23 (2026-12-11): 🪄 Wand of Nagamar, contests won, door 5/6 — ~115 wins, 1 loss.** (12-10 unplayed;
+  96 adventures at login, 29 HP.) 🍽️ 3 herbal stuffing + candied yams = 15. Slope 38–0 + 39–0, drops +2,537. Bought
+  lowercase N (2,442) → WA + ND → **Wand of Nagamar**. Stinkiest crowd on potions 5–0, then lost to an Assassin as they
+  expired; Slope 22–0 (+909), second set → 5–0 incl. Odorous Humongous. Sash → coronation → hedge maze (9 turns, 0
+  fights) → locks 1–4 and 6. 8-Bit 3,800 → 5,800. 🍺 Meade ×2 + popskull ×2 = 14, Meade 19.
 
 - **Run #7 Day 22 (2026-12-09): 🏆 The Man dead, war won, tower started — ~150 wins, 1 loss.** 🍽️ 3 herbal stuffing +
   candied yams = 15. Slope 38–0 + 37–0, drops +2,779 → 11,220. Boss kit: Connery's + Ferrigno's + tomato + Gr8ness
