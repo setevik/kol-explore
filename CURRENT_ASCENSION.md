@@ -24,14 +24,14 @@ Disco Bandit ✅ · **Accordion Thief ▶**. **Create `mechanics/accordion-thief
 skills with prices, class resource, early combat plan). The Moxie guild is shared with the Disco Bandit
 (`guildstore1`), but the trainer rack is the Accordion Thief's own.
 
-## 📊 Character state (end of run #7 Day 23 / 2026-12-11)
+## 📊 Character state (end of run #7 Day 24 / 2026-12-11, second game day)
 
-- **Level 15 Accordion Thief** (base Moxie ~207), max HP ~178. 💰 Meat **2,212**. **53 adventures banked**,
-  full 15 · drunk 19 (cap 14).
-- 🎽 stolen accordion · War Hippy Fatigues · **continuum transfunctioner equipped**. Pack: ~1 tiny house, ~20 Mountain
-  Stream sodas, 1 sake bomb, 175 ten-leaf clovers, **Wand of Nagamar ✅**.
-- 🗼 **Tower:** contests ✅ all three · sash ✅ · coronation ✅ · hedge maze ✅ · **door 5/6 — only the Digital Lock left**.
-  **8-Bit score 5,800 / 10,000** (~40 more fights).
+- **Level 15 Accordion Thief** (base Moxie ~215), max HP ~210 with Confidence!. 💰 Meat **750**. **52 adventures
+  banked**, full 15 · drunk 19 (cap 14).
+- 🎽 stolen accordion · War Hippy Fatigues · continuum transfunctioner. Pack: **10 beer bombs + 10 water pipe bombs**,
+  3 filthy poultices, ~30 Mountain Stream sodas, **Wand of Nagamar ✅** (held, not equipped).
+- 🗼 **Tower: everything done up to the Naughty Sorceress** — door 6/6, Walls of Skin/Meat/Bones, mirror gazed
+  (Confidence!), Shadow dead. **Live action: `ns_10_sorcfight`.**
 
 ### 🔓 CAPS & SKILLS THIS RUN
 **Fullness 15 · Booze cap 14 (no Liver of Steel yet) · Spleen 15.**
@@ -39,16 +39,24 @@ skills with prices, class resource, early combat plan). The Moxie guild is share
 Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funkslinging (NEW — two combat items/round)**.
 ✅ All `(P)` on the charsheet. Guild skills: see Character state.
 
-## 🔜 Next-session priorities — run #7, Day 24
+## 🔜 Next-session priorities — run #7, Day 25
 
-1. Login, load the engine. Eat 3 herbal stuffing + candied yams. Buy a few tiny houses (MP/Beaten Up).
-2. **8-Bit Realm to 10,000** (rotate zones by Score colour) → Treasure House "first chest" = digital key →
-   `nstower_door` `ns_lock5` → `ns_doorknob`.
-3. **Tower levels** (see `mechanics/naughty-sorceress-tower.md` Step 4–5): walls, then the Naughty Sorceress with
-   the Wand of Nagamar in inventory, then free King Ralph. Farm Slope meat first if potions are needed.
-4. Drink last: Meade ×2 + popskull ×2 = 14, then Meade.
+1. Login, load the engine. Eat 3 herbal stuffing + candied yams. **Do NOT drink** (the tower refuses you drunk).
+2. Slope + sell until ~**40 bombs** total are affordable (have 20; buy ~10 more pairs at 300) plus a few poultices.
+3. **Naughty Sorceress** (`ns_10_sorcfight`): she strips all effects and blocks skills → **beer bomb + water pipe
+   bomb every round** (Funkslinging), full HP before each form, re-enter the action between forms. Wand held →
+   form 3 resolves itself → **`ns_11_prism`** frees King Ralph. ⇒ **Run #7 won.**
+4. Then: archive this file to `runs/ascension-07-accordion-thief.md`, finish `mechanics/accordion-thief-class.md`.
+5. Drink last: Meade ×2 + popskull ×2 = 14, then Meade.
 
 ## 🗓️ Session log (this run)
+
+- **Run #7 Day 24 (2026-12-11, same real day as Day 23): 🗝️ digital key, door open, every wall and the Shadow down — ~150 wins, 1 loss.**
+  🍽️ 3 herbal stuffing + candied yams = 15. 8-Bit 5,800 → **10,000** in 38 fights → digital key → door 6/6. Beehive
+  (Black Forest, 5 turns) → Wall of Skin. Wall of Meat lost unbuffed (Thrust-Smack 13); Slope 37–0 + 26–0, **sold the
+  scarf/mitten stockpile +6,330**; potions → Meat 4 kills (1,207). Ground Floor 3 turns → boning knife → Bones. Mirror
+  gazed. **Shadow in 5 rounds** (2 oils + poultice, 558 max HP). Slope 24–0. 🍺 Meade ×2 + popskull ×2 = 14, Meade 19.
+  Bought 10 beer + 10 water pipe bombs.
 
 - **Run #7 Day 23 (2026-12-11): 🪄 Wand of Nagamar, contests won, door 5/6 — ~115 wins, 1 loss.** (12-10 unplayed;
   96 adventures at login, 29 HP.) 🍽️ 3 herbal stuffing + candied yams = 15. Slope 38–0 + 39–0, drops +2,537. Bought

@@ -510,6 +510,18 @@ Each paste needs a **meat paste** in inventory (buy a few; `craft.php` answers *
 - **Shadow at 638 max HP: 4 rounds, 2 massage oils** (provoke → oil → provoke → oil; it hit for ~200). Cannelloni
   Cocoon healed **589 in one cast** at that max HP — the cheap way to reach "full" first.
 
+### 🧱 The walls as an Accordion Thief (Level 15)
+- **Wall of Skin:** beehive one-shot (Black Forest: 923 → 924 → 1018 → 1019, 5 turns).
+- **Wall of Meat lost unbuffed:** Lunging Thrust-Smack did **13–15** at base Muscle ~140. ✅ On Ferrigno's + tomato +
+  Gr8ness + Connery's (Muscle 626, HP 669) it did **~219 a cast, 3 rounds a kill; 4 kills = 1,207 meat** (Polka of
+  Plenty up). One potion set covers the whole wall.
+- **Electric boning knife:** the Castle Ground Floor also serves the other giants' rooms as choices (**672, 673, 674**;
+  e.g. *Look Under a Pile of Junk* / *Seek the Egress Anon*). A chooser that only knows 1026 stops on them. ✅ Take
+  1026 option 2 and walk out of everything else (*Egress / Get out / Go out the Way You Came In*). The knife came on
+  the 3rd turn.
+- **Shadow at 558 max HP (Ferrigno's + tomato + Confidence!): 5 rounds** — oil (+190) · provoke · oil (+187) · provoke
+  · poultice (+120). It hit for ~187. Two oils and one poultice is enough at that max HP.
+
 ### 🏁 Step 6 — free the King
 `place.php?whichplace=nstower&action=ns_11_prism` → *"Hi-keeba!"* → the prism shatters, **King Ralph XI** is
 freed and **the astral gash opens**. No adventure cost, no choice to answer. ✅ **You may free the King while
