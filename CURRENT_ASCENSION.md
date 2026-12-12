@@ -20,18 +20,17 @@ sign (+Moxie), **Unrestricted** path (`path` 0 ✅ verified right after rebirth)
 ## 🎯 THE PLAN FOR THIS RUN — document the sixth and last class
 
 Goal: **one ascension per class**. Covered: Pastamancer ✅✅ · Seal Clubber ✅ · Turtle Tamer ✅ · Sauceror ✅ ·
-Disco Bandit ✅ · **Accordion Thief ▶**. **Create `mechanics/accordion-thief-class.md`** on Day 1 (guild challenge,
+Disco Bandit ✅ · **Accordion Thief ✅ — all six classes done.** **Create `mechanics/accordion-thief-class.md`** on Day 1 (guild challenge,
 skills with prices, class resource, early combat plan). The Moxie guild is shared with the Disco Bandit
 (`guildstore1`), but the trainer rack is the Accordion Thief's own.
 
-## 📊 Character state (end of run #7 Day 24 / 2026-12-11, second game day)
+## 📊 Character state (end of run #7 Day 25 / 2026-12-12) — 🏆 RUN WON
 
-- **Level 15 Accordion Thief** (base Moxie ~215), max HP ~210 with Confidence!. 💰 Meat **750**. **52 adventures
-  banked**, full 15 · drunk 19 (cap 14).
-- 🎽 stolen accordion · War Hippy Fatigues · continuum transfunctioner. Pack: **10 beer bombs + 10 water pipe bombs**,
-  3 filthy poultices, ~30 Mountain Stream sodas, **Wand of Nagamar ✅** (held, not equipped).
-- 🗼 **Tower: everything done up to the Naughty Sorceress** — door 6/6, Walls of Skin/Meat/Bones, mirror gazed
-  (Confidence!), Shadow dead. **Live action: `ns_10_sorcfight`.**
+- **King Ralph freed on Day 25**, astral gash open. **Not ascended yet** — waiting for the user's choice of class and perm.
+- **Level 15 Accordion Thief** (base Moxie ~218), max HP ~186. 💰 Meat **6,769**. **49 adventures banked**,
+  full 15 · drunk 19 (cap 14).
+- 🎽 stolen accordion · War Hippy Fatigues · continuum transfunctioner. Pack: 15 beer bombs, 11 water pipe bombs,
+  11 filthy poultices, Mountain Stream sodas, 175 ten-leaf clovers.
 
 ### 🔓 CAPS & SKILLS THIS RUN
 **Fullness 15 · Booze cap 14 (no Liver of Steel yet) · Spleen 15.**
@@ -39,17 +38,20 @@ skills with prices, class resource, early combat plan). The Moxie guild is share
 Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funkslinging (NEW — two combat items/round)**.
 ✅ All `(P)` on the charsheet. Guild skills: see Character state.
 
-## 🔜 Next-session priorities — run #7, Day 25
+## 🔜 Next-session priorities — after the win
 
-1. Login, load the engine. Eat 3 herbal stuffing + candied yams. **Do NOT drink** (the tower refuses you drunk).
-2. Slope + sell until ~**40 bombs** total are affordable (have 20; buy ~10 more pairs at 300) plus a few poultices.
-3. **Naughty Sorceress** (`ns_10_sorcfight`): she strips all effects and blocks skills → **beer bomb + water pipe
-   bomb every round** (Funkslinging), full HP before each form, re-enter the action between forms. Wand held →
-   form 3 resolves itself → **`ns_11_prism`** frees King Ralph. ⇒ **Run #7 won.**
-4. Then: archive this file to `runs/ascension-07-accordion-thief.md`, finish `mechanics/accordion-thief-class.md`.
-5. Drink last: Meade ×2 + popskull ×2 = 14, then Meade.
+1. **Ask the user before ascending** (irreversible): next class, and which Accordion Thief skill to perm. Expected karma
+   ~117 (6 banked + 111 for a Normal win) = one softcore perm (100) + one astral item (10). Read the real balance in Valhalla.
+2. On ascension: archive this file to `runs/ascension-07-accordion-thief.md`, start a fresh one, follow
+   `mechanics/ascension.md`.
+3. Until then: a normal day (eat, Slope + sell for storage meat, drink last).
 
 ## 🗓️ Session log (this run)
+
+- **Run #7 Day 25 (2026-12-12): 🏆 Naughty Sorceress dead, King Ralph freed — RUN WON. ~136 wins, 0 losses.** First
+  credential fill timed out without filling, the second worked. 🍽️ 3 herbal stuffing + candied yams = 15. Slope 38–0 +
+  39–0, sold +3,835 → 22 more bombs. **Sorceress: form 1 in 6 rounds, form 2 in 7, form 3 by the wand**, 19 HP lost,
+  16 bombs used. Prism broken. Slope 39–0 + 19–0, sold +2,831. 🍺 Meade ×2 + popskull ×2 = 14, Meade 19.
 
 - **Run #7 Day 24 (2026-12-11, same real day as Day 23): 🗝️ digital key, door open, every wall and the Shadow down — ~150 wins, 1 loss.**
   🍽️ 3 herbal stuffing + candied yams = 15. 8-Bit 5,800 → **10,000** in 38 fights → digital key → door 6/6. Beehive

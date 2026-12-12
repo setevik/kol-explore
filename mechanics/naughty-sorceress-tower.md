@@ -503,6 +503,15 @@ in 16, HP 202/202 the entire time**, then form 3 resolved itself (wand held) →
 ✅ **The wand was crafted, not won by losing:** ruby W + mall metallic A (258) → WA, lowercase N + heavy D → ND, WA + ND.
 Each paste needs a **meat paste** in inventory (buy a few; `craft.php` answers *"You don't have any meat paste"*).
 
+### ✅ Accordion Thief (Level 15) — the same bomb line, 13 rounds
+Beer bomb + water pipe bomb every round at base stats (max HP 185, Moxie ~218): **form 1 in 6 rounds, form 2 in 7, 19 HP
+lost in all, no healing item used**, form 3 resolved itself with the wand held. Only **16 bombs were used**, so buy
+~25, not 40+.
+- 🐛 **Form 2 starts in the same combat: there was no gap to heal in.** After form 1 the skill call answered
+  *"in a fight"* and the tower page served *The Naughty Sorceress (2)*. Enter form 1 at full HP and heal with items
+  in combat; a script must fetch `fight.php` first and carry on from there.
+- 🐛 `inventory.php` can't be read mid-fight, so check for the wand **before** entering.
+
 ### 🧱 The walls as a Disco Bandit (Level 14, no +meat)
 - **Wall of Meat lost twice on the dance combo alone** (dances do ~7–15 to it). ✅ What works: **Connery's first**, then
   **Disco Shank (~195) · Face Stab (~140) · Disco Inferno (~90)**, then *ranged* weapon attacks (magilaser) on that Moxie —

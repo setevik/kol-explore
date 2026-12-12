@@ -80,3 +80,12 @@ openers with `window._openers = [['6029',2]]` (see `tools/engine/fight.js`).
   sk8board 80, gr8ps 59, t8r tots 58. A stockpile from several days of Slope farming sold for **+15,000** in one
   autosell — sell it before deciding the day is too poor for potions.
 - **L12 trainer:** Ode to Booze (skillid 14) and Cone of Zydeco (40), **7,500 meat each**.
+
+## Levels 13–15: bosses and the tower
+
+- **The mall potion set is the class's boss plan:** Connery's + Ferrigno's + tomato juice (+ Gr8ness at its first-of-the-day
+  price) takes Moxie ~200 → 700–950, Muscle ~140 → 450–625 and max HP ~180 → 500–670, for ~5 turns. Under it **Lunging
+  Thrust-Smack** does 219–517; without the Muscle potions it does ~13. The contest
+  champions and the Wall of Meat fell to it; Ed and The Man were also fought on this set.
+- **The Naughty Sorceress strips the potions and blocks skills**, so there the damage is two bombs a round.
+- Details: `island-war.md` (The Man) and `naughty-sorceress-tower.md` (contests, walls, Shadow, Sorceress).
