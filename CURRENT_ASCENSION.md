@@ -26,11 +26,15 @@ skills with prices, class resource, early combat plan). The Moxie guild is share
 
 ## 📊 Character state (end of run #7 Day 25 / 2026-12-12) — 🏆 RUN WON
 
-- **King Ralph freed on Day 25**, astral gash open. **Not ascended yet** — waiting for the user's choice of class and perm.
-- **Level 15 Accordion Thief** (base Moxie ~218), max HP ~186. 💰 Meat **6,769**. **49 adventures banked**,
-  full 15 · drunk 19 (cap 14).
+- **King Ralph freed on Day 25**, astral gash open. 🎄 **User's decision (2026-12-12): do NOT ascend yet** — stay for this
+  year's Crimbo event, and until it opens stock up on meat and buff items and level up.
+- **Level 15 Accordion Thief** (base Moxie 223, 6 short of Level 16), max HP ~186. 💰 Meat **9,209**. **49 adventures
+  banked**, full 15 · drunk 19 (cap 14). **Ode to Booze (6014) learned** — 50 MP, needs the accordion.
 - 🎽 stolen accordion · War Hippy Fatigues · continuum transfunctioner. Pack: 15 beer bombs, 11 water pipe bombs,
-  11 filthy poultices, Mountain Stream sodas, 175 ten-leaf clovers.
+  11 filthy poultices, Mountain Stream sodas, 175 ten-leaf clovers (mall ~2,095 each).
+- 🎄 **Advent doors 1–12 opened.** Kept for the event: **2 each** of peppermint residue, cookie ashes, sublimated cocoa.
+- 🏷️ **Six treats in the Flea Market until ~12-14 18:15 IST:** residue 28,900 / 28,950 / 28,990, ashes 28,900 / 28,950,
+  cocoa 25,500. None sold yet at the last check.
 
 ### 🔓 CAPS & SKILLS THIS RUN
 **Fullness 15 · Booze cap 14 (no Liver of Steel yet) · Spleen 15.**
@@ -38,15 +42,22 @@ skills with prices, class resource, early combat plan). The Moxie guild is share
 Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funkslinging (NEW — two combat items/round)**.
 ✅ All `(P)` on the charsheet. Guild skills: see Character state.
 
-## 🔜 Next-session priorities — after the win
+## 🔜 Next-session priorities — Crimbo prep (no ascension until the user says so)
 
-1. **Ask the user before ascending** (irreversible): next class, and which Accordion Thief skill to perm. Expected karma
-   ~117 (6 banked + 111 for a Normal win) = one softcore perm (100) + one astral item (10). Read the real balance in Valhalla.
-2. On ascension: archive this file to `runs/ascension-07-accordion-thief.md`, start a fresh one, follow
-   `mechanics/ascension.md`.
-3. Until then: a normal day (eat, Slope + sell for storage meat, drink last).
+1. **Each login:** open the new advent door; check `main.php` and `town.php` for Crimbo content (last year's zones opened
+   12-15); check the Flea Market sales and relist at current prices. See `mechanics/crimbo.md`.
+2. **At 50,000 meat, buy a mall store** and sell the clovers and other stacks worth far more than autosell (valuable
+   trinkets ~500, energy drink IV ~2,000, pie man ~1,700, turkey legs ~650). Recheck prices first; asks aren't sales.
+3. **Cast Ode to Booze before drinking** (50 MP — keep it back), and measure the extra adventures per drink.
+4. Eat, Slope with Polka of Plenty for meat and Moxie → Level 16. Bank adventures for the opening day.
+5. Buff stock for the event: potion set, tiny houses, bombs; then the rest of the trainer rack (Cone of Zydeco,
+   Sonata of Sneakiness, Master Accordion Master Thief, Carlweather's Cantata, Knowing Smile, Ur-Kel's Aria, Mariachi Memory).
+6. **After Crimbo, ask the user** about the class and perm. Expected karma ~117; Ode to Booze is the perm candidate.
 
 ## 🗓️ Session log (this run)
+
+- **Run #7 Day 25, second login (2026-12-12): 🎄 advent doors 1–12 opened**, 0 adventures used (already drunk 19): 5
+  residue, 4 ashes, 3 cocoa. Six listed in the Flea Market. 2 Blue Diamonds sold +10,000 → Ode to Booze (7,500).
 
 - **Run #7 Day 25 (2026-12-12): 🏆 Naughty Sorceress dead, King Ralph freed — RUN WON. ~136 wins, 0 losses.** First
   credential fill timed out without filling, the second worked. 🍽️ 3 herbal stuffing + candied yams = 15. Slope 38–0 +

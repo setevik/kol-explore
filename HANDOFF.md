@@ -217,6 +217,7 @@ General, class-agnostic combat rules live in three places:
   elemental resistance, initiative and running away, Monster Level, stun vs stagger, drops, free fights, Beaten Up.
 - **`mechanics/noncombat-mechanics.md`** — how an adventure's encounter is chosen: the check order, the combat roll,
   sneaks and forced-noncombat caps, the adventure queue, delays, superlikelies, Lucky!, wandering monsters.
+- **`mechanics/crimbo.md`** — December: the advent calendar (late doors still open), treat prices, Flea Market, event pattern.
 - **`mechanics/combat-and-initiative.md`** — verified field notes: accuracy gates, defense debuffs, no-op combat items.
 
 ## api.php / charpane / tool-output caveats
