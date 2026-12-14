@@ -28,13 +28,13 @@ skills with prices, class resource, early combat plan). The Moxie guild is share
 
 - **King Ralph freed on Day 25**, astral gash open. 🎄 **User's decision (2026-12-12): do NOT ascend yet** — stay for this
   year's Crimbo event, and until it opens stock up on meat and buff items and level up.
-- **Level 15 Accordion Thief** (base Moxie 223, 6 short of Level 16), max HP ~186. 💰 Meat **9,209**. **49 adventures
-  banked**, full 15 · drunk 19 (cap 14). **Ode to Booze (6014) learned** — 50 MP, needs the accordion.
+- **Level 15 Accordion Thief** (Level 16 close), max HP ~189. 💰 Meat **22,780**. **96 adventures banked**, full 15 ·
+  drunk 19 (cap 14). **Ode to Booze (6014) learned**.
 - 🎽 stolen accordion · War Hippy Fatigues · continuum transfunctioner. Pack: 15 beer bombs, 11 water pipe bombs,
-  11 filthy poultices, Mountain Stream sodas, 175 ten-leaf clovers (mall ~2,095 each).
-- 🎄 **Advent doors 1–12 opened.** Kept for the event: **2 each** of peppermint residue, cookie ashes, sublimated cocoa.
-- 🏷️ **Six treats in the Flea Market until ~12-14 18:15 IST:** residue 28,900 / 28,950 / 28,990, ashes 28,900 / 28,950,
-  cocoa 25,500. None sold yet at the last check.
+  11 filthy poultices, 26 Mountain Stream sodas, 175 ten-leaf clovers (mall ~2,197 each).
+- 🎄 **Advent doors 1–14 opened.** Kept for the event: **2 each** of peppermint residue, cookie ashes, sublimated cocoa.
+- 🏷️ **Eight treats in the Flea Market until ~12-16 14:15 IST** (relisted under the falling mall): residue 19,700 /
+  19,750 / 19,800, ashes 24,500–24,650 ×4, cocoa 15,900. The first six (at 25,500–28,990) sold none in 44 hours.
 
 ### 🔓 CAPS & SKILLS THIS RUN
 **Fullness 15 · Booze cap 14 (no Liver of Steel yet) · Spleen 15.**
@@ -44,17 +44,22 @@ Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funksl
 
 ## 🔜 Next-session priorities — Crimbo prep (no ascension until the user says so)
 
-1. **Each login:** open the new advent door; check `main.php` and `town.php` for Crimbo content (last year's zones opened
+1. **Each login:** open the new advent door (doors 13–14 were both cookie ashes); check `main.php` and `town.php` for Crimbo content (last year's zones opened
    12-15); check the Flea Market sales and relist at current prices. See `mechanics/crimbo.md`.
 2. **At 50,000 meat, buy a mall store** and sell the clovers and other stacks worth far more than autosell (valuable
    trinkets ~500, energy drink IV ~2,000, pie man ~1,700, turkey legs ~650). Recheck prices first; asks aren't sales.
-3. **Cast Ode to Booze before drinking** (50 MP — keep it back), and measure the extra adventures per drink.
+3. **Ode before every drink:** 1 cast = 5 turns = +1 adventure per drunkenness; 19 drunk needs 4 casts (~5 sodas).
 4. Eat, Slope with Polka of Plenty for meat and Moxie → Level 16. Bank adventures for the opening day.
 5. Buff stock for the event: potion set, tiny houses, bombs; then the rest of the trainer rack (Cone of Zydeco,
    Sonata of Sneakiness, Master Accordion Master Thief, Carlweather's Cantata, Knowing Smile, Ur-Kel's Aria, Mariachi Memory).
 6. **After Crimbo, ask the user** about the class and perm. Expected karma ~117; Ode to Booze is the perm candidate.
 
 ## 🗓️ Session log (this run)
+
+- **Run #7 Day 26 (2026-12-14): 🎄 Crimbo prep — 153 wins, 0 losses.** (12-13 unplayed; 135 adventures at login.)
+  Doors 13–14 → 2 cookie ashes; still no Crimbo zone. No Flea sales; treat asks fell to 20,000 / 25,000 / 16,250 →
+  relisted 8 below the mall. 🍽️ 3 herbal stuffing + candied yams = 15. Slope 38 + 39 + 39 + 37 – 0, sold +6,786.
+  🍺 Meade, popskull ×2, Meade = 14, Meade 19, **all under Ode: +72 adventures** (Meade +19 / +21 / +21). Meat 9,209 → 22,780.
 
 - **Run #7 Day 25, second login (2026-12-12): 🎄 advent doors 1–12 opened**, 0 adventures used (already drunk 19): 5
   residue, 4 ashes, 3 cocoa. Six listed in the Flea Market. 2 Blue Diamonds sold +10,000 → Ode to Booze (7,500).

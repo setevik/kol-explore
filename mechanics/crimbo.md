@@ -20,10 +20,15 @@
 - ✅ **They sell for far more than they look:** autosell 25, but the cheapest mall listings on December 12 were
   ~31,000 / 31,500 / 27,000. Never autosell them. Asking prices are not proof of a sale — check what actually sold.
 
+- ✅ **Treat prices fall fast as doors keep opening.** Cheapest asks on Dec 12 → Dec 14: residue 31,000 → 20,000,
+  ashes 31,500 → 25,000, cocoa 27,000 → 16,250. Sell early or not at all.
+
 ## Selling without a mall store
 
 - ✅ **Flea Market** (`town_sellflea.php`, GET `pwd, whichitem, sellprice, selling=Yep.`): one item per listing, 10 meat
   to list, 1% commission, 100,000 maximum, returned unsold after **48 hours**. Several listings can run at once.
+  ⚠️ **Few buyers:** six treats priced 1,500–2,500 under the cheapest mall ask sold **none in 44 hours**. Removing a
+  listing (the `[remove]` link on `town_sellflea.php`) returns the item at once; the 10-meat fee is lost.
 - ✅ **A mall store costs 50,000 meat** (`managestore.php`). Worth it only with a stack to sell: ten-leaf clovers listed
   from ~2,095 each on the same day, and autosell is worthless for them.
 
