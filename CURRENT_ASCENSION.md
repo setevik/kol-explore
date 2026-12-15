@@ -28,13 +28,15 @@ skills with prices, class resource, early combat plan). The Moxie guild is share
 
 - **King Ralph freed on Day 25**, astral gash open. 🎄 **User's decision (2026-12-12): do NOT ascend yet** — stay for this
   year's Crimbo event, and until it opens stock up on meat and buff items and level up.
-- **Level 15 Accordion Thief** (Level 16 close), max HP ~189. 💰 Meat **22,780**. **96 adventures banked**, full 15 ·
+- **Level 15 Accordion Thief** (Level 16 close), max HP ~189. 💰 Meat **50,540**. **101 adventures banked**, full 15 ·
   drunk 19 (cap 14). **Ode to Booze (6014) learned**.
 - 🎽 stolen accordion · War Hippy Fatigues · continuum transfunctioner. Pack: 15 beer bombs, 11 water pipe bombs,
-  11 filthy poultices, 26 Mountain Stream sodas, 175 ten-leaf clovers (mall ~2,197 each).
-- 🎄 **Advent doors 1–14 opened.** Kept for the event: **2 each** of peppermint residue, cookie ashes, sublimated cocoa.
-- 🏷️ **Eight treats in the Flea Market until ~12-16 14:15 IST** (relisted under the falling mall): residue 19,700 /
-  19,750 / 19,800, ashes 24,500–24,650 ×4, cocoa 15,900. The first six (at 25,500–28,990) sold none in 44 hours.
+  11 filthy poultices, 21 Mountain Stream sodas, 25 ten-leaf clovers.
+- 🎄 **Advent doors 1–15 opened.** Kept for the event: residue ×3, ashes ×2, cocoa ×2 (+1 cocoa from door 15).
+- 🏬 **Mall store "Accordion Odds and Ends" (bought 12-15, 50,000).** Stock: ~313 Hell amethysts (10,940–10,950), 50 Hell
+  rubies (7,990), 47 Hell emeralds (7,985), 25 slimy hands (99,900), 10 smoldering fireballs (17,988), 10 cans of Stinky
+  String (14,990), 150 ten-leaf clovers (2,190). Sold so far: 2 amethysts.
+- 🏷️ Eight treats in the Flea Market until ~12-16 14:15 IST (unsold so far).
 
 ### 🔓 CAPS & SKILLS THIS RUN
 **Fullness 15 · Booze cap 14 (no Liver of Steel yet) · Spleen 15.**
@@ -42,19 +44,25 @@ skills with prices, class resource, early combat plan). The Moxie guild is share
 Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funkslinging (NEW — two combat items/round)**.
 ✅ All `(P)` on the charsheet. Guild skills: see Character state.
 
-## 🔜 Next-session priorities — Crimbo prep (no ascension until the user says so)
+## 🔜 Next-session priorities — Crimbo 2026 is live (no ascension until the user says so)
 
-1. **Each login:** open the new advent door (doors 13–14 were both cookie ashes); check `main.php` and `town.php` for Crimbo content (last year's zones opened
-   12-15); check the Flea Market sales and relist at current prices. See `mechanics/crimbo.md`.
-2. **At 50,000 meat, buy a mall store** and sell the clovers and other stacks worth far more than autosell (valuable
-   trinkets ~500, energy drink IV ~2,000, pie man ~1,700, turkey legs ~650). Recheck prices first; asks aren't sales.
-3. **Ode before every drink:** 1 cast = 5 turns = +1 adventure per drunkenness; 19 drunk needs 4 casts (~5 sodas).
-4. Eat, Slope with Polka of Plenty for meat and Moxie → Level 16. Bank adventures for the opening day.
-5. Buff stock for the event: potion set, tiny houses, bombs; then the rest of the trainer rack (Cone of Zydeco,
-   Sonata of Sneakiness, Master Accordion Master Thief, Carlweather's Cantata, Knowing Smile, Ur-Kel's Aria, Mariachi Memory).
-6. **After Crimbo, ask the user** about the class and perm. Expected karma ~117; Ode to Booze is the perm candidate.
+1. **Each login:** open the advent door; read `backoffice.php?which=3` (sales) and reprice anything undercut. Bring the
+   Flea Market treats into the store when they return.
+2. **Labyrinth** (`mechanics/crimbo.md`): Meat Mounds pay 1,000 per adventure; veins ~4 gems. Mine only what sells:
+   watch how fast amethysts, rubies and emeralds move before mining more. Untested: fights (Helletite Shards), tubs,
+   Damned Elf, Sober Demon.
+3. **Ode before every drink** (4 casts for 19 drunk).
+4. Spend the meat: the rest of the trainer rack (Cone of Zydeco, Sonata of Sneakiness, Master Accordion Master Thief,
+   Carlweather's Cantata, Knowing Smile, Ur-Kel's Aria, Mariachi Memory); Level 16.
+5. **After Crimbo, ask the user** about the class and perm. Expected karma ~117; Ode to Booze is the perm candidate.
 
 ## 🗓️ Session log (this run)
+
+- **Run #7 Day 27 (2026-12-15): 🔥 Crimbo Island opened — the Endless Hell Labyrinth.** Door 15 → cocoa. 🍽️ 3 herbal
+  stuffing + candied yams = 15. **58 Meat Mounds = +58,000.** Bought the **mall store** (50,000). **120 gem veins** →
+  341 amethysts, 60 rubies, 57 emeralds (+4 diamonds); 25 amethysts → slimy hands, 10 rubies → fireballs, 10 emeralds →
+  Stinky String; all listed with 150 clovers. 2 amethysts sold (+21,900). 🍺 Meade, popskull ×2, Meade = 14, Meade 19
+  under Ode (+71). Meat 22,780 → 50,540, 101 adventures banked.
 
 - **Run #7 Day 26 (2026-12-14): 🎄 Crimbo prep — 153 wins, 0 losses.** (12-13 unplayed; 135 adventures at login.)
   Doors 13–14 → 2 cookie ashes; still no Crimbo zone. No Flea sales; treat asks fell to 20,000 / 25,000 / 16,250 →

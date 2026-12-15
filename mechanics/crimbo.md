@@ -32,6 +32,46 @@
 - ✅ **A mall store costs 50,000 meat** (`managestore.php`). Worth it only with a stack to sell: ten-leaf clovers listed
   from ~2,095 each on the same day, and autosell is worthless for them.
 
+## Crimbo 2026: Crimbo Island and the Endless Hell Labyrinth ✅
+
+- **Opened December 15** as a new main-map link, `place.php?whichplace=crimbo26` (Crimbo Island). Inside: Tammy (story),
+  Abuela's chrysalis (flavor), a leaderboard of **Helletite Shards** contributed, the **Demonic Store**
+  (`shop.php?whichshop=crimbo26`) and **A Hole Leading Directly To Hell** (`action=crimbo26_hole`).
+- **The hole is a shared map** that all players dig through. It's built by page JavaScript; the page's **Accessible Mode**
+  button lists everything reachable: fight rooms, points of interest and dig spots. Read it by loading the hole in a hidden
+  same-origin iframe, clicking that button, expanding every `button[data-g]` group and reading the `<a>` links.
+  Endpoints: `crimbo26.php?action=poi&pos=X,Y` (opens a POI, **free**), `action=adventure&pos=X,Y` (fight, 1 adventure),
+  `action=digchoice&pos=X,Y`, `action=leave` (call after each POI).
+- **Points of interest**, each a choice (submit `choice.php` with `whichchoice`, `option=1`):
+
+| POI | whichchoice | Cost | Result |
+|---|---|---|---|
+| Meat Mound | 1646 | 1 adventure | **1,000 meat**, every time (77 of 77) |
+| Gem Vein | 1647 | 1 adventure | **~4 gems** of the room's element |
+| Hot/Cold/... Tub | 1646 | 1 adventure | untested |
+| Damned Elf | 1648 | 100 meat, 5 drunk | Hi-Octane Peppermint Jet Fuel; untested |
+| Sober Demon | 1649 | 1 Slimosa | 5 gems; untested |
+| Cardboard Box | 1654 | an item | take a present, leave a present; untested |
+| Whiteboard | 1653 | — | public message board; leave it alone |
+
+- **A room's element is in its name**, from the page's `WORDS` lists (adjective + noun per element). The gem follows it:
+  sleaze → **Hell amethyst**, hot → **Hell ruby**, stench → **Hell emerald**, cold → Hell sapphire, spooky → Hell
+  hematite, physical → Hell diamond. Pick veins by name; no need to open them.
+- **The Demonic Store sells one item per gem type, 1 gem each:** diamond → torment jacks, ruby → smoldering fireball,
+  sapphire → ice-cold bath bomb, emerald → can of Stinky String, hematite → cursed top, amethyst → slimy hand.
+  `shop.php` POST `whichshop=crimbo26, action=buyitem, whichrow=1762/1767/1772/1777/1782/1787, quantity`.
+- **Mall asks on opening day:** amethyst ~11,000, ruby ~8,000, emerald ~8,000, hematite ~4,200, sapphire ~3,400, diamond
+  ~2,500; slimy hand ~100,000, fireball ~18,000, Stinky String ~15,000, bath bomb ~13,500, cursed top ~10,000. Thousands of
+  amethysts are listed, so they **sell slowly**: 2 in the first hours. The gems and items **cannot be discarded** but
+  can be traded.
+
+## Mall store
+
+- ✅ Bought with `managestore.php` POST `action=buystore, storename, picture, keeperpicture, keepername, storetext`
+  (every field required); costs 50,000. Stock: `backoffice.php` POST `action=additem, itemid, price, quantity, limit=0,
+  priceok=1, neveragain=0`. Sales log: `backoffice.php?which=3`. Sale meat lands in hand right away.
+- Item ids are easiest from `mallPrices(name)[0].item`; once the store exists, the stock dropdown no longer parses.
+
 ## The event itself 📖
 
 - Crimbo 2025: Crimbo Island appeared on **December 15**, then new zones on the 17th, 19th and 21st. It was ordinary
