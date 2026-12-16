@@ -79,7 +79,9 @@ openers with `window._openers = [['6029',2]]` (see `tools/engine/fight.js`).
   💰 **The drops are worth more than the meat:** eXtreme scarf/mittens and snowboarder pants autosell ~105–110,
   sk8board 80, gr8ps 59, t8r tots 58. A stockpile from several days of Slope farming sold for **+15,000** in one
   autosell — sell it before deciding the day is too poor for potions.
-- **L12 trainer:** Ode to Booze (skillid 14) and Cone of Zydeco (40), **7,500 meat each**.
+- **L12 trainer:** Ode to Booze (skillid 14) and Cone of Zydeco (40), **7,500 meat each**. ✅ Later rack: Level 13
+  Sonata of Sneakiness (15) and Master Accordion Master Thief (41) **10,000** each; Level 14 Carlweather's Cantata (16) and
+  Knowing Smile (42) **12,500**; Level 15 Ur-Kel's Aria (17) and Mariachi Memory (43) **15,000**.
 - ✅ **Ode to Booze (6014):** 50 MP, needs an accordion, **5 turns per cast**. Each drink uses up turns equal to its
   drunkenness and gains +1 adventure per turn used. Meade (5 drunk) went +19 / +21 / +21 under it. A 19-drunk night
   takes 4 casts (~200 MP; Mountain Stream sodas from the Slope cover it) for **+19 adventures**. Recast before each

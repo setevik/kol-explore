@@ -24,19 +24,19 @@ Disco Bandit ✅ · **Accordion Thief ✅ — all six classes done.** **Create `
 skills with prices, class resource, early combat plan). The Moxie guild is shared with the Disco Bandit
 (`guildstore1`), but the trainer rack is the Accordion Thief's own.
 
-## 📊 Character state (end of run #7 Day 25 / 2026-12-12) — 🏆 RUN WON
+## 📊 Character state (end of run #7 Day 28 / 2026-12-16) — 🏆 RUN WON, staying for Crimbo
 
 - **King Ralph freed on Day 25**, astral gash open. 🎄 **User's decision (2026-12-12): do NOT ascend yet** — stay for this
   year's Crimbo event, and until it opens stock up on meat and buff items and level up.
-- **Level 15 Accordion Thief** (Level 16 close), max HP ~189. 💰 Meat **50,540**. **101 adventures banked**, full 15 ·
-  drunk 19 (cap 14). **Ode to Booze (6014) learned**.
+- **Level 16 Accordion Thief**, max HP ~190. 💰 Meat **310,579**. **71 adventures banked**, full 15 · drunk 19 (cap 14).
+  **The whole trainer rack is learned** (Day 28, 82,500).
 - 🎽 stolen accordion · War Hippy Fatigues · continuum transfunctioner. Pack: 15 beer bombs, 11 water pipe bombs,
-  11 filthy poultices, 21 Mountain Stream sodas, 25 ten-leaf clovers.
-- 🎄 **Advent doors 1–15 opened.** Kept for the event: residue ×3, ashes ×2, cocoa ×2 (+1 cocoa from door 15).
-- 🏬 **Mall store "Accordion Odds and Ends" (bought 12-15, 50,000).** Stock: ~313 Hell amethysts (10,940–10,950), 50 Hell
-  rubies (7,990), 47 Hell emeralds (7,985), 25 slimy hands (99,900), 10 smoldering fireballs (17,988), 10 cans of Stinky
-  String (14,990), 150 ten-leaf clovers (2,190). Sold so far: 2 amethysts.
-- 🏷️ Eight treats in the Flea Market until ~12-16 14:15 IST (unsold so far).
+  11 filthy poultices, ~15 Mountain Stream sodas, 1 tiny house, 25 ten-leaf clovers kept.
+- 🎄 **Advent doors 1–16 opened.** Eight treats come back from the Flea Market ~12-16 14:15 IST (list them in the store).
+- 🏬 **Mall store "Accordion Odds and Ends"** (income so far 174,268). Stock, all just under the cheapest ask on Day 28:
+  339 slimy hands (82,989), 154 smoldering fireballs (17,978), 55 cans of Stinky String (13,339), 55 ice-cold bath
+  bombs (13,290), 57 cursed tops (9,915), 137 ten-leaf clovers (2,190), treats 3 residue / 2 ashes / 3 cocoa
+  (22,212 / 27,490 / 29,490). No raw gems left: they crashed to ~3,600, so every gem is converted first.
 
 ### 🔓 CAPS & SKILLS THIS RUN
 **Fullness 15 · Booze cap 14 (no Liver of Steel yet) · Spleen 15.**
@@ -46,17 +46,22 @@ Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funksl
 
 ## 🔜 Next-session priorities — Crimbo 2026 is live (no ascension until the user says so)
 
-1. **Each login:** open the advent door; read `backoffice.php?which=3` (sales) and reprice anything undercut. Bring the
-   Flea Market treats into the store when they return.
-2. **Labyrinth** (`mechanics/crimbo.md`): Meat Mounds pay 1,000 per adventure; veins ~4 gems. Mine only what sells:
-   watch how fast amethysts, rubies and emeralds move before mining more. Untested: fights (Helletite Shards), tubs,
-   Damned Elf, Sober Demon.
+1. **Each login:** open the advent door; read `backoffice.php?which=3` (sales) and reprice anything undercut (cheapest
+   − 10). Put the returned Flea Market treats into the store.
+2. **Labyrinth** (`mechanics/crimbo.md`): **first, one Giant Vein of Gems** (100 gems, one per day) — pick the element
+   whose item sells best (hot → fireballs sold first). Then Meat Mounds (1,000 each, never failed). Normal veins only for
+   an item that is selling out. **No fights** at this HP (lost to an Anti-Angel); tubs, elf, demon, doorways untested.
 3. **Ode before every drink** (4 casts for 19 drunk).
-4. Spend the meat: the rest of the trainer rack (Cone of Zydeco, Sonata of Sneakiness, Master Accordion Master Thief,
-   Carlweather's Cantata, Knowing Smile, Ur-Kel's Aria, Mariachi Memory); Level 16.
+4. Spend the meat on Crimbo buffs/resistance if a new zone needs them (Piles of Gems need 14 resistance).
 5. **After Crimbo, ask the user** about the class and perm. Expected karma ~117; Ode to Booze is the perm candidate.
 
 ## 🗓️ Session log (this run)
+
+- **Run #7 Day 28 (2026-12-16): 💎 Giant Vein, trainer rack done.** Store sold **174,268** overnight (6 fireballs,
+  clovers, 2 amethysts, 2 emeralds). Gems crashed to ~3,600, so 314 amethysts → slimy hands, 150 rubies → fireballs,
+  45 emeralds → Stinky String, and 30 new veins' sapphires/hematites → bath bombs/cursed tops; all listed. Door 16 →
+  residue. 🍽️ = 15. **Giant Vein = 100 rubies** (one per day). Fights: Balor won, Anti-Angel beat me (tiny house).
+  **177 Meat Mounds = +177,000.** All seven trainer skills (82,500). 🍺 Ode drinks +71. Meat 50,540 → 310,579. Level 16.
 
 - **Run #7 Day 27 (2026-12-15): 🔥 Crimbo Island opened — the Endless Hell Labyrinth.** Door 15 → cocoa. 🍽️ 3 herbal
   stuffing + candied yams = 15. **58 Meat Mounds = +58,000.** Bought the **mall store** (50,000). **120 gem veins** →

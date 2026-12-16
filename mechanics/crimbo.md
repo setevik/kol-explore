@@ -46,14 +46,20 @@
 
 | POI | whichchoice | Cost | Result |
 |---|---|---|---|
-| Meat Mound | 1646 | 1 adventure | **1,000 meat**, every time (77 of 77) |
+| Meat Mound | 1646 | 1 adventure | **1,000 meat**, every time (254 of 254) |
 | Gem Vein | 1647 | 1 adventure | **~4 gems** of the room's element |
+| Giant Vein of Gems | 1658 | 1 adventure | **100 gems** of the room's element. **One "bonanza" per player per day**; later ones say so and cost nothing |
+| Pile of Hot/Cold/... Gems | — | — | needs **14 resistance** of that element to pick up |
+| Doorways (A Tear in the World) | 1651 | ? | a portal; untested |
+| Helletype Terminal | 1661 | 1 adventure | takes a typed `code`; leave it alone without one |
 | Hot/Cold/... Tub | 1646 | 1 adventure | untested |
 | Damned Elf | 1648 | 100 meat, 5 drunk | Hi-Octane Peppermint Jet Fuel; untested |
 | Sober Demon | 1649 | 1 Slimosa | 5 gems; untested |
 | Cardboard Box | 1654 | an item | take a present, leave a present; untested |
 | Whiteboard | 1653 | — | public message board; leave it alone |
 
+- **Fights (`accfight`, 1 adventure each) hit hard.** At Level 15 (~190 HP): a Balor was beaten but took 100 HP; an
+  Anti-Angel then beat me from 86 HP. No visible drop. Skip them unless buffed for HP and damage.
 - **A room's element is in its name**, from the page's `WORDS` lists (adjective + noun per element). The gem follows it:
   sleaze → **Hell amethyst**, hot → **Hell ruby**, stench → **Hell emerald**, cold → Hell sapphire, spooky → Hell
   hematite, physical → Hell diamond. Pick veins by name; no need to open them.
@@ -64,6 +70,11 @@
   ~2,500; slimy hand ~100,000, fireball ~18,000, Stinky String ~15,000, bath bomb ~13,500, cursed top ~10,000. Thousands of
   amethysts are listed, so they **sell slowly**: 2 in the first hours. The gems and items **cannot be discarded** but
   can be traded.
+- **Next day the raw gems had crashed** to ~3,300–4,000 each (diamond ~2,000), while the store items held: slimy hand
+  ~83,000, fireball ~18,000, Stinky String ~13,300, bath bomb ~13,300, cursed top ~9,900, torment jacks ~4,500.
+  **Convert every gem before listing.** The items that actually sold first: smoldering fireballs (6 in one evening at
+  ~18,000), then clovers (2,190, about one an hour).
+- **Store stock comes back out** with GET `backoffice.php?qty=N&pwd=&action=removeitem&itemid=ID`.
 
 ## Mall store
 
