@@ -88,8 +88,8 @@
 ## Uncle P's Antiques: Crimbonium pickaxe resale ✅
 
 - `shop.php?whichshop=unclep` (Bordertown, off Desert Beach). From ~December 12, 2026 it sells the **Crimbonium pickaxe**
-  (item 12415, `whichrow=1761`). The price is **per player and rises ~10% after each purchase**: 950,000 for the first,
-  then 1,045,000.
+  (item 12415, `whichrow=1761`). The price is **per player, rises ~10% after each purchase** (950,000 → 1,045,000) and **returns to the
+  base price at rollover**. So one a day at the base price is the cheap way to buy.
 - On Dec 17 the cheapest mall ask was ~2,648,000 (120 listings), so one bought for 950,000 and listed at 2,647,990 is a
   large markup, if it sells. Buy: `shop.php` POST `whichshop=unclep, action=buyitem, whichrow=1761, quantity=1`.
 
