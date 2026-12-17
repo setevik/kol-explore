@@ -48,11 +48,13 @@
 |---|---|---|---|
 | Meat Mound | 1646 | 1 adventure | **1,000 meat**, every time (254 of 254) |
 | Gem Vein | 1647 | 1 adventure | **~4 gems** of the room's element |
-| Giant Vein of Gems | 1658 | 1 adventure | **100 gems** of the room's element. **One "bonanza" per player per day**; later ones say so and cost nothing |
-| Pile of Hot/Cold/... Gems | — | — | needs **14 resistance** of that element to pick up |
-| Doorways (A Tear in the World) | 1651 | ? | a portal; untested |
+| Giant Vein of Gems | 1658 | 1 adventure | **100–400 gems** of the room's element (100 on Dec 16, 400 on Dec 17). **One "bonanza" per player per day**; later ones say so and cost nothing |
+| Pile of Hot/Cold/... Gems | 1652 | 1 adventure | **~20 gems** (18–28). Needs that element's resistance: 14 up to 38, varying per pile; the page says how much. Opening is free, so skip the ones you can't take |
+| Hot/Cold/Sleaze/Stench/Spooky Tub | 1646 | 1 adventure | a 100-turn resistance effect (Waters of Acheron / Lethe / Cocytus / Pyriphlegethon / Styx). All five together gave 18–38 in every element: enough for most piles |
+| Portals / Doorways (A Tear in the World) | 1651 | free | moves you somewhere else in the maze; nothing else |
+| Guard Towers (One More Tower) | 1655 | 1 adventure | "Attack the tower": a shared tower with ~980 guards that bars the way deeper; untested |
+| Accursed Oven | — | — | needs accursed flour and accursed fruit |
 | Helletype Terminal | 1661 | 1 adventure | takes a typed `code`; leave it alone without one |
-| Hot/Cold/... Tub | 1646 | 1 adventure | untested |
 | Damned Elf | 1648 | 100 meat, 5 drunk | Hi-Octane Peppermint Jet Fuel; untested |
 | Sober Demon | 1649 | 1 Slimosa | 5 gems; untested |
 | Cardboard Box | 1654 | an item | take a present, leave a present; untested |
@@ -74,6 +76,13 @@
   ~83,000, fireball ~18,000, Stinky String ~13,300, bath bomb ~13,300, cursed top ~9,900, torment jacks ~4,500.
   **Convert every gem before listing.** The items that actually sold first: smoldering fireballs (6 in one evening at
   ~18,000), then clovers (2,190, about one an hour).
+- **Dec 17: the Demonic Store added tiers** (each row is paid in its own gem type): **10 gems** → a December consumable
+  (deviled ham, chicken vapor, bloodsicle = max HP +100% for 50 turns, bottle of Lacryma Diaboli = +3 all resistances for
+  50 turns, absent turkey, virgin sex on the beach); **100 gems** → an off-hand (familiar shackle = +25 familiar weight;
+  charred marionette, snow devil, Emetize-Me Emily, Madness Ball, crusty sock monkey = damage and stagger at the start of
+  combat). A third row per gem is still hidden (`????`). Raw gems became worth keeping.
+- **Best gem rate (Dec 17):** soak in all five tubs (5 adventures), take the day's Giant Vein, then piles at ~20 gems per
+  adventure. One day: 3,794 gems from ~160 adventures. Tammy says the crystals feed Abuela's chrysalis.
 - **Store stock comes back out** with GET `backoffice.php?qty=N&pwd=&action=removeitem&itemid=ID`.
 
 ## Mall store
