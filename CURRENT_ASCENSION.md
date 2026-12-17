@@ -35,7 +35,9 @@ skills with prices, class resource, early combat plan). The Moxie guild is share
 - 💎 **Kept (Crimbo):** gems: 1,002 amethyst · 998 ruby · 810 emerald · 788 sapphire · 192 hematite · 4 diamond. Items:
   339 slimy hands, 140 smoldering fireballs, 57 cursed tops, 55 cans of Stinky String, 16 ice-cold bath bombs.
   Treats: 4 residue, 4 ashes, 3 cocoa. **Advent doors 1–17 opened.**
-- 🏬 **Mall store "Accordion Odds and Ends":** only 110 ten-leaf clovers (2,190) listed. Total income 1,125,016 (most of
+- 🏬 **Mall store "Accordion Odds and Ends":** 110 ten-leaf clovers (2,190) and **1 Crimbonium pickaxe (2,647,990)**,
+  bought from Uncle P's for 950,000 on Dec 17 at the user's request (they asked for 2; the next costs 1,045,000, so buy it
+  once meat allows). Meat after: **307,046**. Total income 1,125,016 (most of
   it Crimbo items sold Dec 16, before the keep decision).
 
 ### 🔓 CAPS & SKILLS THIS RUN
@@ -48,6 +50,8 @@ Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funksl
 
 1. **Each login:** open the advent door; check Crimbo Island, the Demonic Store (hidden `????` tier) and the Labyrinth
    group list for anything new; read the sales log (clovers only). **Never sell Crimbo items.**
+1b. **User asked for 2 Crimbonium pickaxes** from Uncle P's (resale, if well under mall price): 1 bought; buy the second
+   when meat ≥ its price (1,045,000) and it's still well under the mall low, then list it.
 2. **Labyrinth gems** (`mechanics/crimbo.md`): while the tub effects last, piles (~20 gems each, free to skip the ones
    needing more resistance); re-soak all five tubs when they run out; one Giant Vein per day (100–400 gems).
 3. Untested: Guard Tower (shared, ~980 guards), Sober Demon, Damned Elf (5 drunk: only on a sober day), Cardboard Box,

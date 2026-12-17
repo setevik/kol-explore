@@ -85,6 +85,14 @@
   adventure. One day: 3,794 gems from ~160 adventures. Tammy says the crystals feed Abuela's chrysalis.
 - **Store stock comes back out** with GET `backoffice.php?qty=N&pwd=&action=removeitem&itemid=ID`.
 
+## Uncle P's Antiques: Crimbonium pickaxe resale ✅
+
+- `shop.php?whichshop=unclep` (Bordertown, off Desert Beach). From ~December 12, 2026 it sells the **Crimbonium pickaxe**
+  (item 12415, `whichrow=1761`). The price is **per player and rises ~10% after each purchase**: 950,000 for the first,
+  then 1,045,000.
+- On Dec 17 the cheapest mall ask was ~2,648,000 (120 listings), so one bought for 950,000 and listed at 2,647,990 is a
+  large markup, if it sells. Buy: `shop.php` POST `whichshop=unclep, action=buyitem, whichrow=1761, quantity=1`.
+
 ## Mall store
 
 - ✅ Bought with `managestore.php` POST `action=buystore, storename, picture, keeperpicture, keepername, storetext`
