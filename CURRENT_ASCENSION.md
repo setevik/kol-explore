@@ -47,8 +47,8 @@ Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funksl
 
 ## 🔜 Next-session priorities — Crimbo 2026 is live (no ascension until the user says so)
 
-0. **Grimoires:** user said buy the five affordable ones → **bought Dec 18** (Lust, Pride, Sloth, Envy, Gluttony), not
-   used yet (ask before reading them). Greed needs 1,000 diamonds (284): take a physical Giant Vein.
+0. **Grimoires:** user said buy the five affordable ones → **bought Dec 18** (Lust, Pride, Sloth, Envy, Gluttony), **keep them unread**
+   (user's decision Dec 18; don't read/use them unless the user says so). Greed needs 1,000 diamonds (284): take a physical Giant Vein.
 1. **Each login:** open the advent door; check Crimbo Island, the Demonic Store (hidden `????` tier) and the Labyrinth
    group list for anything new; read the sales log (clovers only). **Never sell Crimbo items.**
 2. **Labyrinth gems** (`mechanics/crimbo.md`): while the tub effects last, piles (~20 gems each, free to skip the ones
