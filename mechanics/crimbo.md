@@ -83,7 +83,8 @@
   combat). A third row per gem is still hidden (`????`). Raw gems became worth keeping.
 - **Dec 18: a 1,000-gem tier** — six usable Grimoires, one per gem: diamond → Greed, ruby → Lust, sapphire → Pride,
   emerald → Sloth, hematite → Envy, amethyst → Gluttony (descriptions read like sin-themed self-help books; the wiki
-  had nothing yet). A fifth row per gem is still hidden. Diamonds are the bottleneck: no diamond piles, so only
+  had nothing yet). ✅ Rows: Greed 1765, Lust 1770, Pride 1775, Sloth 1780, Envy 1785, Gluttony 1790 (`quantity=1`).
+  A fifth row per gem is still hidden. Diamonds are the bottleneck: no diamond piles, so only
   physical Gem Veins (~4 each) and physical Giant Veins.
 - **Best gem rate (Dec 17):** soak in all five tubs (5 adventures), take the day's Giant Vein, then piles at ~20 gems per
   adventure. One day: 3,794 gems from ~160 adventures. Tammy says the crystals feed Abuela's chrysalis.

@@ -33,7 +33,8 @@ skills with prices, class resource, early combat plan). The Moxie guild is share
   The whole trainer rack is learned. Tub effects expire ~30 turns into tomorrow (re-soak for piles).
 - 🎽 stolen accordion · War Hippy Fatigues · continuum transfunctioner. Pack: 15 beer bombs, 11 water pipe bombs,
   11 filthy poultices, ~10 Mountain Stream sodas, ~10 tiny houses, 25 ten-leaf clovers.
-- 💎 **Kept (Crimbo):** gems: 1,732 ruby · 1,710 sapphire · 1,650 emerald · 1,584 hematite · 1,544 amethyst · 284 diamond.
+- 💎 **Kept (Crimbo):** 📚 Grimoires of Lust, Pride, Sloth, Envy, Gluttony (unread). Gems: 732 ruby · 710 sapphire ·
+  650 emerald · 584 hematite · 544 amethyst · 284 diamond.
   Items: 339 slimy hands, 140 smoldering fireballs, 57 cursed tops, 55 cans of Stinky String, 16 ice-cold bath bombs.
   Treats: 4 residue, 5 ashes, 3 cocoa. **Advent doors 1–18 opened.**
 - 🏬 **Mall store "Accordion Odds and Ends":** 110 ten-leaf clovers (2,190). Total income 3,772,006.
@@ -46,8 +47,8 @@ Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funksl
 
 ## 🔜 Next-session priorities — Crimbo 2026 is live (no ascension until the user says so)
 
-0. **Ask/await the user on the Grimoires** (1,000 gems each, Demonic Store; five affordable now, Greed needs 1,000
-   diamonds). Don't spend gems on them until the user says so.
+0. **Grimoires:** user said buy the five affordable ones → **bought Dec 18** (Lust, Pride, Sloth, Envy, Gluttony), not
+   used yet (ask before reading them). Greed needs 1,000 diamonds (284): take a physical Giant Vein.
 1. **Each login:** open the advent door; check Crimbo Island, the Demonic Store (hidden `????` tier) and the Labyrinth
    group list for anything new; read the sales log (clovers only). **Never sell Crimbo items.**
 2. **Labyrinth gems** (`mechanics/crimbo.md`): while the tub effects last, piles (~20 gems each, free to skip the ones
