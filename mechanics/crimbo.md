@@ -48,11 +48,11 @@
 |---|---|---|---|
 | Meat Mound | 1646 | 1 adventure | **1,000 meat**, every time (254 of 254) |
 | Gem Vein | 1647 | 1 adventure | **~4 gems** of the room's element |
-| Giant Vein of Gems | 1658 | 1 adventure | **100–400 gems** of the room's element (100 on Dec 16, 400 on Dec 17). **One "bonanza" per player per day**; later ones say so and cost nothing |
+| Giant Vein of Gems | 1658 | 1 adventure | **100 gems on Dec 16, 400 on Dec 17, 700 on Dec 18** (growing ~300 a day) of the room's element. **One "bonanza" per player per day**; later ones say so and cost nothing |
 | Pile of Hot/Cold/... Gems | 1652 | 1 adventure | **~20 gems** (18–28). Needs that element's resistance: 14 up to 38, varying per pile; the page says how much. Opening is free, so skip the ones you can't take |
 | Hot/Cold/Sleaze/Stench/Spooky Tub | 1646 | 1 adventure | a 100-turn resistance effect (Waters of Acheron / Lethe / Cocytus / Pyriphlegethon / Styx). All five together gave 18–38 in every element: enough for most piles |
 | Portals / Doorways (A Tear in the World) | 1651 | free | moves you somewhere else in the maze; nothing else |
-| Guard Towers (One More Tower) | 1655 | 1 adventure | "Attack the tower": a shared tower with ~980 guards that bars the way deeper; untested |
+| Guard Towers (One More Tower) | 1655 | 1 adventure | "Attack the tower": a shared tower with ~980 guards that bars the way deeper; gone by Dec 18 (players took it down) |
 | Accursed Oven | — | — | needs accursed flour and accursed fruit |
 | Helletype Terminal | 1661 | 1 adventure | takes a typed `code`; leave it alone without one |
 | Damned Elf | 1648 | 100 meat, 5 drunk | Hi-Octane Peppermint Jet Fuel; untested |
@@ -81,6 +81,10 @@
   50 turns, absent turkey, virgin sex on the beach); **100 gems** → an off-hand (familiar shackle = +25 familiar weight;
   charred marionette, snow devil, Emetize-Me Emily, Madness Ball, crusty sock monkey = damage and stagger at the start of
   combat). A third row per gem is still hidden (`????`). Raw gems became worth keeping.
+- **Dec 18: a 1,000-gem tier** — six usable Grimoires, one per gem: diamond → Greed, ruby → Lust, sapphire → Pride,
+  emerald → Sloth, hematite → Envy, amethyst → Gluttony (descriptions read like sin-themed self-help books; the wiki
+  had nothing yet). A fifth row per gem is still hidden. Diamonds are the bottleneck: no diamond piles, so only
+  physical Gem Veins (~4 each) and physical Giant Veins.
 - **Best gem rate (Dec 17):** soak in all five tubs (5 adventures), take the day's Giant Vein, then piles at ~20 gems per
   adventure. One day: 3,794 gems from ~160 adventures. Tammy says the crystals feed Abuela's chrysalis.
 - **Store stock comes back out** with GET `backoffice.php?qty=N&pwd=&action=removeitem&itemid=ID`.
@@ -91,7 +95,7 @@
   (item 12415, `whichrow=1761`). The price is **per player, rises ~10% after each purchase** (950,000 → 1,045,000) and **returns to the
   base price at rollover**. So one a day at the base price is the cheap way to buy.
 - On Dec 17 the cheapest mall ask was ~2,648,000 (120 listings), so one bought for 950,000 and listed at 2,647,990 is a
-  large markup, if it sells. Buy: `shop.php` POST `whichshop=unclep, action=buyitem, whichrow=1761, quantity=1`.
+  large markup. ✅ It **sold the same day** for 2,647,990. Buy: `shop.php` POST `whichshop=unclep, action=buyitem, whichrow=1761, quantity=1`.
 
 ## Mall store
 

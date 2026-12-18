@@ -24,20 +24,19 @@ Disco Bandit ✅ · **Accordion Thief ✅ — all six classes done.** **Create `
 skills with prices, class resource, early combat plan). The Moxie guild is shared with the Disco Bandit
 (`guildstore1`), but the trainer rack is the Accordion Thief's own.
 
-## 📊 Character state (end of run #7 Day 29 / 2026-12-17) — 🏆 RUN WON, staying for Crimbo
+## 📊 Character state (end of run #7 Day 30 / 2026-12-18) — 🏆 RUN WON, staying for Crimbo
 
 - **King Ralph freed on Day 25**, astral gash open. 🎄 **User's decisions:** (2026-12-12) do NOT ascend yet, play this
-  year's Crimbo; (2026-12-17) **keep Crimbo items — don't sell them**, and explore new zones/mechanics each day.
-- **Level 16 Accordion Thief**, max HP ~190. 💰 Meat **1,257,046**. **68 adventures banked**, full 15 · drunk 19 (cap 14).
-  The whole trainer rack is learned. All five Labyrinth tub effects run ~75 more turns (resistance 20–38 everywhere).
+  year's Crimbo; (2026-12-17) **keep Crimbo items — don't sell them**, explore new zones/mechanics; one Crimbonium pickaxe
+  was enough (bought 950,000, sold 2,647,990).
+- **Level 16 Accordion Thief**, max HP ~190. 💰 Meat **2,952,936**. **71 adventures banked**, full 15 · drunk 19 (cap 14).
+  The whole trainer rack is learned. Tub effects expire ~30 turns into tomorrow (re-soak for piles).
 - 🎽 stolen accordion · War Hippy Fatigues · continuum transfunctioner. Pack: 15 beer bombs, 11 water pipe bombs,
-  11 filthy poultices, 12 Mountain Stream sodas, ~10 tiny houses, 25 ten-leaf clovers.
-- 💎 **Kept (Crimbo):** gems: 1,002 amethyst · 998 ruby · 810 emerald · 788 sapphire · 192 hematite · 4 diamond. Items:
-  339 slimy hands, 140 smoldering fireballs, 57 cursed tops, 55 cans of Stinky String, 16 ice-cold bath bombs.
-  Treats: 4 residue, 4 ashes, 3 cocoa. **Advent doors 1–17 opened.**
-- 🏬 **Mall store "Accordion Odds and Ends":** 110 ten-leaf clovers (2,190) and **1 Crimbonium pickaxe (2,647,990)**,
-  bought from Uncle P's for 950,000 on Dec 17 at the user's request (one is enough; no second). Meat after: **307,046**. Total income 1,125,016 (most of
-  it Crimbo items sold Dec 16, before the keep decision).
+  11 filthy poultices, ~10 Mountain Stream sodas, ~10 tiny houses, 25 ten-leaf clovers.
+- 💎 **Kept (Crimbo):** gems: 1,732 ruby · 1,710 sapphire · 1,650 emerald · 1,584 hematite · 1,544 amethyst · 284 diamond.
+  Items: 339 slimy hands, 140 smoldering fireballs, 57 cursed tops, 55 cans of Stinky String, 16 ice-cold bath bombs.
+  Treats: 4 residue, 5 ashes, 3 cocoa. **Advent doors 1–18 opened.**
+- 🏬 **Mall store "Accordion Odds and Ends":** 110 ten-leaf clovers (2,190). Total income 3,772,006.
 
 ### 🔓 CAPS & SKILLS THIS RUN
 **Fullness 15 · Booze cap 14 (no Liver of Steel yet) · Spleen 15.**
@@ -47,16 +46,22 @@ Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funksl
 
 ## 🔜 Next-session priorities — Crimbo 2026 is live (no ascension until the user says so)
 
+0. **Ask/await the user on the Grimoires** (1,000 gems each, Demonic Store; five affordable now, Greed needs 1,000
+   diamonds). Don't spend gems on them until the user says so.
 1. **Each login:** open the advent door; check Crimbo Island, the Demonic Store (hidden `????` tier) and the Labyrinth
    group list for anything new; read the sales log (clovers only). **Never sell Crimbo items.**
 2. **Labyrinth gems** (`mechanics/crimbo.md`): while the tub effects last, piles (~20 gems each, free to skip the ones
-   needing more resistance); re-soak all five tubs when they run out; one Giant Vein per day (100–400 gems).
-3. Untested: Guard Tower (shared, ~980 guards), Sober Demon, Damned Elf (5 drunk: only on a sober day), Cardboard Box,
+   needing more resistance); re-soak all five tubs when they run out; one Giant Vein per day (growing: 100 → 400 → 700) — **take a physical one for diamonds**; physical Gem Veins give ~4.
+3. Untested: Sober Demon, Damned Elf (5 drunk: only on a sober day), Cardboard Box,
    fights (lost to an Anti-Angel at ~190 HP).
 4. **Ode before every drink** (4 casts for 19 drunk).
 5. **After Crimbo, ask the user** about the class and perm. Expected karma ~117; Ode to Booze is the perm candidate.
 
 ## 🗓️ Session log (this run)
+
+- **Run #7 Day 30 (2026-12-18): 📚 The Grimoires appear.** The pickaxe sold for 2,647,990 → meat 2,955,036. Door 18 →
+  ashes. Demonic Store added six 1,000-gem Grimoires. Giant Vein = 700 hematites; 96 piles (two tub rounds) = ~3,690
+  gems; 70 physical veins = 280 diamonds. 🍽️ = 15, 🍺 Ode drinks +71. Every gem but diamond is past 1,500.
 
 - **Run #7 Day 29 (2026-12-17): 🛁 Tubs, piles, and a hoard of gems.** Store sold ~950k overnight (39 bath bombs, 14
   fireballs, treats, clovers) → meat 1,261,327. User: keep Crimbo items → pulled all of them from the store. Door 17 →
