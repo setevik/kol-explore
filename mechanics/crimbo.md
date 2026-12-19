@@ -48,7 +48,7 @@
 |---|---|---|---|
 | Meat Mound | 1646 | 1 adventure | **1,000 meat**, every time (254 of 254) |
 | Gem Vein | 1647 | 1 adventure | **~4 gems** of the room's element |
-| Giant Vein of Gems | 1658 | 1 adventure | **100 gems on Dec 16, 400 on Dec 17, 700 on Dec 18** (growing ~300 a day) of the room's element. **One "bonanza" per player per day**; later ones say so and cost nothing |
+| Giant Vein of Gems | 1658 | 1 adventure | **100 gems on Dec 16, 400 on Dec 17, 700 (hematite) on Dec 18, 300 (diamond) on Dec 19** of the room's element. **One "bonanza" per player per day**; later ones say so and cost nothing |
 | Pile of Hot/Cold/... Gems | 1652 | 1 adventure | **~20 gems** (18–28). Needs that element's resistance: 14 up to 38, varying per pile; the page says how much. Opening is free, so skip the ones you can't take |
 | Hot/Cold/Sleaze/Stench/Spooky Tub | 1646 | 1 adventure | a 100-turn resistance effect (Waters of Acheron / Lethe / Cocytus / Pyriphlegethon / Styx). All five together gave 18–38 in every element: enough for most piles |
 | Portals / Doorways (A Tear in the World) | 1651 | free | moves you somewhere else in the maze; nothing else |
@@ -86,6 +86,9 @@
   had nothing yet). ✅ Rows: Greed 1765, Lust 1770, Pride 1775, Sloth 1780, Envy 1785, Gluttony 1790 (`quantity=1`).
   A fifth row per gem is still hidden. Diamonds are the bottleneck: no diamond piles, so only
   physical Gem Veins (~4 each) and physical Giant Veins.
+- **Tammy gives gifts:** on Dec 19 she handed over 3 **crystal cocoa** (item 12490, potion: Crimbo Crystal, max HP and MP
+  +100% for 20 turns) when visited (`action=crimbo26_tammy`). The chrysalis link became `crimbo26_chrysalis1` (flavor
+  text only so far) as it grows.
 - **Best gem rate (Dec 17):** soak in all five tubs (5 adventures), take the day's Giant Vein, then piles at ~20 gems per
   adventure. One day: 3,794 gems from ~160 adventures. Tammy says the crystals feed Abuela's chrysalis.
 - **Store stock comes back out** with GET `backoffice.php?qty=N&pwd=&action=removeitem&itemid=ID`.
