@@ -27,9 +27,9 @@ skills with prices, class resource, early combat plan). The Moxie guild is share
 ## 📊 Character state (end of run #7 Day 31 / 2026-12-19) — 🏆 RUN WON, staying for Crimbo
 
 - **King Ralph freed on Day 25**, astral gash open. 🎄 **User's decisions:** (2026-12-12) do NOT ascend yet, play this
-  year's Crimbo; (2026-12-17) **keep Crimbo items — don't sell them**, explore new zones/mechanics; one Crimbonium pickaxe
-  was enough; (2026-12-18) **keep the Grimoires unread**.
-- **Level 16 Accordion Thief**, max HP ~190. 💰 Meat **3,055,956**. **69 adventures banked**, full 15 · drunk 19 (cap 14).
+  year's Crimbo; (2026-12-17) **keep Crimbo items — don't sell them**, explore new zones/mechanics; (2026-12-19) **keep ONE Crimbonium pickaxe listed in the store** while the mall
+  price beats Uncle P's 950,000 (buy one when the listing sells); (2026-12-18) **keep the Grimoires unread**.
+- **Level 16 Accordion Thief**, max HP ~190. 💰 Meat **2,125,666** (pickaxe bought Dec 19, listed at 1,999,980). **69 adventures banked**, full 15 · drunk 19 (cap 14).
   The whole trainer rack is learned. Tub effects run ~35 turns into tomorrow.
 - 🎽 stolen accordion · War Hippy Fatigues · continuum transfunctioner. Pack: 15 beer bombs, 11 water pipe bombs,
   11 filthy poultices, ~8 Mountain Stream sodas, ~10 tiny houses, 25 ten-leaf clovers.

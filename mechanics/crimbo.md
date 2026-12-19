@@ -100,6 +100,7 @@
   base price at rollover**. So one a day at the base price is the cheap way to buy.
 - On Dec 17 the cheapest mall ask was ~2,648,000 (120 listings), so one bought for 950,000 and listed at 2,647,990 is a
   large markup. ✅ It **sold the same day** for 2,647,990. Buy: `shop.php` POST `whichshop=unclep, action=buyitem, whichrow=1761, quantity=1`.
+- Dec 19: the mall floor had dropped to ~2,000,000, still about twice the base price.
 
 ## Mall store
 
