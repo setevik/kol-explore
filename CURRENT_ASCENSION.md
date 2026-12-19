@@ -33,7 +33,7 @@ skills with prices, class resource, early combat plan). The Moxie guild is share
   The whole trainer rack is learned. Tub effects run ~35 turns into tomorrow.
 - 🎽 stolen accordion · War Hippy Fatigues · continuum transfunctioner. Pack: 15 beer bombs, 11 water pipe bombs,
   11 filthy poultices, ~8 Mountain Stream sodas, ~10 tiny houses, 25 ten-leaf clovers.
-- 💎 **Kept (Crimbo):** 📚 Grimoires of Lust, Pride, Sloth, Envy, Gluttony (unread). Gems: 1,003 diamond · 1,378 ruby ·
+- 💎 **Kept (Crimbo):** 📚 **all six Grimoires** — Greed, Lust, Pride, Sloth, Envy, Gluttony (unread). Gems: 3 diamond · 1,378 ruby ·
   1,014 sapphire · 1,284 emerald · 990 hematite · 872 amethyst. Items: 339 slimy hands, 140 smoldering fireballs,
   57 cursed tops, 55 Stinky String, 16 bath bombs, **3 crystal cocoa** (Tammy). Treats: 4 residue, 6 ashes, 3 cocoa.
   **Advent doors 1–19 opened.**
@@ -48,7 +48,7 @@ Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funksl
 ## 🔜 Next-session priorities — Crimbo 2026 is live (no ascension until the user says so)
 
 0. **Grimoires:** user said buy the five affordable ones → **bought Dec 18** (Lust, Pride, Sloth, Envy, Gluttony), **keep them unread**
-   (user's decision Dec 18; don't read/use them unless the user says so). Greed: 1,003 diamonds on hand since Dec 19 — **ask the user** before buying it.
+   (user's decision Dec 18; don't read/use them unless the user says so). **Greed bought Dec 19** at the user's request (all six owned, all unread).
 1. **Each login:** open the advent door; check Crimbo Island, the Demonic Store (hidden `????` tier) and the Labyrinth
    group list for anything new; read the sales log (clovers only). **Never sell Crimbo items.**
 2. **Labyrinth gems** (`mechanics/crimbo.md`): while the tub effects last, piles (~20 gems each, free to skip the ones
