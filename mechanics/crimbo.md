@@ -48,16 +48,16 @@
 |---|---|---|---|
 | Meat Mound | 1646 | 1 adventure | **1,000 meat**, every time (254 of 254) |
 | Gem Vein | 1647 | 1 adventure | **~4 gems** of the room's element |
-| Giant Vein of Gems | 1658 | 1 adventure | **100 gems on Dec 16, 400 on Dec 17, 700 (hematite) on Dec 18, 300 (diamond) on Dec 19** of the room's element. **One "bonanza" per player per day**; later ones say so and cost nothing |
+| Giant Vein of Gems | 1658 | 1 adventure | **100 gems on Dec 16, 400 on Dec 17, 700 (hematite) on Dec 18, 300 (diamond) on Dec 19, 800 (amethyst) on Dec 20** of the room's element. **One "bonanza" per player per day**; later ones say so and cost nothing |
 | Pile of Hot/Cold/... Gems | 1652 | 1 adventure | **~20 gems** (18–28). Needs that element's resistance: 14 up to 38, varying per pile; the page says how much. Opening is free, so skip the ones you can't take |
 | Hot/Cold/Sleaze/Stench/Spooky Tub | 1646 | 1 adventure | a 100-turn resistance effect (Waters of Acheron / Lethe / Cocytus / Pyriphlegethon / Styx). All five together gave 18–38 in every element: enough for most piles |
 | Portals / Doorways (A Tear in the World) | 1651 | free | moves you somewhere else in the maze; nothing else |
 | Guard Towers (One More Tower) | 1655 | 1 adventure | "Attack the tower": a shared tower with ~980 guards that bars the way deeper; gone by Dec 18 (players took it down) |
 | Accursed Oven | — | — | needs accursed flour and accursed fruit |
 | Helletype Terminal | 1661 | 1 adventure | takes a typed `code`; leave it alone without one |
-| Damned Elf | 1648 | 100 meat, 5 drunk | Hi-Octane Peppermint Jet Fuel; untested |
-| Sober Demon | 1649 | 1 Slimosa | 5 gems; untested |
-| Cardboard Box | 1654 | an item | take a present, leave a present; untested |
+| Damned Elf | 1648 | 75–100 meat, 4–5 drunk | sells one drink you must drink on the spot (Dec 20: Hot Buttered Rum, 4 drunk for 1 adventure); poor value next to Meade |
+| Sober Demon | 1649 | 1 Extra-slimy Slimosa (item 5604, ~2,950 in the mall) | 5 gems: ~590 meat a gem, worse than a free ~4-gem vein |
+| Cardboard Box | 1654 | an item | ✅ swap: pick an item from a dropdown (`c26item`) and you take what the last player left (a 1-ball for a 1-ball). Not worth chasing |
 | Whiteboard | 1653 | — | public message board; leave it alone |
 
 - **Fights (`accfight`, 1 adventure each) hit hard.** At Level 15 (~190 HP): a Balor was beaten but took 100 HP; an
@@ -84,13 +84,18 @@
 - **Dec 18: a 1,000-gem tier** — six usable Grimoires, one per gem: diamond → Greed, ruby → Lust, sapphire → Pride,
   emerald → Sloth, hematite → Envy, amethyst → Gluttony (descriptions read like sin-themed self-help books; the wiki
   had nothing yet). ✅ Rows: Greed 1765, Lust 1770, Pride 1775, Sloth 1780, Envy 1785, Gluttony 1790 (`quantity=1`).
-  A fifth row per gem is still hidden. Diamonds are the bottleneck: no diamond piles, so only
+  Diamonds are the bottleneck: no diamond piles, so only
   physical Gem Veins (~4 each) and physical Giant Veins.
+- **Dec 20: a 10,000-gem tier** — diamond → **Hellish tattoo** (usable; "will cost you your soul"); the other five gems →
+  a familiar each: ruby → flame-broiled sinner, sapphire → flash-frozen sinner, emerald → bile-drowned sinner, hematite →
+  oblivion-haunted sinner, amethyst → lard-bound sinner (they hatch into "… Soul" familiars). Rows 1766/1771/1776/1781/1786/1791.
 - **Tammy gives gifts:** on Dec 19 she handed over 3 **crystal cocoa** (item 12490, potion: Crimbo Crystal, max HP and MP
   +100% for 20 turns) when visited (`action=crimbo26_tammy`). The chrysalis link became `crimbo26_chrysalis1` (flavor
   text only so far) as it grows.
 - **Best gem rate (Dec 17):** soak in all five tubs (5 adventures), take the day's Giant Vein, then piles at ~20 gems per
   adventure. One day: 3,794 gems from ~160 adventures. Tammy says the crystals feed Abuela's chrysalis.
+- **Keep MP up before the Ode drinks:** the Ode costs ~50 MP; with MP at 6 only the first drink got it (Dec 20: +57
+  adventures instead of ~70). Use a tiny house or Mountain Stream sodas first.
 - **Store stock comes back out** with GET `backoffice.php?qty=N&pwd=&action=removeitem&itemid=ID`.
 
 ## Uncle P's Antiques: Crimbonium pickaxe resale ✅
@@ -100,7 +105,8 @@
   base price at rollover**. So one a day at the base price is the cheap way to buy.
 - On Dec 17 the cheapest mall ask was ~2,648,000 (120 listings), so one bought for 950,000 and listed at 2,647,990 is a
   large markup. ✅ It **sold the same day** for 2,647,990. Buy: `shop.php` POST `whichshop=unclep, action=buyitem, whichrow=1761, quantity=1`.
-- Dec 19: the mall floor had dropped to ~2,000,000, still about twice the base price.
+- Dec 19: the mall floor had dropped to ~2,000,000, still about twice the base price. Listed just under the floor, a
+  pickaxe sold within hours on Dec 19 and again on Dec 20, so a second buy the same day (1,045,000) still paid.
 
 ## Mall store
 
