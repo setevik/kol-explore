@@ -24,20 +24,20 @@ Disco Bandit ✅ · **Accordion Thief ✅ — all six classes done.** **Create `
 skills with prices, class resource, early combat plan). The Moxie guild is shared with the Disco Bandit
 (`guildstore1`), but the trainer rack is the Accordion Thief's own.
 
-## 📊 Character state (end of run #7 Day 32 / 2026-12-20) — 🏆 RUN WON, staying for Crimbo
+## 📊 Character state (end of run #7 Day 33 / 2026-12-21) — 🏆 RUN WON, staying for Crimbo
 
 - **King Ralph freed on Day 25**, astral gash open. 🎄 **User's decisions:** (2026-12-12) do NOT ascend yet, play this
   year's Crimbo; (2026-12-17) **keep Crimbo items — don't sell them**, explore new zones/mechanics; (2026-12-19) **keep ONE Crimbonium pickaxe listed in the store** while the mall
   price beats Uncle P's 950,000 (buy one when the listing sells); (2026-12-18) **keep the Grimoires unread**.
-- **Level 16 Accordion Thief**, max HP ~190. 💰 Meat **4,083,536** (a pickaxe is listed at 1,999,990). **97 adventures banked**, full 15 · drunk 19 (cap 14).
-  The whole trainer rack is learned. Tub effects run ~25 turns into tomorrow.
+- **Level 16 Accordion Thief**, max HP ~190. 💰 Meat **5,129,522** (a pickaxe is listed at 1,739,990). **118 adventures banked**, full 15 · drunk 19 (cap 14).
+  The whole trainer rack is learned. Tub effects run ~60 turns into tomorrow.
 - 🎽 stolen accordion · War Hippy Fatigues · continuum transfunctioner. Pack: 15 beer bombs, 11 water pipe bombs,
   11 filthy poultices, ~8 Mountain Stream sodas, ~10 tiny houses, 25 ten-leaf clovers.
-- 💎 **Kept (Crimbo):** 📚 **all six Grimoires** — Greed, Lust, Pride, Sloth, Envy, Gluttony (unread). Gems: 103 diamond · 2,368 ruby ·
-  1,564 sapphire · 2,102 emerald · 1,976 hematite · 2,150 amethyst. Items: 339 slimy hands, 140 smoldering fireballs,
-  57 cursed tops, 55 Stinky String, 16 bath bombs, **3 crystal cocoa** (Tammy). Treats: 4 residue, 7 ashes, 3 cocoa.
-  **Advent doors 1–20 opened.**
-- 🏬 **Mall store "Accordion Odds and Ends":** 53 ten-leaf clovers (2,190) + 1 Crimbonium pickaxe (1,999,990). Total income ~7,850,000.
+- 💎 **Kept (Crimbo):** 📚 **all six Grimoires** — Greed, Lust, Pride, Sloth, Envy, Gluttony (unread). Gems: 185 diamond · 3,568 ruby ·
+  3,116 sapphire · 4,026 emerald · 2,658 hematite · 2,806 amethyst. Items: 339 slimy hands, 140 smoldering fireballs,
+  57 cursed tops, 55 Stinky String, 16 bath bombs, **3 crystal cocoa** (Tammy). Treats: 4 residue, 7 ashes, 3 cocoa, tiny plastic Demon Torturer.
+  **Advent doors 1–21 opened.**
+- 🏬 **Mall store "Accordion Odds and Ends":** 53 ten-leaf clovers (2,190) + 1 Crimbonium pickaxe (1,739,990). Total income ~9,850,000.
 
 ### 🔓 CAPS & SKILLS THIS RUN
 **Fullness 15 · Booze cap 14 (no Liver of Steel yet) · Spleen 15.**
@@ -56,10 +56,15 @@ Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funksl
 3. **Pickaxe:** if the store's pickaxe sold, buy one from Uncle P and relist just under the mall floor (while floor > shop price).
    Tested Dec 20 and not worth it: Sober Demon, Damned Elf, Cardboard Box. Still untested: fights (lost to an Anti-Angel).
    **10,000-gem tier** (Dec 20): five sinner familiars + the Hellish tattoo — ask the user before buying any.
-4. **Ode before every drink** (4 casts for 19 drunk) — **restore MP first** (tiny house), it ran dry on Dec 20.
+4. **Ode before every drink** (4 casts for 19 drunk) — **restore MP first** (buy ~10 Mountain Stream sodas), it ran dry on Dec 20.
 5. **After Crimbo, ask the user** about the class and perm. Expected karma ~117; Ode to Booze is the perm candidate.
 
 ## 🗓️ Session log (this run)
+
+- **Run #7 Day 33 (2026-12-21): 🧊 Blue day.** The third pickaxe sold minutes after listing (1,999,990) → meat 6,083,526;
+  mall floor fell to 1,740,000, relisted at 1,739,990. Door 21 → tiny plastic Demon Torturer. No new store rows or
+  Labyrinth spots. Giant Vein (cold) = 800 sapphires. Tubs twice (a weak roll skipped most hot/spooky piles); 132 piles =
+  5,214 gems; 20 physical veins = 82 diamonds. 🍽️ = 15, 🍺 Ode drinks +72 (sodas bought first).
 
 - **Run #7 Day 32 (2026-12-20): 🔥 Ten thousand.** The pickaxe sold overnight (1,999,980) → meat 4,125,646; relisted at
   1,954,990, sold by afternoon, relisted again at 1,999,990 (2nd buy 1,045,000). Door 20 → ashes. Demonic Store added a

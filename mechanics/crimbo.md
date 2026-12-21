@@ -48,9 +48,9 @@
 |---|---|---|---|
 | Meat Mound | 1646 | 1 adventure | **1,000 meat**, every time (254 of 254) |
 | Gem Vein | 1647 | 1 adventure | **~4 gems** of the room's element |
-| Giant Vein of Gems | 1658 | 1 adventure | **100 gems on Dec 16, 400 on Dec 17, 700 (hematite) on Dec 18, 300 (diamond) on Dec 19, 800 (amethyst) on Dec 20** of the room's element. **One "bonanza" per player per day**; later ones say so and cost nothing |
+| Giant Vein of Gems | 1658 | 1 adventure | **100 gems on Dec 16, 400 on Dec 17, 700 (hematite) on Dec 18, 300 (diamond) on Dec 19, 800 (amethyst) on Dec 20, 800 (sapphire) on Dec 21** of the room's element. **One "bonanza" per player per day**; later ones say so and cost nothing |
 | Pile of Hot/Cold/... Gems | 1652 | 1 adventure | **~20 gems** (18–28). Needs that element's resistance: 14 up to 38, varying per pile; the page says how much. Opening is free, so skip the ones you can't take |
-| Hot/Cold/Sleaze/Stench/Spooky Tub | 1646 | 1 adventure | a 100-turn resistance effect (Waters of Acheron / Lethe / Cocytus / Pyriphlegethon / Styx). All five together gave 18–38 in every element: enough for most piles |
+| Hot/Cold/Sleaze/Stench/Spooky Tub | 1646 | 1 adventure | a 100-turn resistance effect (Waters of Acheron / Lethe / Cocytus / Pyriphlegethon / Styx). All five together gave 18–38 in every element: enough for most piles. The roll is random per soak: on Dec 21 one soak gave only 17–34 and most hot/spooky piles were out of reach, so **re-soak when a round skips a lot** |
 | Portals / Doorways (A Tear in the World) | 1651 | free | moves you somewhere else in the maze; nothing else |
 | Guard Towers (One More Tower) | 1655 | 1 adventure | "Attack the tower": a shared tower with ~980 guards that bars the way deeper; gone by Dec 18 (players took it down) |
 | Accursed Oven | — | — | needs accursed flour and accursed fruit |
@@ -95,7 +95,7 @@
 - **Best gem rate (Dec 17):** soak in all five tubs (5 adventures), take the day's Giant Vein, then piles at ~20 gems per
   adventure. One day: 3,794 gems from ~160 adventures. Tammy says the crystals feed Abuela's chrysalis.
 - **Keep MP up before the Ode drinks:** the Ode costs ~50 MP; with MP at 6 only the first drink got it (Dec 20: +57
-  adventures instead of ~70). Use a tiny house or Mountain Stream sodas first.
+  adventures instead of ~70). Buy ~10 Mountain Stream sodas first (the drink script uses them while MP < 50); a tiny house gave only ~22 MP.
 - **Store stock comes back out** with GET `backoffice.php?qty=N&pwd=&action=removeitem&itemid=ID`.
 
 ## Uncle P's Antiques: Crimbonium pickaxe resale ✅
