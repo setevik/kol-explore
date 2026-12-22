@@ -48,11 +48,11 @@
 |---|---|---|---|
 | Meat Mound | 1646 | 1 adventure | **1,000 meat**, every time (254 of 254) |
 | Gem Vein | 1647 | 1 adventure | **~4 gems** of the room's element |
-| Giant Vein of Gems | 1658 | 1 adventure | **100 gems on Dec 16, 400 on Dec 17, 700 (hematite) on Dec 18, 300 (diamond) on Dec 19, 800 (amethyst) on Dec 20, 800 (sapphire) on Dec 21** of the room's element. **One "bonanza" per player per day**; later ones say so and cost nothing |
+| Giant Vein of Gems | 1658 | 1 adventure | **100 gems on Dec 16, 400 on Dec 17, 700 (hematite) on Dec 18, 300 (diamond) on Dec 19, 800 (amethyst) on Dec 20, 800 (sapphire) on Dec 21, 900 (emerald) on Dec 22** of the room's element. **One "bonanza" per player per day**; later ones say so and cost nothing |
 | Pile of Hot/Cold/... Gems | 1652 | 1 adventure | **~20 gems** (18–28). Needs that element's resistance: 14 up to 38, varying per pile; the page says how much. Opening is free, so skip the ones you can't take |
 | Hot/Cold/Sleaze/Stench/Spooky Tub | 1646 | 1 adventure | a 100-turn resistance effect (Waters of Acheron / Lethe / Cocytus / Pyriphlegethon / Styx). All five together gave 18–38 in every element: enough for most piles. The roll is random per soak: on Dec 21 one soak gave only 17–34 and most hot/spooky piles were out of reach, so **re-soak when a round skips a lot** |
 | Portals / Doorways (A Tear in the World) | 1651 | free | moves you somewhere else in the maze; nothing else |
-| Guard Towers (One More Tower) | 1655 | 1 adventure | "Attack the tower": a shared tower with ~980 guards that bars the way deeper; gone by Dec 18 (players took it down) |
+| Guard Towers (One More Tower) | 1655 | 1 adventure | "Attack the tower": a shared tower with ~980 guards that bars the way deeper; gone by Dec 18 (players took it down). A second one ("Twoer", ~1,100 guards) appeared Dec 22: the attack is **one fight per player** against a 2-horned demon (two beer bombs killed it; dropped a double-ended trumpet), then only other players can finish it |
 | Accursed Oven | — | — | needs accursed flour and accursed fruit |
 | Helletype Terminal | 1661 | 1 adventure | takes a typed `code`; leave it alone without one |
 | Damned Elf | 1648 | 75–100 meat, 4–5 drunk | sells one drink you must drink on the spot (Dec 20: Hot Buttered Rum, 4 drunk for 1 adventure); poor value next to Meade |
@@ -60,6 +60,10 @@
 | Cardboard Box | 1654 | an item | ✅ swap: pick an item from a dropdown (`c26item`) and you take what the last player left (a 1-ball for a 1-ball). Not worth chasing |
 | Whiteboard | 1653 | — | public message board; leave it alone |
 
+- **Dig spots ("Road Closed", `accdig:` groups)** use up one **Crimbonium pickaxe** each. 📖 They give shards of Helletite,
+  which merge into Abuela's chrysalis and count on the leaderboard; the shards can't be traded.
+- **Higher resistance means much bigger piles.** With 35–53 in an element, stench and hot piles paid ~50–85 gems each
+  (Dec 22), against ~20 at the start. A pile script must stop when the tub effects run out: at ~7 resistance it only skips.
 - **Fights (`accfight`, 1 adventure each) hit hard.** At Level 15 (~190 HP): a Balor was beaten but took 100 HP; an
   Anti-Angel then beat me from 86 HP. No visible drop. Skip them unless buffed for HP and damage.
 - **A room's element is in its name**, from the page's `WORDS` lists (adjective + noun per element). The gem follows it:
@@ -89,6 +93,8 @@
 - **Dec 20: a 10,000-gem tier** — diamond → **Hellish tattoo** (usable; "will cost you your soul"); the other five gems →
   a familiar each: ruby → flame-broiled sinner, sapphire → flash-frozen sinner, emerald → bile-drowned sinner, hematite →
   oblivion-haunted sinner, amethyst → lard-bound sinner (they hatch into "… Soul" familiars). Rows 1766/1771/1776/1781/1786/1791.
+- **Tammy's sweater (Dec 22):** **eye-crossing Crimbo sweater** (item 12491, shirt, +5 all resistances, weaker after Crimbo).
+  Needs Torso Awareness: see `torso-awareness.md`.
 - **Tammy gives gifts:** on Dec 19 she handed over 3 **crystal cocoa** (item 12490, potion: Crimbo Crystal, max HP and MP
   +100% for 20 turns) when visited (`action=crimbo26_tammy`). The chrysalis link became `crimbo26_chrysalis1` (flavor
   text only so far) as it grows.
@@ -107,6 +113,7 @@
   large markup. ✅ It **sold the same day** for 2,647,990. Buy: `shop.php` POST `whichshop=unclep, action=buyitem, whichrow=1761, quantity=1`.
 - Dec 19: the mall floor had dropped to ~2,000,000, still about twice the base price. Listed just under the floor, a
   pickaxe sold within hours on Dec 19 and again on Dec 20, so a second buy the same day (1,045,000) still paid.
+  Dec 22: three buys (950,000 / 1,045,000 / 1,140,000: +95,000 each time) against a ~1,980,000 floor.
 
 ## Mall store
 
