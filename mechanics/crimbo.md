@@ -113,7 +113,7 @@
   large markup. ✅ It **sold the same day** for 2,647,990. Buy: `shop.php` POST `whichshop=unclep, action=buyitem, whichrow=1761, quantity=1`.
 - Dec 19: the mall floor had dropped to ~2,000,000, still about twice the base price. Listed just under the floor, a
   pickaxe sold within hours on Dec 19 and again on Dec 20, so a second buy the same day (1,045,000) still paid.
-  Dec 22: three buys (950,000 / 1,045,000 / 1,140,000: +95,000 each time) against a ~1,980,000 floor.
+  Dec 22: four buys (950,000 / 1,045,000 / 1,140,000 / 1,235,000: +95,000 each time) against a ~1,980,000 floor.
 
 ## Mall store
 
