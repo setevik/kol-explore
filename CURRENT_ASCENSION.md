@@ -35,7 +35,7 @@ skills with prices, class resource, early combat plan). The Moxie guild is share
   11 filthy poultices, 12 Mountain Stream sodas, ~10 tiny houses, 25 ten-leaf clovers.
 - 💎 **Kept (Crimbo):** 📚 **all six Grimoires** — Greed, Lust, Pride, Sloth, Envy, Gluttony (unread). Gems: 185 diamond · 6,354 ruby ·
   3,116 sapphire · 218 emerald · 2,658 hematite · 2,806 amethyst. Items: 339 slimy hands, 140 smoldering fireballs,
-  57 cursed tops, 55 Stinky String, 16 bath bombs, **3 crystal cocoa** (Tammy). Treats: 4 residue, 7 ashes, 3 cocoa, tiny plastic Demon Torturer + Damned Soul, double-ended trumpet. 🟢 **bile-drowned sinner** (familiar egg, not hatched).
+  57 cursed tops, 55 Stinky String, 16 bath bombs, **3 crystal cocoa** (Tammy). Treats: 4 residue, 7 ashes, 3 cocoa, tiny plastic Demon Torturer + Damned Soul, double-ended trumpet. 🟢 **bile-drowned sinner** (familiar egg, **keep unhatched** — user, Dec 23).
   **Advent doors 1–22 opened.**
 - 🏬 **Mall store "Accordion Odds and Ends":** 53 ten-leaf clovers (2,190) + 1 Crimbonium pickaxe (1,964,434). Total income ~17,555,000.
 
@@ -56,7 +56,7 @@ Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funksl
 3. **Pickaxe:** if the store's pickaxe sold, buy one from Uncle P and relist just under the mall floor (while floor > shop price).
    Tested Dec 20 and not worth it: Sober Demon, Damned Elf, Cardboard Box. Still untested: fights (lost to an Anti-Angel).
    **10,000-gem tier** (Dec 20): five sinner familiars + the Hellish tattoo — ask the user before buying any.
-   **Bile-drowned sinner bought Dec 22** at the user's request; not hatched, ask first. Next closest: rubies (6,354).
+   **Bile-drowned sinner bought Dec 22** at the user's request; **keep it unhatched** (user's decision Dec 23). Next closest: rubies (6,354).
 4. **Ode before every drink** (4 casts for 19 drunk) — **restore MP first** (buy ~10 Mountain Stream sodas), it ran dry on Dec 20.
 5. **After Crimbo, ask the user** about the class and perm. Expected karma ~117; Ode to Booze is the perm candidate.
 
