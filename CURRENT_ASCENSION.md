@@ -29,15 +29,15 @@ skills with prices, class resource, early combat plan). The Moxie guild is share
 - **King Ralph freed on Day 25**, astral gash open. 🎄 **User's decisions:** (2026-12-12) do NOT ascend yet, play this
   year's Crimbo; (2026-12-17) **keep Crimbo items — don't sell them**, explore new zones/mechanics; (2026-12-19) **keep ONE Crimbonium pickaxe listed in the store** while the mall
   price beats Uncle P's 950,000 (buy one when the listing sells); (2026-12-18) **keep the Grimoires unread**.
-- **Level 16 Accordion Thief**, max HP ~190. 💰 Meat **12,904,629** (a pickaxe is listed at 1,697,989). **0 adventures banked** (all spent on piles), full 15 · drunk 19 (cap 14).
+- **Level 16 Accordion Thief**, max HP ~190. 💰 Meat **13,272,618** (a pickaxe is listed at 1,692,890). **0 adventures banked** (all spent on piles), full 15 · drunk 19 (cap 14).
   The whole trainer rack is learned, plus **Torso Awareness** (Dec 22). Tub effects have ~40 turns left (spooky 41): use them on spooky piles first, then re-soak.
 - 🎽 stolen accordion · War Hippy Fatigues · continuum transfunctioner · **eye-crossing Crimbo sweater** (+5 all res). Pack: 13 beer bombs, 11 water pipe bombs,
   11 filthy poultices, 13 Mountain Stream sodas, ~10 tiny houses, 25 ten-leaf clovers.
 - 💎 **Kept (Crimbo):** 📚 **all six Grimoires** — Greed, Lust, Pride, Sloth, Envy, Gluttony (unread). Gems: 185 diamond · 40 ruby ·
-  56 sapphire · 218 emerald · **9,772 hematite** · **10,003 amethyst**. Items: 339 slimy hands, 140 smoldering fireballs,
-  57 cursed tops, 55 Stinky String, 16 bath bombs, **3 crystal cocoa** (Tammy). Treats: 4 residue, 7 ashes, 3 cocoa, tiny plastic Demon Torturer + Damned Soul + Hole to Hell + Helletite chrysalis, double-ended trumpet. 🟢🔴🔵 **bile-drowned, flame-broiled and flash-frozen sinners** (familiar eggs; bile-drowned: **keep unhatched** — user, Dec 23; the other two kept the same way until the user says otherwise).
+  56 sapphire · 218 emerald · **9,772 hematite** · 3 amethyst. Items: 339 slimy hands, 140 smoldering fireballs,
+  57 cursed tops, 55 Stinky String, 16 bath bombs, **3 crystal cocoa** (Tammy). Treats: 4 residue, 7 ashes, 3 cocoa, tiny plastic Demon Torturer + Damned Soul + Hole to Hell + Helletite chrysalis, double-ended trumpet. 🟢🔴🔵🟣 **bile-drowned, flame-broiled, flash-frozen and lard-bound sinners** (familiar eggs; bile-drowned: **keep unhatched** — user, Dec 23; the other three kept the same way until the user says otherwise).
   **Advent doors 1–24 opened** (all of them).
-- 🏬 **Mall store "Accordion Odds and Ends":** 53 ten-leaf clovers (2,190) + 1 Crimbonium pickaxe (1,697,989). Total income 28,376,582.
+- 🏬 **Mall store "Accordion Odds and Ends":** 53 ten-leaf clovers (2,190) + 1 Crimbonium pickaxe (1,692,890). Total income 30,074,571.
 
 ### 🔓 CAPS & SKILLS THIS RUN
 **Fullness 15 · Booze cap 14 (no Liver of Steel yet) · Spleen 15.**
@@ -56,7 +56,7 @@ Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funksl
 3. **Pickaxe:** if the store's pickaxe sold, buy one from Uncle P and relist just under the mall floor (while floor > shop price).
    Tested Dec 20 and not worth it: Sober Demon, Damned Elf, Cardboard Box. Still untested: fights (lost to an Anti-Angel).
    **10,000-gem tier** (Dec 20): five sinner familiars + the Hellish tattoo — ask the user before buying any.
-   **Bile-drowned sinner bought Dec 22** at the user's request; **keep it unhatched** (user's decision Dec 23). **Flame-broiled and flash-frozen sinners bought Dec 23** at the user's request, also unhatched. Left in the tier: oblivion-haunted (hematite, have 9,772: 228 short), lard-bound (amethyst, 10,003: **affordable since Dec 24, ask the user**), Hellish tattoo (diamond, 185).
+   **Bile-drowned sinner bought Dec 22** at the user's request; **keep it unhatched** (user's decision Dec 23). **Flame-broiled and flash-frozen sinners bought Dec 23, lard-bound Dec 24** at the user's request, also unhatched. Left in the tier: oblivion-haunted (hematite, have 9,772: 228 short; ask the user), Hellish tattoo (diamond, 185).
 4. **Ode before every drink** (4 casts for 19 drunk) — **restore MP first** (buy ~10 Mountain Stream sodas), it ran dry on Dec 20.
 5. **After Crimbo, ask the user** about the class and perm. Expected karma ~117; Ode to Booze is the perm candidate.
 
@@ -66,6 +66,8 @@ Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funksl
   relisted at 1,697,989 (last buy 1,235,000) → meat 12,904,629. Door 24 → tiny plastic Helletite chrysalis. The chrysalis is
   now "Gleaming Crystalline"; no new store rows or spots. Giant Vein (spooky) = 400; three soaks; piles = 7,192
   amethysts + 6,576 hematites. Found that Labyrinth spots work while overdrunk. 🍽️ = 15 (+62), 🍺 Ode drinks +73.
+  Afternoon: bought the lard-bound sinner (10,000 amethysts). A fifth pickaxe sold (1,697,989); bought another at
+  1,330,000, relisted at 1,692,890 → meat 13,272,618.
 
 - **Run #7 Day 35 (2026-12-23): 🔴🔵 Two more shelves.** Pickaxe sold (1,964,434) → meat 10,422,226; relisted at 1,839,990.
   Door 23 → tiny plastic Hole to Hell. Tower "Twoer" gone; no new spots. Giant Vein (hot) = 300; 65 hot piles = 3,386
