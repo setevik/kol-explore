@@ -27,8 +27,8 @@ skills with prices, class resource, early combat plan). The Moxie guild is share
 ## 📊 Character state (end of run #7 Day 36 / 2026-12-24) — 🏆 RUN WON, staying for Crimbo
 
 - **King Ralph freed on Day 25**, astral gash open. 🎄 **User's decisions:** (2026-12-12) do NOT ascend yet, play this
-  year's Crimbo; (2026-12-17) **keep Crimbo items — don't sell them**, explore new zones/mechanics; (2026-12-19) **keep ONE Crimbonium pickaxe listed in the store** while the mall
-  price beats Uncle P's 950,000 (buy one when the listing sells); (2026-12-18) **keep the Grimoires unread**.
+  year's Crimbo; (2026-12-17) **keep Crimbo items — don't sell them**, explore new zones/mechanics; (2026-12-24) **stop selling pickaxes** once
+  the one now listed sells (replaces the Dec 19 keep-one-listed rule); (2026-12-18) **keep the Grimoires unread**.
 - **Level 16 Accordion Thief**, max HP ~190. 💰 Meat **13,272,618** (a pickaxe is listed at 1,692,890). **0 adventures banked** (all spent on piles), full 15 · drunk 19 (cap 14).
   The whole trainer rack is learned, plus **Torso Awareness** (Dec 22). Tub effects have ~40 turns left (spooky 41): use them on spooky piles first, then re-soak.
 - 🎽 stolen accordion · War Hippy Fatigues · continuum transfunctioner · **eye-crossing Crimbo sweater** (+5 all res). Pack: 13 beer bombs, 11 water pipe bombs,
@@ -53,7 +53,7 @@ Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funksl
    group list for anything new; read the sales log (clovers only). **Never sell Crimbo items.**
 2. **Labyrinth gems** (`mechanics/crimbo.md`): while the tub effects last, piles (~20 gems each, free to skip the ones
    needing more resistance); re-soak all five tubs when they run out; one Giant Vein per day (growing: 100 → 400 → 700) — **take a physical one for diamonds**; physical Gem Veins give ~4.
-3. **Pickaxe:** if the store's pickaxe sold, buy one from Uncle P and relist just under the mall floor (while floor > shop price).
+3. **Pickaxe: do not buy or list any more** (user, Dec 24). Leave the one listed at 1,692,890 to sell; just record the sale.
    Tested Dec 20 and not worth it: Sober Demon, Damned Elf, Cardboard Box. Still untested: fights (lost to an Anti-Angel).
    **10,000-gem tier** (Dec 20): five sinner familiars + the Hellish tattoo — ask the user before buying any.
    **Bile-drowned sinner bought Dec 22** at the user's request; **keep it unhatched** (user's decision Dec 23). **Flame-broiled and flash-frozen sinners bought Dec 23, lard-bound Dec 24** at the user's request, also unhatched. Left in the tier: oblivion-haunted (hematite, have 9,772: 228 short; ask the user), Hellish tattoo (diamond, 185).
