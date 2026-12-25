@@ -104,6 +104,8 @@
   text only so far) as it grows.
 - **Best gem rate (Dec 17):** soak in all five tubs (5 adventures), take the day's Giant Vein, then piles at ~20 gems per
   adventure. One day: 3,794 gems from ~160 adventures. Tammy says the crystals feed Abuela's chrysalis.
+- **Dec 25: the chrysalis finished and Abuela hatched** into a demon pirate captain (Tammy: "a twenty-foot-tall demon"). The
+  chrysalis is replaced on the island map by `action=crimbo26_bossfight`. The wiki had nothing on the fight that day.
 - **Keep MP up before the Ode drinks:** the Ode costs ~50 MP; with MP at 6 only the first drink got it (Dec 20: +57
   adventures instead of ~70). Buy ~10 Mountain Stream sodas first (the drink script uses them while MP < 50); a tiny house gave only ~22 MP.
 - **Store stock comes back out** with GET `backoffice.php?qty=N&pwd=&action=removeitem&itemid=ID`.

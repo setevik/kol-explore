@@ -34,8 +34,8 @@ skills with prices, class resource, early combat plan). The Moxie guild is share
 - 🎽 stolen accordion · War Hippy Fatigues · continuum transfunctioner · **eye-crossing Crimbo sweater** (+5 all res). Pack: 11 beer bombs, 11 water pipe bombs,
   11 filthy poultices, 8 Mountain Stream sodas, ~10 tiny houses, 25 ten-leaf clovers.
 - 💎 **Kept (Crimbo):** 📚 **all six Grimoires** — Greed, Lust, Pride, Sloth, Envy, Gluttony (unread). Gems: 385 diamond · **7,808 ruby** ·
-  56 sapphire · 218 emerald · **10,840 hematite** · 3 amethyst. Items: 339 slimy hands, 140 smoldering fireballs,
-  57 cursed tops, 55 Stinky String, 16 bath bombs, **3 crystal cocoa** (Tammy). Treats: 4 residue, 7 ashes, 3 cocoa, tiny plastic Demon Torturer + Damned Soul + Hole to Hell + Helletite chrysalis, double-ended trumpet, **d3-99** (tower drop, mall ask 10,500,000). 🟢🔴🔵🟣 **bile-drowned, flame-broiled, flash-frozen and lard-bound sinners** (familiar eggs; bile-drowned: **keep unhatched** — user, Dec 23; the other three kept the same way until the user says otherwise).
+  56 sapphire · 218 emerald · 840 hematite · 3 amethyst. Items: 339 slimy hands, 140 smoldering fireballs,
+  57 cursed tops, 55 Stinky String, 16 bath bombs, **3 crystal cocoa** (Tammy). Treats: 4 residue, 7 ashes, 3 cocoa, tiny plastic Demon Torturer + Damned Soul + Hole to Hell + Helletite chrysalis, double-ended trumpet, **d3-99** (tower drop, mall ask 10,500,000). 🟢🔴🔵🟣⚫ **all five sinners: bile-drowned, flame-broiled, flash-frozen, lard-bound, oblivion-haunted** (familiar eggs; bile-drowned: **keep unhatched** — user, Dec 23; the other four kept the same way until the user says otherwise).
   **Advent doors 1–24 opened** (all of them).
 - 🏬 **Mall store "Accordion Odds and Ends":** 53 ten-leaf clovers (2,190). Total income 31,767,461.
 
@@ -56,8 +56,9 @@ Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funksl
 3. **Pickaxe: do not buy or list any more** (user, Dec 24). The last one sold Dec 24; the store holds only clovers.
    Tested Dec 20 and not worth it: Sober Demon, Damned Elf, Cardboard Box. Still untested: fights (lost to an Anti-Angel).
    **10,000-gem tier** (Dec 20): five sinner familiars + the Hellish tattoo — ask the user before buying any.
-   **Bile-drowned sinner bought Dec 22** at the user's request; **keep it unhatched** (user's decision Dec 23). **Flame-broiled and flash-frozen sinners bought Dec 23, lard-bound Dec 24** at the user's request, also unhatched. Left in the tier: oblivion-haunted (hematite, have 10,840: **affordable since Dec 25, ask the user**), Hellish tattoo (diamond, 385).
-   **Chrysalis finale is close** (Tammy, Dec 25: glowing red, "just a few more"): check the island first, and **stop at 14 drunk
+   **Bile-drowned sinner bought Dec 22** at the user's request; **keep it unhatched** (user's decision Dec 23). **Flame-broiled and flash-frozen sinners bought Dec 23, lard-bound Dec 24, oblivion-haunted Dec 25** at the user's request, also unhatched. All five owned. Left in the tier: Hellish tattoo (diamond, 385).
+   **🏴‍☠️ Abuela hatched on Dec 25** as a twenty-foot demon pirate captain: `place.php?whichplace=crimbo26&action=crimbo26_bossfight`
+   (NOT clicked yet; may start the fight at once). Go sober, full HP/MP, with buffs, unless the user says otherwise. Also **stop at 14 drunk
    and ask the user before the overdrink** until the finale has been seen.
 4. **Ode before every drink** (4 casts for 19 drunk) — **restore MP first** (buy ~10 Mountain Stream sodas), it ran dry on Dec 20.
 5. **After Crimbo, ask the user** about the class and perm. Expected karma ~117; Ode to Booze is the perm candidate.
@@ -68,6 +69,7 @@ Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funksl
   ("Ranged Tower", 869 guards): one fight, won with 2 beer bombs → d3-99; gone within the hour. Giant Vein (physical) = 200
   diamonds; 17 spooky piles = 1,068 hematites; 137 hot piles = 7,768 rubies. Tammy: the chrysalis glows red and is almost
   done. 🍽️ = 15 (+64), 🍺 Ode drinks +71, overdrunk before the user asked to wait; 12 adventures held.
+  Later: bought the oblivion-haunted sinner (10,000 hematites): all five owned. Abuela hatched into a boss fight; not tried yet.
 
 - **Run #7 Day 36 (2026-12-24): 🟣⚫ The night before.** Four pickaxe sales (1,929,990 / 1,698,989 / 1,689,990 / 1,697,989),
   relisted at 1,697,989 (last buy 1,235,000) → meat 12,904,629. Door 24 → tiny plastic Helletite chrysalis. The chrysalis is
