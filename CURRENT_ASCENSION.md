@@ -28,13 +28,15 @@ skills with prices, class resource, early combat plan). The Moxie guild is share
 
 - **King Ralph freed on Day 25**, astral gash open. 🎄 **User's decisions:** (2026-12-12) do NOT ascend yet, play this
   year's Crimbo; (2026-12-17) **keep Crimbo items — don't sell them**, explore new zones/mechanics; (2026-12-24) **stop selling pickaxes**
-  (the last one sold; none listed); (2026-12-18) **keep the Grimoires unread**.
-- **Level 16 Accordion Thief**, max HP ~190. 💰 Meat **14,949,718**. **0 adventures banked**, full 15 · drunk 19 (cap 14).
+  (the last one sold; none listed); (2026-12-26) **Grimoires read**; ascend
+  **when Crimbo closes**, as a Pastamancer (plan below).
+- **Level 16 Accordion Thief**, max HP ~190. 💰 Meat **14,947,343**. **0 adventures banked**, full 15 · drunk 19 (cap 14).
   The whole trainer rack is learned, plus **Torso Awareness** (Dec 22). Tub effects have ~70 turns left (stench 46, others 35–38): use them on stench piles first.
 - 🎽 stolen accordion · War Hippy Fatigues · continuum transfunctioner · **eye-crossing Crimbo sweater** (+5 all res). Pack: 20 beer bombs, 11 water pipe bombs,
   11 filthy poultices, 12 Mountain Stream sodas, 6 tiny houses, 25 ten-leaf clovers.
-- 💎 **Kept (Crimbo):** 📚 **all six Grimoires** — Greed, Lust, Pride, Sloth, Envy, Gluttony (unread). Gems: 585 diamond · **7,808 ruby** ·
-  **10,301 sapphire** · 1,690 emerald · 840 hematite · 3 amethyst. Items: 339 slimy hands, 140 smoldering fireballs,
+- 💎 **Kept (Crimbo):** 📚 **six used Grimoires** (skills learned). Gems: 474 diamond · 6,698 ruby ·
+  **10,191 sapphire** · 1,686 emerald · 230 hematite · 0 amethyst. **For the runs:** 100 chicken vapor, 51 absent turkey, 21 Lacryma Diaboli,
+  antique accordion, familiar shackle. One each: charred marionette, snow devil, Emetize-Me Emily, Madness Ball, deviled ham, bloodsicle, torment jacks. Items: 342 slimy hands, 140 smoldering fireballs,
   57 cursed tops, 55 Stinky String, 16 bath bombs, **3 crystal cocoa** (Tammy). Treats: 4 residue, 7 ashes, 3 cocoa, tiny plastic Demon Torturer + Damned Soul + Hole to Hell + Helletite chrysalis, double-ended trumpet, **d3-99** (tower drop, mall ask 10,500,000), **gift-wrapping scissors** (Tammy, mall ask 6,800,000), **demon cuticle** (Abuela, untradeable). 🟢🔴🔵🟣⚫ **all five sinners: bile-drowned, flame-broiled, flash-frozen, lard-bound, oblivion-haunted** (familiar eggs; bile-drowned: **keep unhatched** — user, Dec 23; the other four kept the same way until the user says otherwise).
   **Advent doors 1–24 opened** (all of them).
 - 🏬 **Mall store "Accordion Odds and Ends":** 53 ten-leaf clovers (2,190). Total income 31,767,461.
@@ -47,8 +49,8 @@ Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funksl
 
 ## 🔜 Next-session priorities — Crimbo 2026 is live (no ascension until the user says so)
 
-0. **Grimoires:** user said buy the five affordable ones → **bought Dec 18** (Lust, Pride, Sloth, Envy, Gluttony), **keep them unread**
-   (user's decision Dec 18; don't read/use them unless the user says so). **Greed bought Dec 19** at the user's request (all six owned, all unread).
+0. **Grimoires:** all six **read on Dec 26** (user's decision). Each left a "(used)" copy that can't be traded and can be read again
+   after ascending. The skills are not `(P)`: the used books are what carries over.
 1. **Each login:** open the advent door; check Crimbo Island, the Demonic Store (hidden `????` tier) and the Labyrinth
    group list for anything new; read the sales log (clovers only). **Never sell Crimbo items.**
 2. **Labyrinth gems** (`mechanics/crimbo.md`): while the tub effects last, piles (~20 gems each, free to skip the ones
@@ -60,7 +62,40 @@ Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funksl
    **🏴‍☠️ Abuela beaten on Dec 26** (she sleeps in `crimbo26_cottage`). The finale is done, so the normal overdrink is fine again. The
    Labyrinth is still open; the Helletype Terminal puzzles are the one unexplored thing (the user tried a code on Dec 25–26).
 4. **Ode before every drink** (4 casts for 19 drunk) — **restore MP first** (buy ~10 Mountain Stream sodas), it ran dry on Dec 20.
-5. **After Crimbo, ask the user** about the class and perm. Expected karma ~117; Ode to Booze is the perm candidate.
+5. **One chicken vapor every day** (item 12428, +5 adventures, once a day, 10 rubies): 100 are stocked for the runs, so buy the daily one.
+
+## 🚀 Plan for run #8 (agreed with the user Dec 26; needs one final go-ahead before ascending)
+
+**When:** after Crimbo closes (island, store or Labyrinth gone from the map; probably early January). Check on every login.
+
+| Choice | Pick | Why |
+|---|---|---|
+| Class | **Pastamancer** (`whichclass=3`) | the first two runs took 80+ and 46 days; MP for Ode and Cocoon comes early |
+| Difficulty / path | Normal (2) / Unrestricted (0) | same as runs #3–#7; keeps storage and the older zones |
+| Moon sign | **Opossum** (5) | + Mysticality |
+| Karma | 6 now + 111 = **117** | read the real balance in Valhalla first |
+| Perm (100) | **The Ode to Booze** (skill 6014, `scperm`) | ~+19 adventures a night for any class with an accordion |
+| Astral pet (10) | **astral chapeau** | Mysticality hat; leaves 7 karma |
+
+Already permed: Lunging Thrust-Smack, Double-Fisted Skull Smashing, The Long View, Pastamastery, Cannelloni Cocoon, Expert
+Panhandling, Ambidextrous Funkslinging. **Target: win in 17 days or fewer** (best so far: 17, Turtle Tamer).
+
+**The day before ascending:** take the clovers out of the mall store (storage), final gem spend (ask), collect mail, save the
+state here, archive this file to `runs/ascension-07-accordion-thief.md`, update the prior-runs lists.
+
+**Pulls (Ronin: 20 a day, ONE of each item per day):**
+- **Day 1:** chicken vapor · absent turkey · familiar shackle (off-hand, +25 familiar weight) · Grimoire of Sloth (used) (5 free rests a day) ·
+  Grimoire of Greed (used) (+5% items) · Grimoire of Gluttony (used) (1 fullness back a day after a size-6+ food) · Grimoire of Lust
+  (used) (refight the last monster once a day) · food and drink for the caps · meat for skills.
+- **Every day:** chicken vapor, absent turkey; Lacryma Diaboli (+3 all resistances) when a quest needs resistance.
+- **As soon as max MP reaches 50:** the **antique accordion** (bought Dec 26, in the pack). 📖 Ode lasts 10 turns a cast with it.
+- **Grimoire of Pride (used)** before stench zones; Envy needs 300 MP, skip it.
+- **Tower and bosses:** gift-wrapping scissors only against demons; the potion set and beer bombs as usual.
+
+**Milestones:** guild challenge and skills on Day 1 · Friars and Knob by Day 5 · war by Day 11 · tower by Day 15.
+
+**Open choices for the user:** (a) hatch any sinners for run #8? (default: keep unhatched) · (b) the seventh book, **Grimoire of Wrath**
+("Instantly Destroy a Foe"), 📖 is a chance find when digging "Road Closed" spots, one Crimbonium pickaxe per dig; not started.
 
 ## 🗓️ Session log (this run)
 
@@ -68,6 +103,8 @@ Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funksl
   `mechanics/crimbo.md`); dropped a demon cuticle. Tammy's letter: gift-wrapping scissors. Lost one Labyrinth fight. Giant
   Vein (physical) = 200 diamonds; 151 cold piles = 10,228 sapphires; 25 stench piles = 1,472 emeralds. No store sales.
   🍽️ = 15 (+64), 🍺 14 with Ode (+50), then the overdrink (+21) after asking.
+  Late: bought one of every missing gem item + run supplies, read all six Grimoires, first chicken vapor (+5 → 306 emeralds),
+  antique accordion. Wrote the run #8 plan.
 
 - **Run #7 Day 37 (2026-12-25): 🎲 A die with too many sides.** Last pickaxe sold (1,692,890) → meat 14,965,508. New guard tower
   ("Ranged Tower", 869 guards): one fight, won with 2 beer bombs → d3-99; gone within the hour. Giant Vein (physical) = 200

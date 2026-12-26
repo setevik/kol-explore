@@ -178,6 +178,11 @@ from the skill page, which usually doesn't mention it.
 **Each class file ranks its own tree for perm value** (e.g. `mechanics/seal-clubber-class.md` § "Worth perming").
 Keep the *reasoning* there, and this run's actual decision + karma arithmetic in `CURRENT_ASCENSION.md`.
 
+### 🎵 The Ode to Booze off-class
+📖 Any class can cast a permed Ode (50 MP) with an accordion: **toy accordion** (Armory and Leggery, 150 meat) = 5 turns a cast,
+**antique accordion** (Uncle P's, ~2,400 meat) = 10. +1 adventure per drunkenness point, so ~+19 a night. Buy the antique one before ascending
+and pull it once max MP reaches 50.
+
 ### 💰 Budgeting perms
 **A Normal win pays 111** (100 + the Instant Karma), and a softcore perm costs **100** ⇒ **plan on roughly ONE
 perm per ascension.** Karma banks, so the real choice each run is *"perm now, or carry it forward"*.

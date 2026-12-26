@@ -116,6 +116,16 @@
   adventures instead of ~70). Buy ~10 Mountain Stream sodas first (the drink script uses them while MP < 50); a tiny house gave only ~22 MP.
 - **Store stock comes back out** with GET `backoffice.php?qty=N&pwd=&action=removeitem&itemid=ID`.
 
+- ✅ **What the store items do (bought and read Dec 26):** **chicken vapor** (10 rubies, item 12428) = **+5 adventures once a day**, no
+  fullness, drunkenness or spleen: buy one daily · **familiar shackle** (100 diamonds) = off-hand, +25 familiar weight, mall ask ~1,195,000 ·
+  absent turkey = awesome food, size 1 · deviled ham = awesome food, size 3 · the other four 100-gem items = off-hands that damage and
+  stagger at the start of combat.
+- ✅ **Grimoires, once read, teach a skill and leave a "(used)" copy** (untradeable, "Grants Skill", so it can be read again next run;
+  the skill itself is not permed): Greed +5% item drops · Lust refight your last monster once a day · Pride +20% stats from stench
+  monsters · Sloth 5 free rests a day · Envy 1 turn of Envious Spirits for 300 MP · Gluttony 1 fullness back a day after a large food.
+  📖 A seventh, **Wrath** ("Instantly Destroy a Foe"), can turn up when digging "Road Closed" spots with pickaxes.
+- 📖 The Helletype Terminal's correct answers can pay out Crimbonium pickaxes.
+
 ## Uncle P's Antiques: Crimbonium pickaxe resale ✅
 
 - `shop.php?whichshop=unclep` (Bordertown, off Desert Beach). From ~December 12, 2026 it sells the **Crimbonium pickaxe**
