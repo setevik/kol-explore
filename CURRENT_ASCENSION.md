@@ -24,18 +24,18 @@ Disco Bandit ✅ · **Accordion Thief ✅ — all six classes done.** **Create `
 skills with prices, class resource, early combat plan). The Moxie guild is shared with the Disco Bandit
 (`guildstore1`), but the trainer rack is the Accordion Thief's own.
 
-## 📊 Character state (run #7 Day 37 / 2026-12-25) — 🏆 RUN WON, staying for Crimbo
+## 📊 Character state (end of run #7 Day 38 / 2026-12-26) — 🏆 RUN WON, staying for Crimbo
 
 - **King Ralph freed on Day 25**, astral gash open. 🎄 **User's decisions:** (2026-12-12) do NOT ascend yet, play this
   year's Crimbo; (2026-12-17) **keep Crimbo items — don't sell them**, explore new zones/mechanics; (2026-12-24) **stop selling pickaxes**
   (the last one sold; none listed); (2026-12-18) **keep the Grimoires unread**.
-- **Level 16 Accordion Thief**, max HP ~190. 💰 Meat **14,963,438**. **12 adventures held** (user, Dec 25: "don't overdrink yet", which arrived after the overdrink), full 15 · drunk 19 (cap 14).
-  The whole trainer rack is learned, plus **Torso Awareness** (Dec 22). Tub effects have ~55 turns left (hot 46, cold 51, spooky 43, stench 46, sleaze 50): a very good roll, use it before re-soaking.
-- 🎽 stolen accordion · War Hippy Fatigues · continuum transfunctioner · **eye-crossing Crimbo sweater** (+5 all res). Pack: 11 beer bombs, 11 water pipe bombs,
-  11 filthy poultices, 8 Mountain Stream sodas, ~10 tiny houses, 25 ten-leaf clovers.
-- 💎 **Kept (Crimbo):** 📚 **all six Grimoires** — Greed, Lust, Pride, Sloth, Envy, Gluttony (unread). Gems: 385 diamond · **7,808 ruby** ·
-  56 sapphire · 218 emerald · 840 hematite · 3 amethyst. Items: 339 slimy hands, 140 smoldering fireballs,
-  57 cursed tops, 55 Stinky String, 16 bath bombs, **3 crystal cocoa** (Tammy). Treats: 4 residue, 7 ashes, 3 cocoa, tiny plastic Demon Torturer + Damned Soul + Hole to Hell + Helletite chrysalis, double-ended trumpet, **d3-99** (tower drop, mall ask 10,500,000). 🟢🔴🔵🟣⚫ **all five sinners: bile-drowned, flame-broiled, flash-frozen, lard-bound, oblivion-haunted** (familiar eggs; bile-drowned: **keep unhatched** — user, Dec 23; the other four kept the same way until the user says otherwise).
+- **Level 16 Accordion Thief**, max HP ~190. 💰 Meat **14,949,718**. **0 adventures banked**, full 15 · drunk 19 (cap 14).
+  The whole trainer rack is learned, plus **Torso Awareness** (Dec 22). Tub effects have ~70 turns left (stench 46, others 35–38): use them on stench piles first.
+- 🎽 stolen accordion · War Hippy Fatigues · continuum transfunctioner · **eye-crossing Crimbo sweater** (+5 all res). Pack: 20 beer bombs, 11 water pipe bombs,
+  11 filthy poultices, 12 Mountain Stream sodas, 6 tiny houses, 25 ten-leaf clovers.
+- 💎 **Kept (Crimbo):** 📚 **all six Grimoires** — Greed, Lust, Pride, Sloth, Envy, Gluttony (unread). Gems: 585 diamond · **7,808 ruby** ·
+  **10,301 sapphire** · 1,690 emerald · 840 hematite · 3 amethyst. Items: 339 slimy hands, 140 smoldering fireballs,
+  57 cursed tops, 55 Stinky String, 16 bath bombs, **3 crystal cocoa** (Tammy). Treats: 4 residue, 7 ashes, 3 cocoa, tiny plastic Demon Torturer + Damned Soul + Hole to Hell + Helletite chrysalis, double-ended trumpet, **d3-99** (tower drop, mall ask 10,500,000), **gift-wrapping scissors** (Tammy, mall ask 6,800,000), **demon cuticle** (Abuela, untradeable). 🟢🔴🔵🟣⚫ **all five sinners: bile-drowned, flame-broiled, flash-frozen, lard-bound, oblivion-haunted** (familiar eggs; bile-drowned: **keep unhatched** — user, Dec 23; the other four kept the same way until the user says otherwise).
   **Advent doors 1–24 opened** (all of them).
 - 🏬 **Mall store "Accordion Odds and Ends":** 53 ten-leaf clovers (2,190). Total income 31,767,461.
 
@@ -54,16 +54,20 @@ Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funksl
 2. **Labyrinth gems** (`mechanics/crimbo.md`): while the tub effects last, piles (~20 gems each, free to skip the ones
    needing more resistance); re-soak all five tubs when they run out; one Giant Vein per day (growing: 100 → 400 → 700) — **take a physical one for diamonds**; physical Gem Veins give ~4.
 3. **Pickaxe: do not buy or list any more** (user, Dec 24). The last one sold Dec 24; the store holds only clovers.
-   Tested Dec 20 and not worth it: Sober Demon, Damned Elf, Cardboard Box. Still untested: fights (lost to an Anti-Angel).
+   Tested Dec 20 and not worth it: Sober Demon, Damned Elf, Cardboard Box. Fights: lost to an Anti-Angel and (Dec 26, buffed, 432 HP) to a Xylophone Demon. Skip them.
    **10,000-gem tier** (Dec 20): five sinner familiars + the Hellish tattoo — ask the user before buying any.
-   **Bile-drowned sinner bought Dec 22** at the user's request; **keep it unhatched** (user's decision Dec 23). **Flame-broiled and flash-frozen sinners bought Dec 23, lard-bound Dec 24, oblivion-haunted Dec 25** at the user's request, also unhatched. All five owned. Left in the tier: Hellish tattoo (diamond, 385).
-   **🏴‍☠️ Abuela hatched on Dec 25** as a twenty-foot demon pirate captain: `place.php?whichplace=crimbo26&action=crimbo26_bossfight`
-   (NOT clicked yet; may start the fight at once). Go sober, full HP/MP, with buffs, unless the user says otherwise. Also **stop at 14 drunk
-   and ask the user before the overdrink** until the finale has been seen.
+   **Bile-drowned sinner bought Dec 22** at the user's request; **keep it unhatched** (user's decision Dec 23). **Flame-broiled and flash-frozen sinners bought Dec 23, lard-bound Dec 24, oblivion-haunted Dec 25** at the user's request, also unhatched. All five owned. Left in the tier: Hellish tattoo (diamond, 585).
+   **🏴‍☠️ Abuela beaten on Dec 26** (she sleeps in `crimbo26_cottage`). The finale is done, so the normal overdrink is fine again. The
+   Labyrinth is still open; the Helletype Terminal puzzles are the one unexplored thing (the user tried a code on Dec 25–26).
 4. **Ode before every drink** (4 casts for 19 drunk) — **restore MP first** (buy ~10 Mountain Stream sodas), it ran dry on Dec 20.
 5. **After Crimbo, ask the user** about the class and perm. Expected karma ~117; Ode to Booze is the perm candidate.
 
 ## 🗓️ Session log (this run)
+
+- **Run #7 Day 38 (2026-12-26): 🏴‍☠️ Abuela Crimbo beaten.** Potion set (714 HP, Moxie 1,067) + 4 pairs of beer bombs, 8 rounds (see
+  `mechanics/crimbo.md`); dropped a demon cuticle. Tammy's letter: gift-wrapping scissors. Lost one Labyrinth fight. Giant
+  Vein (physical) = 200 diamonds; 151 cold piles = 10,228 sapphires; 25 stench piles = 1,472 emeralds. No store sales.
+  🍽️ = 15 (+64), 🍺 14 with Ode (+50), then the overdrink (+21) after asking.
 
 - **Run #7 Day 37 (2026-12-25): 🎲 A die with too many sides.** Last pickaxe sold (1,692,890) → meat 14,965,508. New guard tower
   ("Ranged Tower", 869 guards): one fight, won with 2 beer bombs → d3-99; gone within the hour. Giant Vein (physical) = 200

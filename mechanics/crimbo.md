@@ -48,13 +48,13 @@
 |---|---|---|---|
 | Meat Mound | 1646 | 1 adventure | **1,000 meat**, every time (254 of 254) |
 | Gem Vein | 1647 | 1 adventure | **~4 gems** of the room's element |
-| Giant Vein of Gems | 1658 | 1 adventure | **100 gems on Dec 16, 400 on Dec 17, 700 (hematite) on Dec 18, 300 (diamond) on Dec 19, 800 (amethyst) on Dec 20, 800 (sapphire) on Dec 21, 900 (emerald) on Dec 22, 300 (ruby) on Dec 23, 400 (hematite) on Dec 24, 200 (diamond) on Dec 25** of the room's element. **One "bonanza" per player per day**; later ones say so and cost nothing |
+| Giant Vein of Gems | 1658 | 1 adventure | **100 gems on Dec 16, 400 on Dec 17, 700 (hematite) on Dec 18, 300 (diamond) on Dec 19, 800 (amethyst) on Dec 20, 800 (sapphire) on Dec 21, 900 (emerald) on Dec 22, 300 (ruby) on Dec 23, 400 (hematite) on Dec 24, 200 (diamond) on Dec 25, 200 (diamond) on Dec 26** of the room's element. **One "bonanza" per player per day**; later ones say so and cost nothing |
 | Pile of Hot/Cold/... Gems | 1652 | 1 adventure | **~20 gems** (18–28). Needs that element's resistance: 14 up to 38, varying per pile; the page says how much. Opening is free, so skip the ones you can't take |
 | Hot/Cold/Sleaze/Stench/Spooky Tub | 1646 | 1 adventure | a 100-turn resistance effect (Waters of Acheron / Lethe / Cocytus / Pyriphlegethon / Styx). All five together gave 18–38 in every element: enough for most piles. The roll is random per soak: on Dec 21 one soak gave only 17–34 and most hot/spooky piles were out of reach, so **re-soak when a round skips a lot** |
 | Portals / Doorways (A Tear in the World) | 1651 | free | moves you somewhere else in the maze; nothing else |
 | Guard Towers (One More Tower) | 1655 | 1 adventure | "Attack the tower": a shared tower with ~980 guards that bars the way deeper; gone by Dec 18 (players took it down). A second one ("Twoer", ~1,100 guards) appeared Dec 22: the attack is **one fight per player** against a 2-horned demon (two beer bombs killed it; dropped a double-ended trumpet), then only other players can finish it; gone by Dec 23. A third ("Ranged Tower", 869 guards) came on Dec 25: same single fight (3-99-horned demon, two beer bombs), dropped a **d3-99** (item 12535, usable, mall ask 10,500,000 that day). **Always take the one fight when a tower appears**; do it before drinking |
 | Accursed Oven | — | — | needs accursed flour and accursed fruit |
-| Helletype Terminal | 1661 | 1 adventure | takes a typed `code`; leave it alone without one |
+| Helletype Terminal | 1661 | 1 adventure | takes a typed `code`, once a day. A wrong code gives **Winners Don't Submit Wrong Answers** (all stats −66% for ~6 turns). 📖 The codes are puzzle answers (one hint: the first letters of the towers near the entrance, read clockwise) |
 | Damned Elf | 1648 | 75–100 meat, 4–5 drunk | sells one drink you must drink on the spot (Dec 20: Hot Buttered Rum, 4 drunk for 1 adventure); poor value next to Meade |
 | Sober Demon | 1649 | 1 Extra-slimy Slimosa (item 5604, ~2,950 in the mall) | 5 gems: ~590 meat a gem, worse than a free ~4-gem vein |
 | Cardboard Box | 1654 | an item | ✅ swap: pick an item from a dropdown (`c26item`) and you take what the last player left (a 1-ball for a 1-ball). Not worth chasing |
@@ -63,13 +63,13 @@
 - **Dig spots ("Road Closed", `accdig:` groups)** use up one **Crimbonium pickaxe** each. 📖 They give shards of Helletite,
   which merge into Abuela's chrysalis and count on the leaderboard; the shards can't be traded.
 - **Higher resistance means much bigger piles.** With 35–53 in an element, stench and hot piles paid ~50–85 gems each
-  (Dec 22–23; one element at a time, ~100 piles a day ≈ 7,000 gems), against ~20 at the start. At 44–46 hot resistance, 137 piles averaged ~57 rubies (Dec 25). A pile script must stop when the tub effects run out: at ~7 resistance it only skips.
+  (Dec 22–23; one element at a time, ~100 piles a day ≈ 7,000 gems), against ~20 at the start. Dec 26: 151 cold piles at 38–51 resistance = 10,228 sapphires (~68 each). At 44–46 hot resistance, 137 piles averaged ~57 rubies (Dec 25). A pile script must stop when the tub effects run out: at ~7 resistance it only skips.
 - ✅ **Labyrinth spots work while overdrunk** (tested Dec 24 at 19/14 with tubs, piles and a Gem Vein). So drink first or last, it
   doesn't matter: the adventures from the drinks can be spent on gems the same day.
 - **Aim each soak at the element it rolled high in**, and retry piles skipped earlier after a better roll. A few gems short of
   a target: an ordinary Gem Vein of that element gives ~4 and needs no resistance.
 - **Fights (`accfight`, 1 adventure each) hit hard.** At Level 15 (~190 HP): a Balor was beaten but took 100 HP; an
-  Anti-Angel then beat me from 86 HP. No visible drop. Skip them unless buffed for HP and damage.
+  Anti-Angel then beat me from 86 HP. No visible drop. Dec 26, on the full potion set with 432 HP: a Xylophone Demon won in 3 rounds (~144 a hit). Skip them.
 - **A room's element is in its name**, from the page's `WORDS` lists (adjective + noun per element). The gem follows it:
   sleaze → **Hell amethyst**, hot → **Hell ruby**, stench → **Hell emerald**, cold → Hell sapphire, spooky → Hell
   hematite, physical → Hell diamond. Pick veins by name; no need to open them.
@@ -106,6 +106,12 @@
   adventure. One day: 3,794 gems from ~160 adventures. Tammy says the crystals feed Abuela's chrysalis.
 - **Dec 25: the chrysalis finished and Abuela hatched** into a demon pirate captain (Tammy: "a twenty-foot-tall demon"). The
   chrysalis is replaced on the island map by `action=crimbo26_bossfight`. The wiki had nothing on the fight that day.
+- ✅ **Abuela Crimbo (beaten Dec 26 at Level 16):** opened from `crimbo26_bossfight`, sober. **Every hit on her is capped at ~54**, so
+  weapons are poor (Lunging Thrust-Smack 69 with elemental extras) and **two beer bombs a round (108) is the best plan**. Dead
+  after ~575 damage in 8 rounds: 4 pairs of bombs + 2 smacks + 1 swing. She hits for 13–122 a round; 714 max HP (Connery's, Ferrigno's, tomato juice,
+  Gr8ness: ~1,600 meat) left 432. Nothing to pickpocket. Drops a **demon cuticle** (untradeable). Then her cottage
+  opens (flavor only).
+- **gift-wrapping scissors** (item 12533, one-handed knife, +100% damage vs. demons): came by Crimbo Post on Dec 25; mall ask ~6,800,000.
 - **Keep MP up before the Ode drinks:** the Ode costs ~50 MP; with MP at 6 only the first drink got it (Dec 20: +57
   adventures instead of ~70). Buy ~10 Mountain Stream sodas first (the drink script uses them while MP < 50); a tiny house gave only ~22 MP.
 - **Store stock comes back out** with GET `backoffice.php?qty=N&pwd=&action=removeitem&itemid=ID`.
