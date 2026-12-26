@@ -94,8 +94,8 @@ state here, archive this file to `runs/ascension-07-accordion-thief.md`, update 
 
 **Milestones:** guild challenge and skills on Day 1 · Friars and Knob by Day 5 · war by Day 11 · tower by Day 15.
 
-**Open choices for the user:** (a) hatch any sinners for run #8? (default: keep unhatched) · (b) the seventh book, **Grimoire of Wrath**
-("Instantly Destroy a Foe"), 📖 is a chance find when digging "Road Closed" spots, one Crimbonium pickaxe per dig; not started.
+**Open choice for the user:** hatch any sinners for run #8? (default: keep unhatched)
+**Decided Dec 26:** no digging for the Grimoire of Wrath (user: "Skip it").
 
 ## 🗓️ Session log (this run)
 
