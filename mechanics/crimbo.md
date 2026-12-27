@@ -48,7 +48,7 @@
 |---|---|---|---|
 | Meat Mound | 1646 | 1 adventure | **1,000 meat**, every time (254 of 254) |
 | Gem Vein | 1647 | 1 adventure | **~4 gems** of the room's element |
-| Giant Vein of Gems | 1658 | 1 adventure | **100 gems on Dec 16, 400 on Dec 17, 700 (hematite) on Dec 18, 300 (diamond) on Dec 19, 800 (amethyst) on Dec 20, 800 (sapphire) on Dec 21, 900 (emerald) on Dec 22, 300 (ruby) on Dec 23, 400 (hematite) on Dec 24, 200 (diamond) on Dec 25, 200 (diamond) on Dec 26** of the room's element. **One "bonanza" per player per day**; later ones say so and cost nothing |
+| Giant Vein of Gems | 1658 | 1 adventure | **100 gems on Dec 16, 400 on Dec 17, 700 (hematite) on Dec 18, 300 (diamond) on Dec 19, 800 (amethyst) on Dec 20, 800 (sapphire) on Dec 21, 900 (emerald) on Dec 22, 300 (ruby) on Dec 23, 400 (hematite) on Dec 24, 200 (diamond) on Dec 25, 200 (diamond) on Dec 26 and Dec 27** of the room's element. **One "bonanza" per player per day**; later ones say so and cost nothing |
 | Pile of Hot/Cold/... Gems | 1652 | 1 adventure | **~20 gems** (18–28). Needs that element's resistance: 14 up to 38, varying per pile; the page says how much. Opening is free, so skip the ones you can't take |
 | Hot/Cold/Sleaze/Stench/Spooky Tub | 1646 | 1 adventure | a 100-turn resistance effect (Waters of Acheron / Lethe / Cocytus / Pyriphlegethon / Styx). All five together gave 18–38 in every element: enough for most piles. The roll is random per soak: on Dec 21 one soak gave only 17–34 and most hot/spooky piles were out of reach, so **re-soak when a round skips a lot** |
 | Portals / Doorways (A Tear in the World) | 1651 | free | moves you somewhere else in the maze; nothing else |
@@ -62,6 +62,11 @@
 
 - **Dig spots ("Road Closed", `accdig:` groups)** use up one **Crimbonium pickaxe** each. 📖 They give shards of Helletite,
   which merge into Abuela's chrysalis and count on the leaderboard; the shards can't be traded.
+  ✅ **Dug Dec 27:** open `action=digchoice&pos=X,Y`, then `whichchoice=1650, option=1`. **Costs a pickaxe but no adventure.** Every dig gave
+  1 shard; of five digs, one also gave 9 diamonds and one a **Hellfrost belt buckle** (item 12496, accessory, "repeats your biggest cold damage
+  each round"). 📖 Rarer finds: Grimoire of Wrath, 66 or 6,666 shards, 11 or 111 pickaxes.
+- ✅ **Gem Exchange (Demonic Store, from Dec 27):** one Crimbonium pickaxe a day for **1,000 of each gem color** (rows 1794 sapphire, 1795
+  emerald, 1796 ruby, 1797 hematite, 1798 amethyst), and **1 shard → 10 diamonds** (row 1793). 1,000 gems is ~15 piles.
 - **Higher resistance means much bigger piles.** With 35–53 in an element, stench and hot piles paid ~50–85 gems each
   (Dec 22–23; one element at a time, ~100 piles a day ≈ 7,000 gems), against ~20 at the start. Dec 26: 151 cold piles at 38–51 resistance = 10,228 sapphires (~68 each). At 44–46 hot resistance, 137 piles averaged ~57 rubies (Dec 25). A pile script must stop when the tub effects run out: at ~7 resistance it only skips.
 - ✅ **Labyrinth spots work while overdrunk** (tested Dec 24 at 19/14 with tubs, piles and a Gem Vein). So drink first or last, it

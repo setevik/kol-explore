@@ -24,20 +24,20 @@ Disco Bandit ✅ · **Accordion Thief ✅ — all six classes done.** **Create `
 skills with prices, class resource, early combat plan). The Moxie guild is shared with the Disco Bandit
 (`guildstore1`), but the trainer rack is the Accordion Thief's own.
 
-## 📊 Character state (end of run #7 Day 38 / 2026-12-26) — 🏆 RUN WON, staying for Crimbo
+## 📊 Character state (end of run #7 Day 39 / 2026-12-27) — 🏆 RUN WON, staying for Crimbo
 
 - **King Ralph freed on Day 25**, astral gash open. 🎄 **User's decisions:** (2026-12-12) do NOT ascend yet, play this
   year's Crimbo; (2026-12-17) **keep Crimbo items — don't sell them**, explore new zones/mechanics; (2026-12-24) **stop selling pickaxes**
   (the last one sold; none listed); (2026-12-26) **Grimoires read**; ascend
   **when Crimbo closes**, as a Pastamancer (plan below).
-- **Level 16 Accordion Thief**, max HP ~190. 💰 Meat **14,947,343**. **0 adventures banked**, full 15 · drunk 19 (cap 14).
-  The whole trainer rack is learned, plus **Torso Awareness** (Dec 22). Tub effects have ~70 turns left (stench 46, others 35–38): use them on stench piles first.
+- **Level 16 Accordion Thief**, max HP ~190. 💰 Meat **14,945,273**. **2 adventures banked**, full 15 · drunk 19 (cap 14).
+  The whole trainer rack is learned, plus **Torso Awareness** (Dec 22). Tub effects have ~86 turns left (hot 51, stench 51, sleaze 46, cold 45, spooky 45): a very good roll, use it before re-soaking.
 - 🎽 stolen accordion · War Hippy Fatigues · continuum transfunctioner · **eye-crossing Crimbo sweater** (+5 all res). Pack: 20 beer bombs, 11 water pipe bombs,
-  11 filthy poultices, 12 Mountain Stream sodas, 6 tiny houses, 25 ten-leaf clovers.
-- 💎 **Kept (Crimbo):** 📚 **six used Grimoires** (skills learned). Gems: 474 diamond · 6,698 ruby ·
-  **10,191 sapphire** · 1,686 emerald · 230 hematite · 0 amethyst. **For the runs:** 100 chicken vapor, 51 absent turkey, 21 Lacryma Diaboli,
+  11 filthy poultices, 9 Mountain Stream sodas, 6 tiny houses, 25 ten-leaf clovers.
+- 💎 **Kept (Crimbo):** 📚 **six used Grimoires** (skills learned). Gems: 843 diamond · 5,688 ruby ·
+  9,191 sapphire · 3,290 emerald · 2,364 hematite · 4,856 amethyst. **For the runs:** 100 chicken vapor, 51 absent turkey, 21 Lacryma Diaboli,
   antique accordion, familiar shackle. One each: charred marionette, snow devil, Emetize-Me Emily, Madness Ball, deviled ham, bloodsicle, torment jacks. Items: 342 slimy hands, 140 smoldering fireballs,
-  57 cursed tops, 55 Stinky String, 16 bath bombs, **3 crystal cocoa** (Tammy). Treats: 4 residue, 7 ashes, 3 cocoa, tiny plastic Demon Torturer + Damned Soul + Hole to Hell + Helletite chrysalis, double-ended trumpet, **d3-99** (tower drop, mall ask 10,500,000), **gift-wrapping scissors** (Tammy, mall ask 6,800,000), **demon cuticle** (Abuela, untradeable). 🟢🔴🔵🟣⚫ **all five sinners: bile-drowned, flame-broiled, flash-frozen, lard-bound, oblivion-haunted** (familiar eggs; bile-drowned: **keep unhatched** — user, Dec 23; the other four kept the same way until the user says otherwise).
+  57 cursed tops, 55 Stinky String, 16 bath bombs, **3 crystal cocoa** (Tammy). Treats: 4 residue, 7 ashes, 3 cocoa, tiny plastic Demon Torturer + Damned Soul + Hole to Hell + Helletite chrysalis, double-ended trumpet, **d3-99** (tower drop, mall ask 10,500,000), **gift-wrapping scissors** (Tammy, mall ask 6,800,000), **demon cuticle** (Abuela, untradeable), **Hellfrost belt buckle** (dug up, mall ask 165,000). 🟢🔴🔵🟣⚫ **all five sinners: bile-drowned, flame-broiled, flash-frozen, lard-bound, oblivion-haunted** (familiar eggs; bile-drowned: **keep unhatched** — user, Dec 23; the other four kept the same way until the user says otherwise).
   **Advent doors 1–24 opened** (all of them).
 - 🏬 **Mall store "Accordion Odds and Ends":** 53 ten-leaf clovers (2,190). Total income 31,767,461.
 
@@ -55,7 +55,9 @@ Pastamastery · Cannelloni Cocoon · Expert Panhandling · **Ambidextrous Funksl
    group list for anything new; read the sales log (clovers only). **Never sell Crimbo items.**
 2. **Labyrinth gems** (`mechanics/crimbo.md`): while the tub effects last, piles (~20 gems each, free to skip the ones
    needing more resistance); re-soak all five tubs when they run out; one Giant Vein per day (growing: 100 → 400 → 700) — **take a physical one for diamonds**; physical Gem Veins give ~4.
-3. **Pickaxe: do not buy or list any more** (user, Dec 24). The last one sold Dec 24; the store holds only clovers.
+3. **⛏️ Daily digs (user, Dec 27):** buy the five **gem-priced** pickaxes (1,000 of each color except diamond, rows 1794–1798, one a day
+   each), dig all five, swap the shards for diamonds (row 1793, 1 → 10). Keep ≥1,000 of every color for the next day.
+   **Never buy pickaxes for meat and never sell any** (user, Dec 24). The last one sold Dec 24; the store holds only clovers.
    Tested Dec 20 and not worth it: Sober Demon, Damned Elf, Cardboard Box. Fights: lost to an Anti-Angel and (Dec 26, buffed, 432 HP) to a Xylophone Demon. Skip them.
    **10,000-gem tier** (Dec 20): five sinner familiars + the Hellish tattoo — ask the user before buying any.
    **Bile-drowned sinner bought Dec 22** at the user's request; **keep it unhatched** (user's decision Dec 23). **Flame-broiled and flash-frozen sinners bought Dec 23, lard-bound Dec 24, oblivion-haunted Dec 25** at the user's request, also unhatched. All five owned. Left in the tier: Hellish tattoo (diamond, 585).
@@ -95,9 +97,14 @@ state here, archive this file to `runs/ascension-07-accordion-thief.md`, update 
 **Milestones:** guild challenge and skills on Day 1 · Friars and Knob by Day 5 · war by Day 11 · tower by Day 15.
 
 **Open choice for the user:** hatch any sinners for run #8? (default: keep unhatched)
-**Decided Dec 26:** no digging for the Grimoire of Wrath (user: "Skip it").
+**Digging:** not for meat (Dec 26), but yes with gem-bought pickaxes (Dec 27); a Grimoire of Wrath may turn up: ask before reading it.
 
 ## 🗓️ Session log (this run)
+
+- **Run #7 Day 39 (2026-12-27): ⛏️ The Gem Exchange.** Demonic Store now sells pickaxes for 1,000 gems a color (one a day each) and 10
+  diamonds per Helletite shard. Five digs (no adventures): 5 shards, 9 diamonds, Hellfrost belt buckle. 16 shards → 160 diamonds
+  (11 were already in the pack; origin unknown). Giant Vein (physical) = 200; piles = 2,604 emeralds, 5,856 amethysts, 3,134
+  hematites. 🍽️ = 15 (+61), vapor +5, 🍺 Ode drinks +72.
 
 - **Run #7 Day 38 (2026-12-26): 🏴‍☠️ Abuela Crimbo beaten.** Potion set (714 HP, Moxie 1,067) + 4 pairs of beer bombs, 8 rounds (see
   `mechanics/crimbo.md`); dropped a demon cuticle. Tammy's letter: gift-wrapping scissors. Lost one Labyrinth fight. Giant
