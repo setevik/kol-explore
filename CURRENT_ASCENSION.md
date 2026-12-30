@@ -24,18 +24,18 @@ Disco Bandit ✅ · **Accordion Thief ✅ — all six classes done.** **Create `
 skills with prices, class resource, early combat plan). The Moxie guild is shared with the Disco Bandit
 (`guildstore1`), but the trainer rack is the Accordion Thief's own.
 
-## 📊 Character state (end of run #7 Day 41 / 2026-12-29) — 🏆 RUN WON, staying for Crimbo
+## 📊 Character state (end of run #7 Day 42 / 2026-12-30) — 🏆 RUN WON, staying for Crimbo
 
 - **King Ralph freed on Day 25**, astral gash open. 🎄 **User's decisions:** (2026-12-12) do NOT ascend yet, play this
   year's Crimbo; (2026-12-17) **keep Crimbo items — don't sell them**, explore new zones/mechanics; (2026-12-24) **stop selling pickaxes**
   (the last one sold; none listed); (2026-12-26) **Grimoires read**; ascend
   **when Crimbo closes**, as a Pastamancer (plan below).
-- **Level 16 Accordion Thief**, max HP ~190. 💰 Meat **14,939,461**. **0 adventures banked**, full 15 · drunk 19 (cap 14).
-  The whole trainer rack is learned, plus **Torso Awareness** (Dec 22). Tub effects have 19–23 turns left (spooky 55, hot 50, cold 46, stench 32, sleaze 31): spend them on spooky or hot piles, then re-soak.
+- **Level 16 Accordion Thief**, max HP ~190. 💰 Meat **14,937,043**. **0 adventures banked**, full 15 · drunk 19 (cap 14).
+  The whole trainer rack is learned, plus **Torso Awareness** (Dec 22). Tub effects have 38–42 turns left (stench 52, cold 47, sleaze 47, hot 46, spooky 46): spend them before re-soaking (a new soak re-rolls the resistance).
 - 🎽 stolen accordion · War Hippy Fatigues · continuum transfunctioner · **eye-crossing Crimbo sweater** (+5 all res). Pack: 20 beer bombs, 11 water pipe bombs,
-  11 filthy poultices, 12 Mountain Stream sodas, 6 tiny houses, 25 ten-leaf clovers.
-- 💎 **Kept (Crimbo):** 📚 **six used Grimoires** (skills learned). Gems: 2,212 diamond · 9,564 ruby ·
-  7,199 sapphire · 8,238 emerald · 8,040 hematite · 9,838 amethyst. **For the runs:** 100 chicken vapor, 51 absent turkey, 21 Lacryma Diaboli,
+  11 filthy poultices, 9 Mountain Stream sodas, 6 tiny houses, 25 ten-leaf clovers.
+- 💎 **Kept (Crimbo):** 📚 **six used Grimoires** (skills learned). Gems: 2,562 diamond · 8,554 ruby ·
+  12,491 sapphire · 10,196 emerald · 9,556 hematite · 8,838 amethyst. **For the runs:** 100 chicken vapor, 51 absent turkey, 21 Lacryma Diaboli,
   antique accordion, familiar shackle. One each: charred marionette, snow devil, Emetize-Me Emily, Madness Ball, deviled ham, bloodsicle, torment jacks. Items: 342 slimy hands, 140 smoldering fireballs,
   57 cursed tops, 55 Stinky String, 16 bath bombs, **3 crystal cocoa** (Tammy). Treats: 4 residue, 7 ashes, 3 cocoa, tiny plastic Demon Torturer + Damned Soul + Hole to Hell + Helletite chrysalis, double-ended trumpet, **d3-99** (tower drop, mall ask 10,500,000), **gift-wrapping scissors** (Tammy, mall ask 6,800,000), **demon cuticle** (Abuela, untradeable), **Hellfrost belt buckle** (dug up, mall ask 165,000). 🟢🔴🔵🟣⚫ **all five sinners: bile-drowned, flame-broiled, flash-frozen, lard-bound, oblivion-haunted** (familiar eggs; bile-drowned: **keep unhatched** — user, Dec 23; the other four kept the same way until the user says otherwise).
   **Advent doors 1–24 opened** (all of them).
@@ -100,6 +100,10 @@ state here, archive this file to `runs/ascension-07-accordion-thief.md`, update 
 **Digging:** not for meat (Dec 26), but yes with gem-bought pickaxes (Dec 27); a Grimoire of Wrath may turn up: ask before reading it.
 
 ## 🗓️ Session log (this run)
+
+- **Run #7 Day 42 (2026-12-30): 🛁 Two baths.** Giant Vein (physical) = 300 diamonds. Five digs: 5 shards (→ 50 diamonds), nothing else.
+  First soak rolled 23–40, so soaked again: 46–52 and 190 turns. Piles = 6,292 sapphires, 2,958 emeralds, 2,516 hematites. No new store
+  rows, no sales. 🍽️ = 15 (+66), vapor +5, 🍺 Ode drinks +67.
 
 - **Run #7 Day 41 (2026-12-29): 💎 Loose change.** Giant Vein (physical) = 300 diamonds. Five digs: 5 shards (→ 50 diamonds), 48 diamonds,
   8 sapphires, no book. Piles = 3,220 emeralds, 3,986 amethysts (~91 each at 53 resistance), 3,536 hematites, 2,880 rubies. No new
