@@ -24,20 +24,20 @@ Disco Bandit ✅ · **Accordion Thief ✅ — all six classes done.** **Create `
 skills with prices, class resource, early combat plan). The Moxie guild is shared with the Disco Bandit
 (`guildstore1`), but the trainer rack is the Accordion Thief's own.
 
-## 📊 Character state (end of run #7 Day 43 / 2026-12-31) — 🏆 RUN WON, staying for Crimbo
+## 📊 Character state (end of run #7 Day 44 / 2027-01-01) — 🏆 RUN WON, staying for Crimbo
 
 - **King Ralph freed on Day 25**, astral gash open. 🎄 **User's decisions:** (2026-12-12) do NOT ascend yet, play this
   year's Crimbo; (2026-12-17) **keep Crimbo items — don't sell them**, explore new zones/mechanics; (2026-12-24) **stop selling pickaxes**
   (the last one sold; none listed); (2026-12-26) **Grimoires read**; ascend
   **when Crimbo closes**, as a Pastamancer (plan below).
-- **Level 16 Accordion Thief**, max HP ~190. 💰 Meat **14,934,625**. **0 adventures banked**, full 15 · drunk 19 (cap 14).
-  The whole trainer rack is learned, plus **Torso Awareness** (Dec 22). Tub effects have 55–59 turns left (spooky 52, hot 50, stench 50, cold 39, sleaze 35): spend them before re-soaking (a new soak re-rolls the resistance).
+- **Level 16 Accordion Thief**, max HP ~190. 💰 Meat **14,930,726**. **0 adventures banked**, full 15 · drunk 19 (cap 14).
+  The whole trainer rack is learned, plus **Torso Awareness** (Dec 22). Tub effects have 72–76 turns left (sleaze 49, spooky 44, stench 42, cold 40, hot 37): spend them before re-soaking (a new soak re-rolls the resistance).
 - 🎽 stolen accordion · War Hippy Fatigues · continuum transfunctioner · **eye-crossing Crimbo sweater** (+5 all res). Pack: 20 beer bombs, 11 water pipe bombs,
-  11 filthy poultices, 6 Mountain Stream sodas, 6 tiny houses, 25 ten-leaf clovers.
-- 💎 **Kept (Crimbo):** 📚 **six used Grimoires** (skills learned). Gems: 2,722 diamond · 13,346 ruby ·
-  11,497 sapphire · 9,196 emerald · 12,066 hematite · 13,076 amethyst. **For the runs:** 100 chicken vapor, 51 absent turkey, 21 Lacryma Diaboli,
+  11 filthy poultices, 12 Mountain Stream sodas, 6 tiny houses, 25 ten-leaf clovers.
+- 💎 **Kept (Crimbo):** 📚 **six used Grimoires** (skills learned). Gems: 3,313 diamond · 12,336 ruby ·
+  11,347 sapphire · 11,036 emerald · 12,360 hematite · 19,976 amethyst. **For the runs:** 100 chicken vapor, 51 absent turkey, 21 Lacryma Diaboli,
   antique accordion, familiar shackle. One each: charred marionette, snow devil, Emetize-Me Emily, Madness Ball, deviled ham, bloodsicle, torment jacks. Items: 342 slimy hands, 140 smoldering fireballs,
-  57 cursed tops, 55 Stinky String, 16 bath bombs, **3 crystal cocoa** (Tammy). Treats: 4 residue, 7 ashes, 3 cocoa, tiny plastic Demon Torturer + Damned Soul + Hole to Hell + Helletite chrysalis, double-ended trumpet, **d3-99** (tower drop, mall ask 10,500,000), **gift-wrapping scissors** (Tammy, mall ask 6,800,000), **demon cuticle** (Abuela, untradeable), **Hellfrost belt buckle** (dug up, mall ask 165,000). 🟢🔴🔵🟣⚫ **all five sinners: bile-drowned, flame-broiled, flash-frozen, lard-bound, oblivion-haunted** (familiar eggs; bile-drowned: **keep unhatched** — user, Dec 23; the other four kept the same way until the user says otherwise).
+  57 cursed tops, 55 Stinky String, 16 bath bombs, **3 crystal cocoa** (Tammy). Treats: 4 residue, 7 ashes, 3 cocoa, tiny plastic Demon Torturer + Damned Soul + Hole to Hell + Helletite chrysalis, double-ended trumpet, **d3-99** (tower drop, mall ask 10,500,000), **gift-wrapping scissors** (Tammy, mall ask 6,800,000), **demon cuticle** (Abuela, untradeable), **Hellfrost belt buckle** (dug up, mall ask 165,000), **Proclamation of Hell's Depraved Depths** (dug up, unread: unlocks the "Greasy" name decoration, cosmetic only). 🟢🔴🔵🟣⚫ **all five sinners: bile-drowned, flame-broiled, flash-frozen, lard-bound, oblivion-haunted** (familiar eggs; bile-drowned: **keep unhatched** — user, Dec 23; the other four kept the same way until the user says otherwise).
   **Advent doors 1–24 opened** (all of them).
 - 🏬 **Mall store "Accordion Odds and Ends":** 53 ten-leaf clovers (2,190). Total income 31,767,461.
 
@@ -100,6 +100,10 @@ state here, archive this file to `runs/ascension-07-accordion-thief.md`, update 
 **Digging:** not for meat (Dec 26), but yes with gem-bought pickaxes (Dec 27); a Grimoire of Wrath may turn up: ask before reading it.
 
 ## 🗓️ Session log (this run)
+
+- **Run #7 Day 44 (2027-01-01): 📜 Lord of the Pomade.** Crimbo still open on Jan 1. Giant Vein (physical) = 500 diamonds. Five digs: 5
+  shards (→ 50 diamonds), 41 diamonds, **Proclamation of Hell's Depraved Depths** (kept unread), no book. Piles = 7,900 amethysts
+  (sleaze 58), 2,840 emeralds, 1,294 hematites, 850 sapphires (12,884). Festival of Jarlsberg. 🍽️ = 15 (+64), vapor +5, 🍺 Ode drinks +71.
 
 - **Run #7 Day 43 (2026-12-31): 🛁 The perfect bath.** Giant Vein (physical) = 100 diamonds. Five digs: 5 shards (→ 50 diamonds), 10
   diamonds, 6 sapphires, no book. Best soak yet (52–55 in every element). Piles = 5,802 rubies, 5,238 amethysts, 3,510 hematites
